@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-11-28 17:58:33 UTC
+**Dernière mise à jour** : 2026-11-28 23:34:59 UTC
 
 ## Objectif de l'agent
 
@@ -24,7 +24,7 @@ Formule d'optimisation : `coverage_factor × average_quality`
 | Profondeur max | 10 |
 | Score qualité moyen | **9.74/10** |
 | Score objectif (coverage × quality) | **31.941** |
-| Actions dernières 24 h | 122 |
+| Actions dernières 24 h | 117 |
 
 ## Répartition de la qualité
 
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-11-28T16:44:35  skill_learn_ar  What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization
-2026-11-28T16:45:25  auto_learn_cyc  
-2026-11-28T16:46:16  skill_reinforc  
-2026-11-28T16:46:16  skill_learn_ar  Challenges for Inclusion in Software Engineering: The Case of the Emerging Papua New Guinean Society
-2026-11-28T16:47:06  auto_learn_cyc  
-2026-11-28T16:47:07  triage_restore  
-2026-11-28T16:47:08  triage          
-2026-11-28T16:47:53  skill_reinforc  
-2026-11-28T16:47:53  skill_learn_ar  SecuCode: Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computational RFID Devices
-2026-11-28T16:48:42  auto_learn_cyc  
-2026-11-28T16:49:30  skill_reinforc  
-2026-11-28T16:49:30  skill_learn_ar  Navigating the State of Cognitive Flow: Context-Aware AI Interventions for Effective Reasoning Support
-2026-11-28T16:50:19  auto_learn_cyc  
-2026-11-28T16:50:21  triage_restore  
-2026-11-28T16:50:21  triage          
+2026-11-28T22:27:33  plan            Saro Windhover
+2026-11-28T22:27:34  skill_reinforc  
+2026-11-28T22:27:34  branch          Saro Windhover
+2026-11-28T23:30:11  triage_restore  
+2026-11-28T23:30:11  triage_restore  
+2026-11-28T23:30:11  triage          
+2026-11-28T23:30:16  skill_reinforc  
+2026-11-28T23:30:16  skill_learn_ar  What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization
+2026-11-28T23:31:06  auto_learn_cyc  
+2026-11-28T23:31:51  skill_reinforc  
+2026-11-28T23:31:51  skill_learn_ar  What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization
+2026-11-28T23:32:37  auto_learn_cyc  
+2026-11-28T23:32:39  triage_restore  
+2026-11-28T23:32:39  triage          
+2026-11-28T23:34:08  auto_learn_cyc  
 ```
 
 ## Architecture de l'agent
