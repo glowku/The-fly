@@ -312,7 +312,7 @@
     "last_reinforced": "2026-11-28T16:47:53.207498+00:00"
   },
   "recherche_web": {
-    "level": 8.21,
+    "level": 8.31,
     "description": "Auto-track recherche_web",
     "keywords": [
       "search",
@@ -348,7 +348,7 @@
       "Angular resolution (graph drawing)",
       "Saro Windhover"
     ],
-    "last_reinforced": "2026-11-28T22:27:34.319626+00:00"
+    "last_reinforced": "2026-11-29T12:23:46.563198+00:00"
   },
   "recherche_image": {
     "level": 8.32,
