@@ -8854,3 +8854,5 @@
 {"ts": "2026-11-29T20:48:05.480495+00:00", "type": "plan", "title": "Saro Windhover", "action": "branch", "priority": 149.0, "reason": "leaf_no_children", "skill": "recherche_web", "relevance": 1.0}
 {"ts": "2026-11-29T20:48:05.681885+00:00", "type": "skill_reinforce", "skill": "recherche_web", "new_level": 8.4, "article": "Saro Windhover"}
 {"ts": "2026-11-29T20:48:05.681947+00:00", "type": "branch", "title": "Saro Windhover", "children_discovered": 0, "skill": "recherche_web"}
+{"ts": "2026-11-29T20:56:33.865557+00:00", "type": "densify_edges", "added": 18, "orphans_before": 1, "edges_after": 270}
+{"ts": "2026-11-29T20:56:33.868836+00:00", "type": "inject_skill_nodes", "nodes": 5, "edges": 63}
