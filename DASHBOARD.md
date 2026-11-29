@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-11-28 23:34:59 UTC
+**Dernière mise à jour** : 2026-11-29 05:56:39 UTC
 
 ## Objectif de l'agent
 
@@ -24,7 +24,7 @@ Formule d'optimisation : `coverage_factor × average_quality`
 | Profondeur max | 10 |
 | Score qualité moyen | **9.74/10** |
 | Score objectif (coverage × quality) | **31.941** |
-| Actions dernières 24 h | 117 |
+| Actions dernières 24 h | 96 |
 
 ## Répartition de la qualité
 
@@ -55,14 +55,6 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-11-28T22:27:33  plan            Saro Windhover
-2026-11-28T22:27:34  skill_reinforc  
-2026-11-28T22:27:34  branch          Saro Windhover
-2026-11-28T23:30:11  triage_restore  
-2026-11-28T23:30:11  triage_restore  
-2026-11-28T23:30:11  triage          
-2026-11-28T23:30:16  skill_reinforc  
-2026-11-28T23:30:16  skill_learn_ar  What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization
 2026-11-28T23:31:06  auto_learn_cyc  
 2026-11-28T23:31:51  skill_reinforc  
 2026-11-28T23:31:51  skill_learn_ar  What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization
@@ -70,6 +62,14 @@ Formule d'optimisation : `coverage_factor × average_quality`
 2026-11-28T23:32:39  triage_restore  
 2026-11-28T23:32:39  triage          
 2026-11-28T23:34:08  auto_learn_cyc  
+2026-11-28T23:35:34  auto_learn_cyc  
+2026-11-28T23:35:36  triage_restore  
+2026-11-28T23:35:36  triage          
+2026-11-28T23:38:09  triage_restore  
+2026-11-28T23:38:09  triage_restore  
+2026-11-28T23:38:09  triage          
+2026-11-28T23:38:13  auto_learn_cyc  
+2026-11-29T04:42:50  parallel_learn  
 ```
 
 ## Architecture de l'agent
