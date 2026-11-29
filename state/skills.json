@@ -240,7 +240,7 @@
     "last_reinforced": "2026-11-29T13:01:46.977974+00:00"
   },
   "representation": {
-    "level": 8.36,
+    "level": 8.46,
     "description": "Viz graphes, ASCII, pages, cortex skills",
     "keywords": [
       "graph",
@@ -262,9 +262,10 @@
       "Graphics processing unit",
       "Canvassing",
       "Network theory of aging",
-      "Visual Studio"
+      "Visual Studio",
+      "Network theory in risk assessment"
     ],
-    "last_reinforced": "2026-11-28T23:31:51.772748+00:00"
+    "last_reinforced": "2026-11-29T21:56:03.388939+00:00"
   },
   "raisonnement": {
     "level": 8.4,

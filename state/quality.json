@@ -7239,5 +7239,25 @@
       "has_h1": true
     },
     "updated_at": "2026-11-28T07:15:17.273520+00:00"
+  },
+  "Network theory in risk assessment": {
+    "score": 10.0,
+    "metrics": {
+      "words": 413,
+      "sections": 4,
+      "links": 6,
+      "link_list": [
+        "Semantic network",
+        "Template-Based Graph Clustering",
+        "Diagrammatology",
+        "Secure coding",
+        "Visual Studio",
+        "Autonomous agent"
+      ],
+      "diversity": 0.757,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-11-29T21:56:03.380302+00:00"
   }
 }
