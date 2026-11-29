@@ -1,23 +1,28 @@
 # Challenges for Inclusion in Software Engineering: The Case of the Emerging Papua New Guinean Society
 
-Papouasie-Nouvelle-Guinée (PNG) se trouve à un tournant où le logiciel devient un moteur économique et un levier de changement social. Le pays cherche à s’intégrer dans l’industrie mondiale du logiciel, mais doit surmonter des obstacles liés à son contexte socio‑économique et à la diversité culturelle. Cet article synthétise les résultats d’une étude qualitative menée lors d’un atelier de génie logiciel, afin de mettre en lumière les barrières et les opportunités pour une communauté locale inclusive.
+Papouasie-Nouvelle-Guinée (PNG) se trouve à un tournant où le développement logiciel devient un levier économique et social majeur. Ce document synthétise les résultats d’une étude qualitative menée lors d’un atelier de génie logiciel, visant à identifier les obstacles et opportunités pour l’inclusion de la communauté locale dans l’industrie mondiale du logiciel. Les conclusions mettent en lumière la nécessité d’adapter les pratiques existantes aux réalités socioculturelles et économiques de PNG.
 
 ## Contexte et méthodologie
 
-L’étude a été réalisée lors d’un atelier dédié au génie logiciel, réunissant des acteurs locaux et internationaux. Les méthodes employées comprenaient l’enregistrement de trois présentations, l’administration d’un questionnaire à 52 participants, et la conduite d’un focus‑group approfondi avec cinq acteurs locaux. Une analyse thématique a permis d’extraire les principaux défis et pistes d’amélioration pour la pratique du logiciel à PNG.
+L’étude s’est déroulée autour d’un atelier réunissant des acteurs locaux et internationaux. Les participants ont enregistré trois conférences, rempli un questionnaire de 52 items et ont participé à un focus‑group approfondi avec cinq intervenants PNG. Les données ont été analysées thématiquement, permettant de distinguer les barrières structurelles, les lacunes de compétences et les ressources disponibles. Cette approche a permis de cartographier les pratiques actuelles en matière de développement logiciel, notamment l’usage de plateformes comme [[Visual Studio]] et les principes de [[Secure coding]].
 
-## Défis identifiés
+## Enjeux identifiés
 
-Les principaux obstacles recensés concernent l’accès limité aux ressources éducatives, la disparité des compétences techniques, et les barrières linguistiques. Le manque d’infrastructures numériques fiables entrave la formation continue et la collaboration à distance. De plus, la fragmentation des communautés ethniques crée des écarts de participation, rendant difficile l’établissement d’un écosystème de développement logiciel cohérent et inclusif.
+Les principaux défis identifiés sont :  
+1. **Infrastructure limitée** – accès intermittent à Internet et à des équipements de calcul performants.  
+2. **Formation et compétences** – manque de programmes formels de génie logiciel et de ressources pédagogiques adaptées aux langues locales.  
+3. **Culture d’innovation** – faible visibilité des carrières technologiques et absence de réseaux de mentors.  
+4. **Sécurité et confiance** – nécessité d’intégrer des pratiques de sécurité dès la conception, notamment via des mécanismes tels que [[SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat]] pour protéger les systèmes critiques.
 
-## Opportunités et pistes d’inclusion
+Les opportunités émergent également : l’utilisation de méthodes de visualisation comme [[Diagrammatology]] pour faciliter la communication des concepts complexes, l’exploitation de réseaux de connaissances [[Semantic network]] pour partager les bonnes pratiques, et l’application de modèles de clustering [[Template-Based Graph Clustering]] pour identifier des communautés de développeurs partageant des intérêts communs.
 
-Malgré ces défis, l’étude révèle des opportunités significatives. L’engagement communautaire local, soutenu par des programmes de formation ciblés, peut renforcer les compétences en programmation et en gestion de projet. L’intégration de pratiques de génie logiciel adaptées aux réalités culturelles de PNG, ainsi que l’adoption de modèles de collaboration open‑source, favorisent l’inclusion des praticiens, chercheurs et éducateurs. Enfin, la création de réseaux de mentors internationaux et l’utilisation de plateformes de partage de connaissances peuvent combler les lacunes en matière de ressources et de visibilité.
+## Perspectives d’inclusion
+
+Pour rendre le secteur logiciel de PNG plus inclusif, il est recommandé de :  
+- Déployer des programmes de formation hybrides (en ligne et présentiel) intégrant les principes de [[Secure coding]] et les outils de développement accessibles.  
+- Créer des incubateurs locaux qui favorisent l’échange de compétences et la co‑création de projets adaptés aux besoins régionaux.  
+- Mettre en place des plateformes collaboratives basées sur des réseaux de connaissances, afin de réduire les barrières linguistiques et culturelles.  
+- Promouvoir des partenariats entre universités, entreprises et organismes gouvernementaux pour soutenir l’innovation et la recherche appliquée.
 
 ## Voir aussi
-
-[[SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat]]  
-[[Diagrammatology]]  
-[[Semantic network]]  
-[[Template-Based Graph Clustering]]  
-[[What Would a Graph Look Like in This Layout A Machine Learning Approach to Large]]
+[[Secure coding]], [[Visual Studio]], [[Diagrammatology]], [[Semantic network]], [[Network theory in risk assessment]], [[Template-Based Graph Clustering]]

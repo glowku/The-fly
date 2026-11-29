@@ -1065,6 +1065,14 @@
       ],
       "updated_at": "2026-11-28T07:15:17.274418+00:00"
     },
+    "Network theory in risk assessment": {
+      "depth": 8,
+      "created_at": "2026-11-29T21:56:03.381152+00:00",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Network_theory_in_risk_assessment"
+      ],
+      "updated_at": "2026-11-29T21:56:03.381159+00:00"
+    },
     "Template-Based Graph Clustering": {
       "depth": 2,
       "created_at": "2026-11-09T09:35:10.898704+00:00",
@@ -1299,13 +1307,13 @@
       "skill": "recherche_image",
       "level": 8.32
     },
-    "Network theory in risk assessment": {
-      "depth": 8,
-      "created_at": "2026-11-29T21:56:03.381152+00:00",
+    "Challenges for Inclusion in Software Engineering The Case of the Emerging Papua": {
+      "depth": 2,
+      "created_at": "2026-11-29T21:58:22.795834+00:00",
       "sources": [
-        "https://en.wikipedia.org/wiki/Network_theory_in_risk_assessment"
+        "https://arxiv.org/abs/1911.04016v2"
       ],
-      "updated_at": "2026-11-29T21:56:03.381159+00:00"
+      "updated_at": "2026-11-29T21:58:22.795840+00:00"
     }
   },
   "edges": [
