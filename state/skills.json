@@ -235,8 +235,7 @@
       "evor-evolving-retrieval-for-code-generation",
       "Graph theory",
       "Code",
-      "Autonomous agent",
-      "challenges-for-inclusion-in-software-engineering-the-case-of-the-emerg"
+      "Autonomous agent"
     ],
     "last_reinforced": "2026-11-29T21:58:20.368644+00:00"
   },
@@ -269,7 +268,7 @@
     "last_reinforced": "2026-11-29T21:56:03.388939+00:00"
   },
   "raisonnement": {
-    "level": 8.4,
+    "level": 8.55,
     "description": "Planifier, router intent, anti-dérive, Graph-RAG",
     "keywords": [
       "plan",
@@ -288,7 +287,7 @@
       "Thorax",
       "Semantic network"
     ],
-    "last_reinforced": "2026-11-29T13:03:14.897317+00:00"
+    "last_reinforced": "2026-11-29T22:02:59.167054+00:00"
   },
   "securite_defensive": {
     "level": 8.53,

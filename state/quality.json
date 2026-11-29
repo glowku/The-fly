@@ -5758,21 +5758,20 @@
   "Navigating the State of Cognitive Flow Context-Aware AI Interventions for Effect": {
     "score": 10.0,
     "metrics": {
-      "words": 402,
+      "words": 394,
       "sections": 4,
-      "links": 5,
+      "links": 4,
       "link_list": [
-        "Insect flight",
         "Semantic network",
         "Diagrammatology",
-        "Template-Based Graph Clustering",
-        "Blind contour drawing"
+        "Network theory in risk assessment",
+        "Autonomous agent"
       ],
-      "diversity": 0.802,
+      "diversity": 0.789,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-11-29T13:03:16.891686+00:00"
+    "updated_at": "2026-11-29T22:03:01.858542+00:00"
   },
   "Technical drawing": {
     "score": 10.0,
