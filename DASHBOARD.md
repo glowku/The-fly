@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-11-29 05:56:39 UTC
+**Dernière mise à jour** : 2026-11-29 15:18:29 UTC
 
 ## Objectif de l'agent
 
@@ -24,7 +24,7 @@ Formule d'optimisation : `coverage_factor × average_quality`
 | Profondeur max | 10 |
 | Score qualité moyen | **9.74/10** |
 | Score objectif (coverage × quality) | **31.941** |
-| Actions dernières 24 h | 96 |
+| Actions dernières 24 h | 103 |
 
 ## Répartition de la qualité
 
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-11-28T23:31:06  auto_learn_cyc  
-2026-11-28T23:31:51  skill_reinforc  
-2026-11-28T23:31:51  skill_learn_ar  What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization
-2026-11-28T23:32:37  auto_learn_cyc  
-2026-11-28T23:32:39  triage_restore  
-2026-11-28T23:32:39  triage          
-2026-11-28T23:34:08  auto_learn_cyc  
-2026-11-28T23:35:34  auto_learn_cyc  
-2026-11-28T23:35:36  triage_restore  
-2026-11-28T23:35:36  triage          
-2026-11-28T23:38:09  triage_restore  
-2026-11-28T23:38:09  triage_restore  
-2026-11-28T23:38:09  triage          
-2026-11-28T23:38:13  auto_learn_cyc  
-2026-11-29T04:42:50  parallel_learn  
+2026-11-29T13:03:14  skill_reinforc  
+2026-11-29T13:03:14  skill_learn_ar  Navigating the State of Cognitive Flow: Context-Aware AI Interventions for Effective Reasoning Support
+2026-11-29T13:41:09  triage_restore  
+2026-11-29T13:41:09  triage_restore  
+2026-11-29T13:41:09  triage          
+2026-11-29T13:42:18  auto_learn_cyc  
+2026-11-29T13:44:25  auto_learn_cyc  
+2026-11-29T13:44:27  triage_restore  
+2026-11-29T13:44:27  triage          
+2026-11-29T13:46:33  auto_learn_cyc  
+2026-11-29T13:48:40  auto_learn_cyc  
+2026-11-29T13:48:42  triage_restore  
+2026-11-29T13:48:42  triage          
+2026-11-29T13:50:49  auto_learn_cyc  
+2026-11-29T14:47:30  parallel_learn  
 ```
 
 ## Architecture de l'agent
