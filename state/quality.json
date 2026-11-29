@@ -6616,21 +6616,21 @@
   "Challenges for Inclusion in Software Engineering The Case of the Emerging Papua": {
     "score": 10.0,
     "metrics": {
-      "words": 356,
+      "words": 360,
       "sections": 4,
       "links": 5,
       "link_list": [
+        "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat",
         "Semantic network",
         "Diagrammatology",
-        "Secure coding",
-        "Visual Studio",
-        "Autonomous agent"
+        "Template-Based Graph Clustering",
+        "What Would a Graph Look Like in This Layout A Machine Learning Approach to Large"
       ],
-      "diversity": 0.821,
+      "diversity": 0.85,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-11-28T16:46:19.435422+00:00"
+    "updated_at": "2026-11-29T13:01:49.296015+00:00"
   },
   "Query expansion": {
     "score": 10.0,
