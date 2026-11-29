@@ -5360,21 +5360,21 @@
   "What Would a Graph Look Like in This Layout A Machine Learning Approach to Large": {
     "score": 10.0,
     "metrics": {
-      "words": 330,
+      "words": 346,
       "sections": 4,
       "links": 5,
       "link_list": [
-        "Template-Based Graph Clustering",
-        "Diagrammatology",
         "Contour drawing",
         "Semantic network",
-        "Compass (drawing tool)"
+        "Template-Based Graph Clustering",
+        "Diagrammatology",
+        "What Would a Graph Look Like in This Layout A Machine Learning Approach to Large"
       ],
-      "diversity": 0.769,
+      "diversity": 0.72,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-11-28T23:31:53.046797+00:00"
+    "updated_at": "2026-11-29T21:53:47.363494+00:00"
   },
   "Domain-specific information retrieval": {
     "score": 9.5,
