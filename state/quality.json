@@ -6009,22 +6009,19 @@
     "updated_at": "2026-11-09T01:37:45.792224+00:00"
   },
   "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat": {
-    "score": 10.0,
+    "score": 8.5,
     "metrics": {
-      "words": 368,
+      "words": 327,
       "sections": 4,
-      "links": 4,
+      "links": 1,
       "link_list": [
-        "Visual Studio",
-        "Contour drawing",
-        "Compass (drawing tool)",
         "Secure coding"
       ],
-      "diversity": 0.767,
+      "diversity": 0.792,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-11-28T03:00:24.766487+00:00"
+    "updated_at": "2026-11-29T22:00:42.019645+00:00"
   },
   "Neural ranking models for document retrieval": {
     "score": 10.0,
