@@ -5484,31 +5484,31 @@
     },
     "Navigating the State of Cognitive Flow Context-Aware AI Interventions for Effect": {
       "depth": 2,
-      "created_at": "2026-11-28T16:49:32.962117+00:00",
+      "created_at": "2026-11-29T13:03:16.892654+00:00",
       "sources": [
         "https://arxiv.org/abs/2504.16021v1"
       ],
-      "updated_at": "2026-11-28T16:49:32.962123+00:00",
-      "quarantined_at": "2026-11-28T16:50:21.892201+00:00",
+      "updated_at": "2026-11-29T13:03:16.892661+00:00",
+      "quarantined_at": "2026-11-29T13:41:09.477248+00:00",
       "reason": "low_rel=0.0",
       "prev_quality": {
         "score": 10.0,
         "metrics": {
-          "words": 343,
+          "words": 402,
           "sections": 4,
           "links": 5,
           "link_list": [
+            "Insect flight",
             "Semantic network",
             "Diagrammatology",
             "Template-Based Graph Clustering",
-            "Visual Studio",
-            "Autonomous agent"
+            "Blind contour drawing"
           ],
-          "diversity": 0.824,
+          "diversity": 0.802,
           "has_placeholder": false,
           "has_h1": true
         },
-        "updated_at": "2026-11-28T16:49:32.961376+00:00"
+        "updated_at": "2026-11-29T13:03:16.891686+00:00"
       }
     },
     "OWASP": {
@@ -6059,31 +6059,31 @@
     },
     "Challenges for Inclusion in Software Engineering The Case of the Emerging Papua": {
       "depth": 2,
-      "created_at": "2026-11-28T16:46:19.436129+00:00",
+      "created_at": "2026-11-29T13:01:49.296806+00:00",
       "sources": [
         "https://arxiv.org/abs/1911.04016v2"
       ],
-      "updated_at": "2026-11-28T16:46:19.436134+00:00",
-      "quarantined_at": "2026-11-28T16:47:07.992452+00:00",
+      "updated_at": "2026-11-29T13:01:49.296812+00:00",
+      "quarantined_at": "2026-11-29T13:41:09.477246+00:00",
       "reason": "junk",
       "prev_quality": {
         "score": 10.0,
         "metrics": {
-          "words": 356,
+          "words": 360,
           "sections": 4,
           "links": 5,
           "link_list": [
+            "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat",
             "Semantic network",
             "Diagrammatology",
-            "Secure coding",
-            "Visual Studio",
-            "Autonomous agent"
+            "Template-Based Graph Clustering",
+            "What Would a Graph Look Like in This Layout A Machine Learning Approach to Large"
           ],
-          "diversity": 0.821,
+          "diversity": 0.85,
           "has_placeholder": false,
           "has_h1": true
         },
-        "updated_at": "2026-11-28T16:46:19.435422+00:00"
+        "updated_at": "2026-11-29T13:01:49.296015+00:00"
       }
     },
     "Citation": {
@@ -6360,7 +6360,7 @@
       "kind": "skill",
       "skill": "ecologie",
       "level": 9.34,
-      "quarantined_at": "2026-11-28T21:50:14.446451+00:00",
+      "quarantined_at": "2026-11-29T13:41:09.477231+00:00",
       "reason": "low_rel=0.0",
       "prev_quality": null
     },
@@ -6369,7 +6369,7 @@
       "kind": "skill",
       "skill": "comportement",
       "level": 9.32,
-      "quarantined_at": "2026-11-28T21:50:14.446461+00:00",
+      "quarantined_at": "2026-11-29T13:41:09.477238+00:00",
       "reason": "low_rel=0.0",
       "prev_quality": null
     },
@@ -6377,8 +6377,8 @@
       "depth": 0,
       "kind": "skill",
       "skill": "representation",
-      "level": 8.21,
-      "quarantined_at": "2026-11-28T21:50:14.446465+00:00",
+      "level": 8.36,
+      "quarantined_at": "2026-11-29T13:41:09.477241+00:00",
       "reason": "low_rel=0.0",
       "prev_quality": null
     },
@@ -6387,7 +6387,7 @@
       "kind": "skill",
       "skill": "raisonnement",
       "level": 8.25,
-      "quarantined_at": "2026-11-28T21:50:14.446468+00:00",
+      "quarantined_at": "2026-11-29T13:41:09.477243+00:00",
       "reason": "low_rel=0.0",
       "prev_quality": null
     },
@@ -6396,7 +6396,7 @@
       "kind": "skill",
       "skill": "securite_defensive",
       "level": 8.23,
-      "quarantined_at": "2026-11-28T21:50:14.446470+00:00",
+      "quarantined_at": "2026-11-29T13:41:09.477244+00:00",
       "reason": "low_rel=0.0",
       "prev_quality": null
     },
@@ -6458,330 +6458,6 @@
     }
   },
   "edges": [
-    {
-      "from": "Behavioral Ecology and Sociobiology",
-      "to": "Ecology"
-    },
-    {
-      "from": "Ecology",
-      "to": "Agroecology"
-    },
-    {
-      "from": "Adaptive radiation",
-      "to": "Applications of evolution"
-    },
-    {
-      "from": "Insect mouthparts",
-      "to": "Aquatic insects"
-    },
-    {
-      "from": "Mimicry",
-      "to": "Annual Review of Ecology, Evolution, and Systematics"
-    },
-    {
-      "from": "Apterygota",
-      "to": "Anthecology"
-    },
-    {
-      "from": "Arthropod exoskeleton",
-      "to": "Aquatic insects"
-    },
-    {
-      "from": "Arthropod leg",
-      "to": "Applied ecology"
-    },
-    {
-      "from": "Applied ecology",
-      "to": "Behavioral ecology"
-    },
-    {
-      "from": "Applied ecology",
-      "to": "Agroecology"
-    },
-    {
-      "from": "Applied ecology",
-      "to": "Arctic ecology"
-    },
-    {
-      "from": "Annual Review of Ecology, Evolution, and Systematics",
-      "to": "Autecology"
-    },
-    {
-      "from": "Anthecology",
-      "to": "Butterfly"
-    },
-    {
-      "from": "Applications of evolution",
-      "to": "Current research in evolutionary biology"
-    },
-    {
-      "from": "Applications of evolution",
-      "to": "Ecology"
-    },
-    {
-      "from": "Applications of evolution",
-      "to": "Cooperation (evolution)"
-    },
-    {
-      "from": "Adaptationism",
-      "to": "Adaptive evolution in the human genome"
-    },
-    {
-      "from": "Insecticide",
-      "to": "Contingency (evolutionary biology)"
-    },
-    {
-      "from": "Autecology",
-      "to": "Disease ecology"
-    },
-    {
-      "from": "Autecology",
-      "to": "Desert ecology"
-    },
-    {
-      "from": "Autecology",
-      "to": "Convergent evolution"
-    },
-    {
-      "from": "Autecology",
-      "to": "E. coli long-term evolution experiment"
-    },
-    {
-      "from": "Autecology",
-      "to": "Evolution of the horse"
-    },
-    {
-      "from": "Autecology",
-      "to": "Gene-centered view of evolution"
-    },
-    {
-      "from": "Basal (phylogenetics)",
-      "to": "Austrobaileyales"
-    },
-    {
-      "from": "Adaptation and Natural Selection",
-      "to": "Alternatives to Darwinian evolution"
-    },
-    {
-      "from": "Exoskeleton",
-      "to": "Madama Butterfly"
-    },
-    {
-      "from": "Butterfly",
-      "to": "Evolutionary biology"
-    },
-    {
-      "from": "Larva",
-      "to": "Alternative mating strategy"
-    },
-    {
-      "from": "Hoverfly",
-      "to": "Evolution (journal)"
-    },
-    {
-      "from": "Contingency (evolutionary biology)",
-      "to": "Evolutionarily stable strategy"
-    },
-    {
-      "from": "Alternatives to Darwinian evolution",
-      "to": "Adaptation"
-    },
-    {
-      "from": "Adaptation",
-      "to": "Adaptation (disambiguation)"
-    },
-    {
-      "from": "Anti-predator adaptation",
-      "to": "Abundance (ecology)"
-    },
-    {
-      "from": "Agroecology",
-      "to": "Apex predator"
-    },
-    {
-      "from": "Agroecology",
-      "to": "Aquatic feeding mechanisms"
-    },
-    {
-      "from": "Agroecology",
-      "to": "Black fly"
-    },
-    {
-      "from": "Alternative mating strategy",
-      "to": "Apex Predator (disambiguation)"
-    },
-    {
-      "from": "Apex Predator (disambiguation)",
-      "to": "Predator (disambiguation)"
-    },
-    {
-      "from": "Apex Predator (disambiguation)",
-      "to": "Superpredators (disambiguation)"
-    },
-    {
-      "from": "Apex Predator (disambiguation)",
-      "to": "Off Color Brewing"
-    },
-    {
-      "from": "Chemical communication in insects",
-      "to": "Aquatic insects"
-    },
-    {
-      "from": "Behavioral ecology",
-      "to": "Abundance (ecology)"
-    },
-    {
-      "from": "Bayesian inference in phylogeny",
-      "to": "Community (ecology)"
-    },
-    {
-      "from": "Evolutionary biology",
-      "to": "Allopatric speciation"
-    },
-    {
-      "from": "Decomposer",
-      "to": "Cephalothorax"
-    },
-    {
-      "from": "Aquatic insect",
-      "to": "Acoustic ecology"
-    },
-    {
-      "from": "Aquatic insect",
-      "to": "Aquatic insects"
-    },
-    {
-      "from": "Aquatic insect",
-      "to": "Aquatic adaptation"
-    },
-    {
-      "from": "Foraging",
-      "to": "Abundance (ecology)"
-    },
-    {
-      "from": "Convergent evolution",
-      "to": "Damselfly"
-    },
-    {
-      "from": "Gene-centered view of evolution",
-      "to": "Adaptation and Natural Selection"
-    },
-    {
-      "from": "Gene-centered view of evolution",
-      "to": "Adaptation"
-    },
-    {
-      "from": "Gene-centered view of evolution",
-      "to": "Adaptationism"
-    },
-    {
-      "from": "Bat wing development",
-      "to": "Adaptation"
-    },
-    {
-      "from": "Ant mimicry",
-      "to": "Society for the Study of Evolution"
-    },
-    {
-      "from": "Arctic ecology",
-      "to": "Agroecology"
-    },
-    {
-      "from": "Arctic ecology",
-      "to": "Applied ecology"
-    },
-    {
-      "from": "Arctic ecology",
-      "to": "Adaptations"
-    },
-    {
-      "from": "Angular velocity",
-      "to": "Blowfly (musician)"
-    },
-    {
-      "from": "Thorax",
-      "to": "Blowfly's Party"
-    },
-    {
-      "from": "Madama Butterfly",
-      "to": "Blowfly's Punk Rock Party"
-    },
-    {
-      "from": "Society for the Study of Evolution",
-      "to": "Evolution (journal)"
-    },
-    {
-      "from": "Society for the Study of Evolution",
-      "to": "Evolutionary biologists"
-    },
-    {
-      "from": "Society for the Study of Evolution",
-      "to": "Evolution"
-    },
-    {
-      "from": "Society for the Study of Evolution",
-      "to": "Evolutionary biology"
-    },
-    {
-      "from": "Off Color Brewing",
-      "to": "Alcohol by volume"
-    },
-    {
-      "from": "Apex Predator – Easy Meat",
-      "to": "Two Brothers Brewing"
-    },
-    {
-      "from": "Animal behaviour",
-      "to": "Allagash Brewing Company"
-    },
-    {
-      "from": "Animal behaviour",
-      "to": "Brewing"
-    },
-    {
-      "from": "Housefly",
-      "to": "Artificial fly"
-    },
-    {
-      "from": "Aileron",
-      "to": "Adaptive compliant wing"
-    },
-    {
-      "from": "Adaptive compliant wing",
-      "to": "Aileron"
-    },
-    {
-      "from": "Adaptive compliant wing",
-      "to": "Aerodynamic drag"
-    },
-    {
-      "from": "Cooperation (evolution)",
-      "to": "Adaptation"
-    },
-    {
-      "from": "Cooperation (evolution)",
-      "to": "Allopatric speciation"
-    },
-    {
-      "from": "Evolution of the horse",
-      "to": "Adaptation"
-    },
-    {
-      "from": "Evolution of the horse",
-      "to": "Allopatric speciation"
-    },
-    {
-      "from": "Spiracle",
-      "to": "Evolutionary arms race"
-    },
-    {
-      "from": "Mosquito",
-      "to": "Sexual antagonistic coevolution"
-    },
-    {
-      "from": "Evolutionarily stable strategy",
-      "to": "Adaptation"
-    },
     {
       "from": "Evolutionary arms race",
       "to": "Anti-predator adaptation"
@@ -16557,8 +16233,458 @@
       "to": "Data validation",
       "kind": "skill_link",
       "skill": "securite_defensive"
+    },
+    {
+      "from": "Housefly",
+      "to": "Aquatic insects"
+    },
+    {
+      "from": "Mosquito",
+      "to": "Aquatic insects"
+    },
+    {
+      "from": "Entomology",
+      "to": "Aquatic insects"
+    },
+    {
+      "from": "Ambush predator",
+      "to": "Aquatic insects"
+    },
+    {
+      "from": "Hoverfly",
+      "to": "Aquatic insects"
+    },
+    {
+      "from": "Apex Predator (disambiguation)",
+      "to": "Aquatic insects"
+    },
+    {
+      "from": "Chewing",
+      "to": "Aerodynamic drag"
+    },
+    {
+      "from": "Adaptive compliant wing",
+      "to": "Aquatic insects"
+    },
+    {
+      "from": "Black fly",
+      "to": "Aquatic insects"
+    },
+    {
+      "from": "Blacker's Art of Fly Making",
+      "to": "Aquatic insects"
+    },
+    {
+      "from": "Blue-winged Olive flies",
+      "to": "Aerodynamic drag"
+    },
+    {
+      "from": "Aerodynamic force",
+      "to": "Predator (disambiguation)"
+    },
+    {
+      "from": "Technical drawing tool",
+      "to": "Aerodynamic drag"
+    },
+    {
+      "from": "Compass (drawing tool)",
+      "to": "Amphibious insect"
+    },
+    {
+      "from": "Blind contour drawing",
+      "to": "Abdomen (insect anatomy)"
+    },
+    {
+      "from": "Saro Windhover",
+      "to": "Aerodynamic drag"
+    },
+    {
+      "from": "Force-directed graph drawing",
+      "to": "Abdomen (insect anatomy)"
+    },
+    {
+      "from": "Architectural drawing",
+      "to": "Aquatic insects"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Fly",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Insect ecology",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Pollination",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Parasitoid",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Annual Review of Entomology",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Evolution of insects",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Insect morphology",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Drafting (aerodynamics)",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Insect mouthparts",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Computational phylogenetics",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Chemical mimicry",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Cephalothorax",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Blue-tailed damselfly",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Alderfly",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Helicopter flight controls",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Insect Week",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Black fly",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Insects in ethics",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Damselfly",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Dragonfly",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Anax (dragonfly)",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Architectural drawing",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Fly",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Wing",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Insect behaviour",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Swarm behaviour",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Mimicry",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Insect morphology",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Aggressive mimicry",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Ant mimicry",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Allopatric speciation",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Ambush predator",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Anti-predator adaptation",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Bayesian inference in phylogeny",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Distance matrices in phylogeny",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Courtship",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Apex Predator (disambiguation)",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Automimicry",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Arthropod head problem",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Foraging",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Black fly",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Saro Windhover",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Area (graph drawing)",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:representation",
+      "to": "Anax (dragonfly)",
+      "kind": "skill_link",
+      "skill": "representation"
+    },
+    {
+      "from": "skill:representation",
+      "to": "Force-directed graph drawing",
+      "kind": "skill_link",
+      "skill": "representation"
+    },
+    {
+      "from": "skill:representation",
+      "to": "Data and information visualization",
+      "kind": "skill_link",
+      "skill": "representation"
+    },
+    {
+      "from": "skill:representation",
+      "to": "Network theory",
+      "kind": "skill_link",
+      "skill": "representation"
+    },
+    {
+      "from": "skill:representation",
+      "to": "International Symposium on Graph Drawing",
+      "kind": "skill_link",
+      "skill": "representation"
+    },
+    {
+      "from": "skill:representation",
+      "to": "Graphics processing unit",
+      "kind": "skill_link",
+      "skill": "representation"
+    },
+    {
+      "from": "skill:representation",
+      "to": "Canvassing",
+      "kind": "skill_link",
+      "skill": "representation"
+    },
+    {
+      "from": "skill:representation",
+      "to": "Network theory of aging",
+      "kind": "skill_link",
+      "skill": "representation"
+    },
+    {
+      "from": "skill:representation",
+      "to": "Visual Studio",
+      "kind": "skill_link",
+      "skill": "representation"
+    },
+    {
+      "from": "skill:raisonnement",
+      "to": "Larva",
+      "kind": "skill_link",
+      "skill": "raisonnement"
+    },
+    {
+      "from": "skill:raisonnement",
+      "to": "Graph database",
+      "kind": "skill_link",
+      "skill": "raisonnement"
+    },
+    {
+      "from": "skill:raisonnement",
+      "to": "Automated reasoning",
+      "kind": "skill_link",
+      "skill": "raisonnement"
+    },
+    {
+      "from": "skill:raisonnement",
+      "to": "Thorax",
+      "kind": "skill_link",
+      "skill": "raisonnement"
+    },
+    {
+      "from": "skill:raisonnement",
+      "to": "Semantic network",
+      "kind": "skill_link",
+      "skill": "raisonnement"
+    },
+    {
+      "from": "skill:securite_defensive",
+      "to": "Technical drawing",
+      "kind": "skill_link",
+      "skill": "securite_defensive"
+    },
+    {
+      "from": "skill:securite_defensive",
+      "to": "Cross-origin resource sharing",
+      "kind": "skill_link",
+      "skill": "securite_defensive"
+    },
+    {
+      "from": "skill:securite_defensive",
+      "to": "Application security",
+      "kind": "skill_link",
+      "skill": "securite_defensive"
+    },
+    {
+      "from": "skill:securite_defensive",
+      "to": "Supply chain security",
+      "kind": "skill_link",
+      "skill": "securite_defensive"
+    },
+    {
+      "from": "skill:securite_defensive",
+      "to": "Secure coding",
+      "kind": "skill_link",
+      "skill": "securite_defensive"
+    },
+    {
+      "from": "skill:securite_defensive",
+      "to": "Data validation",
+      "kind": "skill_link",
+      "skill": "securite_defensive"
     }
   ],
   "dedup_map": {},
-  "updated_at": "2026-11-29T07:15:35.257347+00:00"
+  "updated_at": "2026-11-29T13:41:09.484479+00:00"
 }
