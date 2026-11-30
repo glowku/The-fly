@@ -5360,21 +5360,20 @@
   "What Would a Graph Look Like in This Layout A Machine Learning Approach to Large": {
     "score": 10.0,
     "metrics": {
-      "words": 363,
+      "words": 376,
       "sections": 4,
-      "links": 5,
+      "links": 4,
       "link_list": [
-        "Template-Based Graph Clustering",
-        "Semantic network",
         "Diagrammatology",
-        "What Would a Graph Look Like in This Layout A Machine Learning Approach to Large",
-        "Network theory in risk assessment"
+        "Network theory in risk assessment",
+        "Template-Based Graph Clustering",
+        "Semantic network"
       ],
-      "diversity": 0.69,
+      "diversity": 0.742,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-11-30T03:38:55.401445+00:00"
+    "updated_at": "2026-11-30T03:41:10.763281+00:00"
   },
   "Domain-specific information retrieval": {
     "score": 9.5,
