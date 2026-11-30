@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-11-29 22:30:38 UTC
+**Dernière mise à jour** : 2026-11-30 06:35:55 UTC
 
 ## Objectif de l'agent
 
@@ -10,21 +10,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 
 | Objectif | Cible | Actuel |
 |----------|-------|--------|
-| Score global | maximiser | **32.32** |
-| Concepts traités | 200 | **166** |
+| Score global | maximiser | **32.125** |
+| Concepts traités | 200 | **165** |
 | Qualité moyenne | ≥ 7.5 | **9.73/10** |
 
 ## Métriques actuelles
 
 | Métrique | Valeur |
 |----------|--------|
-| Concepts traités (nœuds) | **166** |
+| Concepts traités (nœuds) | **165** |
 | Arêtes du graphe | 252 |
 | Frontière (à explorer) | 16 |
 | Profondeur max | 10 |
 | Score qualité moyen | **9.73/10** |
-| Score objectif (coverage × quality) | **32.32** |
-| Actions dernières 24 h | 101 |
+| Score objectif (coverage × quality) | **32.125** |
+| Actions dernières 24 h | 116 |
 
 ## Répartition de la qualité
 
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-11-29T21:57:10  auto_learn_cyc  
-2026-11-29T21:57:12  triage_restore  
-2026-11-29T21:57:12  triage          
-2026-11-29T21:58:20  skill_reinforc  
-2026-11-29T21:58:20  skill_learn_ar  Challenges for Inclusion in Software Engineering: The Case of the Emerging Papua New Guinean Society
-2026-11-29T21:59:30  auto_learn_cyc  
-2026-11-29T22:00:39  skill_reinforc  
-2026-11-29T22:00:39  skill_learn_ar  SecuCode: Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computational RFID Devices
-2026-11-29T22:01:49  auto_learn_cyc  
-2026-11-29T22:01:51  triage_restore  
-2026-11-29T22:01:51  triage          
-2026-11-29T22:02:59  skill_reinforc  
-2026-11-29T22:02:59  skill_learn_ar  Navigating the State of Cognitive Flow: Context-Aware AI Interventions for Effective Reasoning Support
-2026-11-29T22:04:09  auto_learn_cyc  
-2026-11-29T22:22:50  parallel_learn  
+2026-11-30T03:38:45  triage          
+2026-11-30T03:38:52  skill_reinforc  
+2026-11-30T03:38:52  skill_learn_ar  What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization
+2026-11-30T03:40:04  auto_learn_cyc  
+2026-11-30T03:41:09  skill_reinforc  
+2026-11-30T03:41:09  skill_learn_ar  What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization
+2026-11-30T03:42:17  auto_learn_cyc  
+2026-11-30T03:42:19  triage_restore  
+2026-11-30T03:42:19  triage          
+2026-11-30T03:44:30  auto_learn_cyc  
+2026-11-30T03:46:40  auto_learn_cyc  
+2026-11-30T03:46:42  triage_restore  
+2026-11-30T03:46:42  triage          
+2026-11-30T03:48:51  auto_learn_cyc  
+2026-11-30T05:16:19  parallel_learn  
 ```
 
 ## Architecture de l'agent
