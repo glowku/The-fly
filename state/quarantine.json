@@ -6459,14 +6459,6 @@
   },
   "edges": [
     {
-      "from": "Behavioral neuroscience",
-      "to": "Cognitive behavioral analysis system of psychotherapy"
-    },
-    {
-      "from": "Applied behavior analysis",
-      "to": "Dialectical behavior therapy"
-    },
-    {
       "from": "Behavioral Ecology (journal)",
       "to": "Evolutionary biology"
     },
@@ -16937,8 +16929,16 @@
       "to": "Data validation",
       "kind": "skill_link",
       "skill": "securite_defensive"
+    },
+    {
+      "from": "Flight plan",
+      "to": "Flight-Plan"
+    },
+    {
+      "from": "Flight plan",
+      "to": "Flight dispatcher"
     }
   ],
   "dedup_map": {},
-  "updated_at": "2026-11-30T15:59:03.448527+00:00"
+  "updated_at": "2026-11-30T16:03:28.694583+00:00"
 }
