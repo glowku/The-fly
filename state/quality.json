@@ -7259,5 +7259,26 @@
       "has_h1": true
     },
     "updated_at": "2026-11-29T21:56:03.380302+00:00"
+  },
+  "Plan": {
+    "score": 10.0,
+    "metrics": {
+      "words": 377,
+      "sections": 4,
+      "links": 7,
+      "link_list": [
+        "Network theory in risk assessment",
+        "Insect flight",
+        "Apex Predator – Easy Meat",
+        "Windhover",
+        "Semantic network",
+        "Template-Based Graph Clustering",
+        "Anti-predator adaptation"
+      ],
+      "diversity": 0.745,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-11-30T15:00:59.795206+00:00"
   }
 }
