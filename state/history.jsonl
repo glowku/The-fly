@@ -8933,3 +8933,5 @@
 {"ts": "2026-11-30T13:04:51.445722+00:00", "type": "plan", "title": "ArXiv", "action": "branch", "priority": 135.7, "reason": "leaf_no_children", "skill": "recherche_web", "relevance": 0.316}
 {"ts": "2026-11-30T13:04:51.796469+00:00", "type": "skill_reinforce", "skill": "recherche_web", "new_level": 8.59, "article": "ArXiv"}
 {"ts": "2026-11-30T13:04:51.796539+00:00", "type": "branch", "title": "ArXiv", "children_discovered": 0, "skill": "recherche_web"}
+{"ts": "2026-11-30T14:59:33.293031+00:00", "type": "skill_reinforce", "skill": "code_et_outils", "new_level": 8.68, "article": "challenges-for-inclusion-in-software-engineering-the-case-of-the-emerg"}
+{"ts": "2026-11-30T14:59:33.293122+00:00", "type": "skill_learn_arxiv", "skill": "code_et_outils", "title": "Challenges for Inclusion in Software Engineering: The Case of the Emerging Papua New Guinean Society", "url": "https://arxiv.org/abs/1911.04016v2"}
