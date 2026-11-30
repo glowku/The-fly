@@ -7298,5 +7298,24 @@
       "has_h1": true
     },
     "updated_at": "2026-11-30T16:03:21.736701+00:00"
+  },
+  "Flight level": {
+    "score": 10.0,
+    "metrics": {
+      "words": 327,
+      "sections": 4,
+      "links": 5,
+      "link_list": [
+        "Plan",
+        "Flight plan",
+        "Insect flight",
+        "Network theory in risk assessment",
+        "Diagrammatology"
+      ],
+      "diversity": 0.683,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-11-30T16:07:47.811105+00:00"
   }
 }
