@@ -6058,33 +6058,32 @@
     },
     "Challenges for Inclusion in Software Engineering The Case of the Emerging Papua": {
       "depth": 2,
-      "created_at": "2026-11-29T21:58:22.795834+00:00",
+      "created_at": "2026-11-30T14:59:35.232189+00:00",
       "sources": [
         "https://arxiv.org/abs/1911.04016v2"
       ],
-      "updated_at": "2026-11-29T21:58:22.795840+00:00",
-      "quarantined_at": "2026-11-29T22:01:51.406484+00:00",
+      "updated_at": "2026-11-30T14:59:35.232195+00:00",
+      "quarantined_at": "2026-11-30T15:59:03.438091+00:00",
       "reason": "junk",
       "prev_quality": {
         "score": 10.0,
         "metrics": {
-          "words": 437,
+          "words": 343,
           "sections": 4,
-          "links": 7,
+          "links": 6,
           "link_list": [
-            "Semantic network",
-            "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat",
-            "Template-Based Graph Clustering",
+            "Network theory in risk assessment",
+            "Insect flight",
+            "Blind contour drawing",
             "Diagrammatology",
-            "Secure coding",
-            "Visual Studio",
-            "Network theory in risk assessment"
+            "Semantic network",
+            "Template-Based Graph Clustering"
           ],
-          "diversity": 0.791,
+          "diversity": 0.863,
           "has_placeholder": false,
           "has_h1": true
         },
-        "updated_at": "2026-11-29T21:58:22.794858+00:00"
+        "updated_at": "2026-11-30T14:59:35.231340+00:00"
       }
     },
     "Citation": {
@@ -6361,7 +6360,7 @@
       "kind": "skill",
       "skill": "ecologie",
       "level": 9.34,
-      "quarantined_at": "2026-11-29T21:53:37.515735+00:00",
+      "quarantined_at": "2026-11-30T15:59:03.438060+00:00",
       "reason": "low_rel=0.0",
       "prev_quality": null
     },
@@ -6370,7 +6369,7 @@
       "kind": "skill",
       "skill": "comportement",
       "level": 9.32,
-      "quarantined_at": "2026-11-29T21:53:37.515765+00:00",
+      "quarantined_at": "2026-11-30T15:59:03.438078+00:00",
       "reason": "low_rel=0.0",
       "prev_quality": null
     },
@@ -6378,8 +6377,8 @@
       "depth": 0,
       "kind": "skill",
       "skill": "representation",
-      "level": 8.36,
-      "quarantined_at": "2026-11-29T21:53:37.515770+00:00",
+      "level": 8.61,
+      "quarantined_at": "2026-11-30T15:59:03.438082+00:00",
       "reason": "low_rel=0.0",
       "prev_quality": null
     },
@@ -6387,8 +6386,8 @@
       "depth": 0,
       "kind": "skill",
       "skill": "raisonnement",
-      "level": 8.4,
-      "quarantined_at": "2026-11-29T21:53:37.515774+00:00",
+      "level": 8.55,
+      "quarantined_at": "2026-11-30T15:59:03.438087+00:00",
       "reason": "low_rel=0.0",
       "prev_quality": null
     },
@@ -6396,8 +6395,8 @@
       "depth": 0,
       "kind": "skill",
       "skill": "securite_defensive",
-      "level": 8.38,
-      "quarantined_at": "2026-11-29T21:53:37.515777+00:00",
+      "level": 8.53,
+      "quarantined_at": "2026-11-30T15:59:03.438089+00:00",
       "reason": "low_rel=0.0",
       "prev_quality": null
     },
@@ -6459,334 +6458,6 @@
     }
   },
   "edges": [
-    {
-      "from": "Climate change adaptation",
-      "to": "Behavioral economics"
-    },
-    {
-      "from": "Entomology",
-      "to": "Antecedent (behavioral psychology)"
-    },
-    {
-      "from": "Animal sexual behaviour",
-      "to": "Association for Behavior Analysis International"
-    },
-    {
-      "from": "Comfort behaviour in animals",
-      "to": "Behavior (disambiguation)"
-    },
-    {
-      "from": "Batesian mimicry",
-      "to": "Behavior informatics"
-    },
-    {
-      "from": "Arthropod mouthparts",
-      "to": "Behavior selection algorithm"
-    },
-    {
-      "from": "Adaptation (eye)",
-      "to": "Behavior analysis (disambiguation)"
-    },
-    {
-      "from": "AD Flying Boat",
-      "to": "Behavioral neuroscience"
-    },
-    {
-      "from": "AD Flying Boat",
-      "to": "Behavioral pattern"
-    },
-    {
-      "from": "Domain adaptation",
-      "to": "Behaviorism"
-    },
-    {
-      "from": "Ecosystem-based adaptation",
-      "to": "Behavioral cusp"
-    },
-    {
-      "from": "Biological pest control",
-      "to": "A Behavioral Theory of the Firm"
-    },
-    {
-      "from": "Behavioral endocrinology",
-      "to": "Behavior"
-    },
-    {
-      "from": "Literary adaptation",
-      "to": "Evolutionary psychology"
-    },
-    {
-      "from": "Evolutionary psychology",
-      "to": "Adaptationist"
-    },
-    {
-      "from": "Evolutionary psychology",
-      "to": "Allopatric speciation"
-    },
-    {
-      "from": "Evolutionary psychology",
-      "to": "Adaptationism"
-    },
-    {
-      "from": "Bonefish fly patterns",
-      "to": "Alexandra (wet fly)"
-    },
-    {
-      "from": "Bonefish fly patterns",
-      "to": "Bibliography of fly fishing"
-    },
-    {
-      "from": "Bonefish fly patterns",
-      "to": "Artificial fly"
-    },
-    {
-      "from": "Bonefish fly patterns",
-      "to": "Bibliography of fly fishing (species related)"
-    },
-    {
-      "from": "Acoustic ecology",
-      "to": "Aquatic adaptation"
-    },
-    {
-      "from": "Antecedent (behavioral psychology)",
-      "to": "Learned behaviors"
-    },
-    {
-      "from": "Alexandra (wet fly)",
-      "to": "Bibliography of fly fishing (species related)"
-    },
-    {
-      "from": "Alexandra (wet fly)",
-      "to": "Blacker's Art of Fly Making"
-    },
-    {
-      "from": "Alexandra (wet fly)",
-      "to": "Bamboo fly rod"
-    },
-    {
-      "from": "Alexandra (wet fly)",
-      "to": "Bibliography of fly fishing"
-    },
-    {
-      "from": "Alexandra (wet fly)",
-      "to": "Bibliography of fly fishing (fly tying, stories, fiction)"
-    },
-    {
-      "from": "Alexandra (wet fly)",
-      "to": "Blue-winged Olive flies"
-    },
-    {
-      "from": "Alexandra (wet fly)",
-      "to": "Adams (dry fly)"
-    },
-    {
-      "from": "Disease ecology",
-      "to": "Adaptation"
-    },
-    {
-      "from": "Disease ecology",
-      "to": "Applied ecology"
-    },
-    {
-      "from": "Disease ecology",
-      "to": "Arctic ecology"
-    },
-    {
-      "from": "Disease ecology",
-      "to": "Autecology"
-    },
-    {
-      "from": "Behavior (disambiguation)",
-      "to": "Behavioralism"
-    },
-    {
-      "from": "Behavior (disambiguation)",
-      "to": "Behaviorism"
-    },
-    {
-      "from": "List of flying boats and floatplanes",
-      "to": "AD Flying Boat"
-    },
-    {
-      "from": "Behavior selection algorithm",
-      "to": "Behavior tree (artificial intelligence, robotics and control)"
-    },
-    {
-      "from": "Behavior selection algorithm",
-      "to": "Behavioral modeling language"
-    },
-    {
-      "from": "Behavior selection algorithm",
-      "to": "Behavioral modeling in hydrology"
-    },
-    {
-      "from": "Behavior selection algorithm",
-      "to": "Behavioral modeling"
-    },
-    {
-      "from": "Chemical mimicry",
-      "to": "Behavioral modeling in computer-aided design"
-    },
-    {
-      "from": "Behavior analysis (disambiguation)",
-      "to": "Behavior analysis of child development"
-    },
-    {
-      "from": "Behavior analysis (disambiguation)",
-      "to": "Behaviorism"
-    },
-    {
-      "from": "Behavior analysis (disambiguation)",
-      "to": "Clinical behavior analysis"
-    },
-    {
-      "from": "Behavior analysis (disambiguation)",
-      "to": "Professional practice of behavior analysis"
-    },
-    {
-      "from": "Behavior analysis (disambiguation)",
-      "to": "Licensed behavior analyst"
-    },
-    {
-      "from": "Behavior analysis (disambiguation)",
-      "to": "Quantitative analysis of behavior"
-    },
-    {
-      "from": "Behavior analysis (disambiguation)",
-      "to": "Applied behavior analysis"
-    },
-    {
-      "from": "Behavior analysis (disambiguation)",
-      "to": "Behavioral analytics"
-    },
-    {
-      "from": "Behavior analysis (disambiguation)",
-      "to": "User behavior analytics"
-    },
-    {
-      "from": "Behavior tree (artificial intelligence, robotics and control)",
-      "to": "Behavior model"
-    },
-    {
-      "from": "Behavioral cusp",
-      "to": "Adaptive behaviors"
-    },
-    {
-      "from": "Behavioral cusp",
-      "to": "Behaviorism"
-    },
-    {
-      "from": "Behavioral cusp",
-      "to": "Behavior analysis"
-    },
-    {
-      "from": "Catskill Fly Fishing Center and Museum",
-      "to": "Blacker's Art of Fly Making"
-    },
-    {
-      "from": "Catskill Fly Fishing Center and Museum",
-      "to": "Artificial fly"
-    },
-    {
-      "from": "Catskill Fly Fishing Center and Museum",
-      "to": "Blue-winged Olive flies"
-    },
-    {
-      "from": "Catskill Fly Fishing Center and Museum",
-      "to": "Bibliography of fly fishing (fly tying, stories, fiction)"
-    },
-    {
-      "from": "Clinical behavior analysis",
-      "to": "Applied behavior analysis"
-    },
-    {
-      "from": "Clinical behavior analysis",
-      "to": "Association for Behavior Analysis International"
-    },
-    {
-      "from": "Evolutionary anachronism",
-      "to": "Association for Contextual Behavioral Science"
-    },
-    {
-      "from": "Quantitative analysis of behavior",
-      "to": "Behavioral economics"
-    },
-    {
-      "from": "Brewing",
-      "to": "Experimental analysis of behavior"
-    },
-    {
-      "from": "Behaviour therapy",
-      "to": "Applied behavior analysis"
-    },
-    {
-      "from": "Professional practice of behavior analysis",
-      "to": "Applied behavior analysis"
-    },
-    {
-      "from": "Desert ecology",
-      "to": "Chemical ecology"
-    },
-    {
-      "from": "Desert ecology",
-      "to": "Autecology"
-    },
-    {
-      "from": "Desert ecology",
-      "to": "Arctic ecology"
-    },
-    {
-      "from": "Desert ecology",
-      "to": "Agroecology"
-    },
-    {
-      "from": "Desert ecology",
-      "to": "Applied ecology"
-    },
-    {
-      "from": "Community (ecology)",
-      "to": "Adaptation"
-    },
-    {
-      "from": "Community (ecology)",
-      "to": "Anti-predator adaptation"
-    },
-    {
-      "from": "Behavioral ecology (disambiguation)",
-      "to": "Behavioral Ecology (journal)"
-    },
-    {
-      "from": "Behavioral ecology (disambiguation)",
-      "to": "Behavioral Ecology and Sociobiology"
-    },
-    {
-      "from": "Behavioral ecology (disambiguation)",
-      "to": "Behavioral ecology"
-    },
-    {
-      "from": "Licensed behavior analyst",
-      "to": "Behavior analysis"
-    },
-    {
-      "from": "Licensed behavior analyst",
-      "to": "Behavior therapy"
-    },
-    {
-      "from": "Licensed behavior analyst",
-      "to": "Behavioral engineering"
-    },
-    {
-      "from": "Licensed behavior analyst",
-      "to": "Association for Behavior Analysis International"
-    },
-    {
-      "from": "Behavior analysis of child development",
-      "to": "Behavior therapy"
-    },
-    {
-      "from": "American Museum of Fly Fishing",
-      "to": "Behavioral activation"
-    },
     {
       "from": "Behavioral neuroscience",
       "to": "Cognitive behavioral analysis system of psychotherapy"
@@ -16810,8 +16481,464 @@
       "to": "Data validation",
       "kind": "skill_link",
       "skill": "securite_defensive"
+    },
+    {
+      "from": "Housefly",
+      "to": "Aquatic insects"
+    },
+    {
+      "from": "Mosquito",
+      "to": "Aquatic insects"
+    },
+    {
+      "from": "Entomology",
+      "to": "Aquatic insects"
+    },
+    {
+      "from": "Ambush predator",
+      "to": "Aquatic insects"
+    },
+    {
+      "from": "Hoverfly",
+      "to": "Aquatic insects"
+    },
+    {
+      "from": "Apex Predator (disambiguation)",
+      "to": "Aquatic insects"
+    },
+    {
+      "from": "Chewing",
+      "to": "Aerodynamic drag"
+    },
+    {
+      "from": "Adaptive compliant wing",
+      "to": "Aquatic insects"
+    },
+    {
+      "from": "Black fly",
+      "to": "Aquatic insects"
+    },
+    {
+      "from": "Blacker's Art of Fly Making",
+      "to": "Aquatic insects"
+    },
+    {
+      "from": "Blue-winged Olive flies",
+      "to": "Aerodynamic drag"
+    },
+    {
+      "from": "Aerodynamic force",
+      "to": "Predator (disambiguation)"
+    },
+    {
+      "from": "Technical drawing tool",
+      "to": "Aerodynamic drag"
+    },
+    {
+      "from": "Compass (drawing tool)",
+      "to": "Amphibious insect"
+    },
+    {
+      "from": "Blind contour drawing",
+      "to": "Abdomen (insect anatomy)"
+    },
+    {
+      "from": "Saro Windhover",
+      "to": "Aerodynamic drag"
+    },
+    {
+      "from": "Force-directed graph drawing",
+      "to": "Abdomen (insect anatomy)"
+    },
+    {
+      "from": "Architectural drawing",
+      "to": "Aquatic insects"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Fly",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Insect ecology",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Pollination",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Parasitoid",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Annual Review of Entomology",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Evolution of insects",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Insect morphology",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Drafting (aerodynamics)",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Insect mouthparts",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Computational phylogenetics",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Chemical mimicry",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Cephalothorax",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Blue-tailed damselfly",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Alderfly",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Helicopter flight controls",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Insect Week",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Black fly",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Insects in ethics",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Damselfly",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Dragonfly",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Anax (dragonfly)",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:ecologie",
+      "to": "Architectural drawing",
+      "kind": "skill_link",
+      "skill": "ecologie"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Fly",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Wing",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Insect behaviour",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Swarm behaviour",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Mimicry",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Insect morphology",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Aggressive mimicry",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Ant mimicry",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Allopatric speciation",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Ambush predator",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Anti-predator adaptation",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Bayesian inference in phylogeny",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Distance matrices in phylogeny",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Courtship",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Apex Predator (disambiguation)",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Automimicry",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Arthropod head problem",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Foraging",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Black fly",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Saro Windhover",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:comportement",
+      "to": "Area (graph drawing)",
+      "kind": "skill_link",
+      "skill": "comportement"
+    },
+    {
+      "from": "skill:representation",
+      "to": "Anax (dragonfly)",
+      "kind": "skill_link",
+      "skill": "representation"
+    },
+    {
+      "from": "skill:representation",
+      "to": "Force-directed graph drawing",
+      "kind": "skill_link",
+      "skill": "representation"
+    },
+    {
+      "from": "skill:representation",
+      "to": "Data and information visualization",
+      "kind": "skill_link",
+      "skill": "representation"
+    },
+    {
+      "from": "skill:representation",
+      "to": "Network theory",
+      "kind": "skill_link",
+      "skill": "representation"
+    },
+    {
+      "from": "skill:representation",
+      "to": "International Symposium on Graph Drawing",
+      "kind": "skill_link",
+      "skill": "representation"
+    },
+    {
+      "from": "skill:representation",
+      "to": "Graphics processing unit",
+      "kind": "skill_link",
+      "skill": "representation"
+    },
+    {
+      "from": "skill:representation",
+      "to": "Canvassing",
+      "kind": "skill_link",
+      "skill": "representation"
+    },
+    {
+      "from": "skill:representation",
+      "to": "Network theory of aging",
+      "kind": "skill_link",
+      "skill": "representation"
+    },
+    {
+      "from": "skill:representation",
+      "to": "Visual Studio",
+      "kind": "skill_link",
+      "skill": "representation"
+    },
+    {
+      "from": "skill:representation",
+      "to": "Network theory in risk assessment",
+      "kind": "skill_link",
+      "skill": "representation"
+    },
+    {
+      "from": "skill:raisonnement",
+      "to": "Larva",
+      "kind": "skill_link",
+      "skill": "raisonnement"
+    },
+    {
+      "from": "skill:raisonnement",
+      "to": "Graph database",
+      "kind": "skill_link",
+      "skill": "raisonnement"
+    },
+    {
+      "from": "skill:raisonnement",
+      "to": "Automated reasoning",
+      "kind": "skill_link",
+      "skill": "raisonnement"
+    },
+    {
+      "from": "skill:raisonnement",
+      "to": "Thorax",
+      "kind": "skill_link",
+      "skill": "raisonnement"
+    },
+    {
+      "from": "skill:raisonnement",
+      "to": "Semantic network",
+      "kind": "skill_link",
+      "skill": "raisonnement"
+    },
+    {
+      "from": "skill:securite_defensive",
+      "to": "Technical drawing",
+      "kind": "skill_link",
+      "skill": "securite_defensive"
+    },
+    {
+      "from": "skill:securite_defensive",
+      "to": "Cross-origin resource sharing",
+      "kind": "skill_link",
+      "skill": "securite_defensive"
+    },
+    {
+      "from": "skill:securite_defensive",
+      "to": "Application security",
+      "kind": "skill_link",
+      "skill": "securite_defensive"
+    },
+    {
+      "from": "skill:securite_defensive",
+      "to": "Supply chain security",
+      "kind": "skill_link",
+      "skill": "securite_defensive"
+    },
+    {
+      "from": "skill:securite_defensive",
+      "to": "Secure coding",
+      "kind": "skill_link",
+      "skill": "securite_defensive"
+    },
+    {
+      "from": "skill:securite_defensive",
+      "to": "Data validation",
+      "kind": "skill_link",
+      "skill": "securite_defensive"
     }
   ],
   "dedup_map": {},
-  "updated_at": "2026-11-30T08:05:55.324600+00:00"
+  "updated_at": "2026-11-30T15:59:03.448527+00:00"
 }
