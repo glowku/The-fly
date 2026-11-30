@@ -7317,5 +7317,24 @@
       "has_h1": true
     },
     "updated_at": "2026-11-30T16:07:47.811105+00:00"
+  },
+  "Flight planning": {
+    "score": 10.0,
+    "metrics": {
+      "words": 336,
+      "sections": 4,
+      "links": 5,
+      "link_list": [
+        "Flight level",
+        "Plan",
+        "Flight plan",
+        "Network theory in risk assessment",
+        "Diagrammatology"
+      ],
+      "diversity": 0.738,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-11-30T16:10:03.205998+00:00"
   }
 }

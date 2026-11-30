@@ -110,7 +110,7 @@
     "last_reinforced": "2026-11-14T20:53:23.735027+00:00"
   },
   "ecologie": {
-    "level": 9.34,
+    "level": 9.44,
     "description": "Rôle écologique, habitats, interactions",
     "keywords": [
       "ecology",
@@ -142,9 +142,10 @@
       "Damselfly",
       "Dragonfly",
       "Anax (dragonfly)",
-      "Architectural drawing"
+      "Architectural drawing",
+      "Flight planning"
     ],
-    "last_reinforced": "2026-11-08T21:58:37.883319+00:00"
+    "last_reinforced": "2026-11-30T16:10:03.327462+00:00"
   },
   "evolution": {
     "level": 9.41,
