@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-11-30 06:35:55 UTC
+**Dernière mise à jour** : 2026-11-30 20:52:49 UTC
 
 ## Objectif de l'agent
 
@@ -10,27 +10,27 @@ Formule d'optimisation : `coverage_factor × average_quality`
 
 | Objectif | Cible | Actuel |
 |----------|-------|--------|
-| Score global | maximiser | **32.125** |
-| Concepts traités | 200 | **165** |
-| Qualité moyenne | ≥ 7.5 | **9.73/10** |
+| Score global | maximiser | **32.927** |
+| Concepts traités | 200 | **169** |
+| Qualité moyenne | ≥ 7.5 | **9.74/10** |
 
 ## Métriques actuelles
 
 | Métrique | Valeur |
 |----------|--------|
-| Concepts traités (nœuds) | **165** |
-| Arêtes du graphe | 252 |
-| Frontière (à explorer) | 16 |
+| Concepts traités (nœuds) | **169** |
+| Arêtes du graphe | 256 |
+| Frontière (à explorer) | 17 |
 | Profondeur max | 10 |
-| Score qualité moyen | **9.73/10** |
-| Score objectif (coverage × quality) | **32.125** |
-| Actions dernières 24 h | 116 |
+| Score qualité moyen | **9.74/10** |
+| Score objectif (coverage × quality) | **32.927** |
+| Actions dernières 24 h | 103 |
 
 ## Répartition de la qualité
 
 | Niveau | Nombre d'articles |
 |--------|-------------------|
-| Excellent (≥ 8) | 356 |
+| Excellent (≥ 8) | 360 |
 | Bon (6 – 8) | 8 |
 | Moyen (4 – 6) | 4 |
 | Faible (< 4) | 0 |
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-11-30T03:38:45  triage          
-2026-11-30T03:38:52  skill_reinforc  
-2026-11-30T03:38:52  skill_learn_ar  What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization
-2026-11-30T03:40:04  auto_learn_cyc  
-2026-11-30T03:41:09  skill_reinforc  
-2026-11-30T03:41:09  skill_learn_ar  What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization
-2026-11-30T03:42:17  auto_learn_cyc  
-2026-11-30T03:42:19  triage_restore  
-2026-11-30T03:42:19  triage          
-2026-11-30T03:44:30  auto_learn_cyc  
-2026-11-30T03:46:40  auto_learn_cyc  
-2026-11-30T03:46:42  triage_restore  
-2026-11-30T03:46:42  triage          
-2026-11-30T03:48:51  auto_learn_cyc  
-2026-11-30T05:16:19  parallel_learn  
+2026-11-30T16:03:21  skill_reinforc  
+2026-11-30T16:03:26  auto_learn_exp  Flight plan score=10.0
+2026-11-30T16:03:26  auto_learn_cyc  
+2026-11-30T16:03:28  triage_restore  
+2026-11-30T16:03:28  triage          
+2026-11-30T16:05:37  auto_learn_cyc  
+2026-11-30T16:07:47  skill_reinforc  
+2026-11-30T16:07:49  auto_learn_exp  Flight level score=10.0
+2026-11-30T16:07:49  auto_learn_cyc  
+2026-11-30T16:07:51  triage_restore  
+2026-11-30T16:07:51  triage          
+2026-11-30T16:10:03  skill_reinforc  
+2026-11-30T16:10:06  auto_learn_exp  Flight planning score=10.0
+2026-11-30T16:10:06  auto_learn_cyc  
+2026-11-30T17:51:49  parallel_learn  
 ```
 
 ## Architecture de l'agent
