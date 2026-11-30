@@ -8956,3 +8956,4 @@
 {"ts": "2026-11-30T16:10:03.327941+00:00", "type": "skill_reinforce", "skill": "ecologie", "new_level": 9.44, "article": "Flight planning"}
 {"ts": "2026-11-30T16:10:06.309627+00:00", "type": "auto_learn_expand", "title": "Flight planning", "skill": "ecologie", "score": 10.0, "objective": 32.927}
 {"ts": "2026-11-30T16:10:06.310577+00:00", "type": "auto_learn_cycle", "cycle": 5, "actions": [{"wiki_learn": true}]}
+{"ts": "2026-11-30T17:51:49.615591+00:00", "type": "parallel_learn", "skill": "recherche_web", "learned": 0, "workers": 4, "parent": "Thorax"}
