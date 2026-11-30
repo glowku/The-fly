@@ -6007,19 +6007,23 @@
     "updated_at": "2026-11-09T01:37:45.792224+00:00"
   },
   "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat": {
-    "score": 8.5,
+    "score": 10.0,
     "metrics": {
-      "words": 327,
+      "words": 339,
       "sections": 4,
-      "links": 1,
+      "links": 5,
       "link_list": [
-        "Secure coding"
+        "Network theory in risk assessment",
+        "Insect flight",
+        "Blind contour drawing",
+        "Semantic network",
+        "Template-Based Graph Clustering"
       ],
-      "diversity": 0.792,
+      "diversity": 0.787,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-11-29T22:00:42.019645+00:00"
+    "updated_at": "2026-11-30T15:00:20.217052+00:00"
   },
   "Neural ranking models for document retrieval": {
     "score": 10.0,
