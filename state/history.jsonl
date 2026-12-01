@@ -8974,3 +8974,6 @@
 {"ts": "2026-11-30T22:27:20.005591+00:00", "type": "auto_learn_cycle", "cycle": 1, "actions": [{"wiki_learn": false}]}
 {"ts": "2026-12-01T03:13:27.950393+00:00", "type": "densify_edges", "added": 19, "orphans_before": 2, "edges_after": 275}
 {"ts": "2026-12-01T03:13:27.952658+00:00", "type": "inject_skill_nodes", "nodes": 5, "edges": 68}
+{"ts": "2026-12-01T04:04:55.492636+00:00", "type": "plan", "title": "ArXiv", "action": "branch", "priority": 135.8, "reason": "leaf_no_children", "skill": "recherche_web", "relevance": 0.317}
+{"ts": "2026-12-01T04:04:55.839133+00:00", "type": "skill_reinforce", "skill": "recherche_web", "new_level": 8.69, "article": "ArXiv"}
+{"ts": "2026-12-01T04:04:55.839186+00:00", "type": "branch", "title": "ArXiv", "children_discovered": 0, "skill": "recherche_web"}
