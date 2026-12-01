@@ -8991,3 +8991,5 @@
 {"ts": "2026-12-01T07:14:51.830316+00:00", "type": "skill_reinforce", "skill": "raisonnement", "new_level": 8.8, "article": "navigating-the-state-of-cognitive-flow-context-aware-ai-interventions-"}
 {"ts": "2026-12-01T07:14:51.830390+00:00", "type": "skill_learn_arxiv", "skill": "raisonnement", "title": "Navigating the State of Cognitive Flow: Context-Aware AI Interventions for Effective Reasoning Support", "url": "https://arxiv.org/abs/2504.16021v1"}
 {"ts": "2026-12-01T07:16:03.134151+00:00", "type": "auto_learn_cycle", "cycle": 3, "actions": [{"wiki_learn": false}]}
+{"ts": "2026-12-01T07:17:12.158301+00:00", "type": "skill_reinforce", "skill": "code_et_outils", "new_level": 8.83, "article": "challenges-for-inclusion-in-software-engineering-the-case-of-the-emerg"}
+{"ts": "2026-12-01T07:17:12.158372+00:00", "type": "skill_learn_arxiv", "skill": "code_et_outils", "title": "Challenges for Inclusion in Software Engineering: The Case of the Emerging Papua New Guinean Society", "url": "https://arxiv.org/abs/1911.04016v2"}

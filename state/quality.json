@@ -6616,22 +6616,22 @@
   "Challenges for Inclusion in Software Engineering The Case of the Emerging Papua": {
     "score": 10.0,
     "metrics": {
-      "words": 343,
+      "words": 374,
       "sections": 4,
       "links": 6,
       "link_list": [
-        "Network theory in risk assessment",
-        "Insect flight",
-        "Blind contour drawing",
-        "Diagrammatology",
+        "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat",
         "Semantic network",
-        "Template-Based Graph Clustering"
+        "Diagrammatology",
+        "Network theory in risk assessment",
+        "Template-Based Graph Clustering",
+        "Flight plan"
       ],
-      "diversity": 0.863,
+      "diversity": 0.829,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-11-30T14:59:35.231340+00:00"
+    "updated_at": "2026-12-01T07:17:14.431819+00:00"
   },
   "Query expansion": {
     "score": 10.0,

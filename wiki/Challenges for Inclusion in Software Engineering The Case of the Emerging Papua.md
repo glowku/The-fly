@@ -1,24 +1,23 @@
 # Challenges for Inclusion in Software Engineering: The Case of the Emerging Papua New Guinean Society
 
-Papouasie-Nouvelle-Guinée (PNG) se trouve à un tournant où le logiciel devient un moteur économique et un levier de changement social. Le présent article synthétise les résultats d’une étude qualitative menée lors d’un atelier de génie logiciel, visant à identifier les obstacles et les opportunités pour une inclusion effective de la communauté locale dans l’industrie mondiale du logiciel.
+Le logiciel constitue aujourd’hui un pilier économique et un levier de transformation sociale. Dans ce contexte, la Papouasie-Nouvelle-Guinée (PNG) se trouve à un tournant crucial, cherchant à intégrer l’industrie mondiale du logiciel. Cette étude, présentée sous forme d’article arXiv, analyse les obstacles et les opportunités rencontrés par la communauté locale en menant un atelier de génie logiciel et en recourant à des méthodes qualitatives.
 
 ## Contexte et méthodologie
 
-L’étude s’est déroulée autour d’un atelier réunissant des acteurs locaux et internationaux. Trois présentations ont été enregistrées, complétées par un questionnaire adressé à 52 participants et une séance de focus group approfondie avec cinq intervenants locaux. Les données ont été analysées thématiquement, permettant de distinguer les barrières structurelles, culturelles et techniques, ainsi que les leviers d’opportunité identifiés par les participants.
+L’atelier a rassemblé trois conférenciers internationaux et 52 participants locaux, complété par un questionnaire et une séance de focus group avec cinq acteurs clés. Les données ont été traitées par une analyse thématique, utilisant des outils de [[Semantic network]] et de [[Template-Based Graph Clustering]] pour identifier les thèmes récurrents. Cette approche a permis de cartographier les barrières structurelles, culturelles et techniques qui freinent l’adoption du logiciel à l’échelle nationale.
 
-## Enjeux et opportunités
+## Défis et opportunités identifiés
 
-Les principaux défis identifiés comprennent un accès limité aux ressources éducatives, une infrastructure numérique fragmentée et des disparités linguistiques qui entravent la collaboration. À l’inverse, les opportunités émergent de la richesse culturelle de PNG, d’un potentiel de niche dans le développement de logiciels adaptés aux environnements tropicals, et d’une volonté croissante de la part des acteurs locaux de participer à des projets internationaux. L’étude souligne également l’importance de pratiques inclusives, telles que la co-conception avec les communautés locales et l’adaptation des outils pédagogiques aux réalités locales, pour favoriser une participation équitable.
+Les principaux défis ressortent comme suit : un accès limité aux infrastructures numériques, une formation insuffisante des développeurs locaux, et des normes de sécurité peu développées. À l’inverse, les opportunités comprennent un marché émergent pour les solutions logicielles adaptées aux réalités locales, un potentiel de collaboration avec des universités internationales, et la possibilité de développer des pratiques inclusives grâce à des initiatives de formation continue. Les participants ont souligné l’importance de créer des réseaux de partage de connaissances, évoquant la [[Network theory in risk assessment]] comme cadre d’analyse des risques liés à l’intégration de nouvelles technologies.
 
 ## Perspectives d’inclusion
 
-Pour rendre le secteur du génie logiciel plus inclusif, l’article propose de renforcer les partenariats entre les institutions académiques locales et les entreprises internationales, de développer des programmes de formation bilingues et de soutenir les initiatives de financement ciblé. Il met en avant la nécessité de créer des plateformes de collaboration ouvertes, où les praticiens, chercheurs et éducateurs peuvent échanger des connaissances et des ressources, tout en respectant les spécificités culturelles et économiques de PNG.
+Pour rendre le secteur du logiciel plus inclusif, l’étude propose un plan d’action articulé autour de trois axes : (1) renforcer les compétences locales via des programmes de certification et des ateliers pratiques, (2) établir des partenariats publics‑privés favorisant l’accès aux ressources technologiques, et (3) promouvoir une culture de sécurité et de transparence, inspirée par des modèles tels que le [[SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat]]. Ces mesures visent à créer un écosystème où praticiens, chercheurs et éducateurs, tant locaux que globaux, peuvent collaborer efficacement.
 
 ## Voir aussi
 
-[[Diagrammatology]]  
-[[Semantic network]]  
-[[Network theory in risk assessment]]  
-[[Template-Based Graph Clustering]]  
-[[Blind contour drawing]]  
-[[Insect flight]]
+- [[Diagrammatology]]
+- [[Semantic network]]
+- [[Network theory in risk assessment]]
+- [[Flight plan]]
+- [[Template-Based Graph Clustering]]
