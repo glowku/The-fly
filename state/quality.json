@@ -5360,7 +5360,7 @@
   "What Would a Graph Look Like in This Layout A Machine Learning Approach to Large": {
     "score": 10.0,
     "metrics": {
-      "words": 320,
+      "words": 350,
       "sections": 4,
       "links": 5,
       "link_list": [
@@ -5370,11 +5370,11 @@
         "Diagrammatology",
         "Template-Based Graph Clustering"
       ],
-      "diversity": 0.818,
+      "diversity": 0.801,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-01T07:10:20.508438+00:00"
+    "updated_at": "2026-12-01T07:12:35.453414+00:00"
   },
   "Domain-specific information retrieval": {
     "score": 9.5,
