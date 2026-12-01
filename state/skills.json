@@ -271,7 +271,7 @@
     "last_reinforced": "2026-12-01T07:10:14.338106+00:00"
   },
   "raisonnement": {
-    "level": 8.65,
+    "level": 8.8,
     "description": "Planifier, router intent, anti-dérive, Graph-RAG",
     "keywords": [
       "plan",
@@ -291,7 +291,7 @@
       "Semantic network",
       "Plan"
     ],
-    "last_reinforced": "2026-11-30T15:00:59.804280+00:00"
+    "last_reinforced": "2026-12-01T07:14:51.829852+00:00"
   },
   "securite_defensive": {
     "level": 8.68,
