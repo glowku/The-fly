@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-11-30 20:52:49 UTC
+**Dernière mise à jour** : 2026-12-01 10:25:53 UTC
 
 ## Objectif de l'agent
 
@@ -19,12 +19,12 @@ Formule d'optimisation : `coverage_factor × average_quality`
 | Métrique | Valeur |
 |----------|--------|
 | Concepts traités (nœuds) | **169** |
-| Arêtes du graphe | 256 |
+| Arêtes du graphe | 258 |
 | Frontière (à explorer) | 17 |
 | Profondeur max | 10 |
 | Score qualité moyen | **9.74/10** |
 | Score objectif (coverage × quality) | **32.927** |
-| Actions dernières 24 h | 103 |
+| Actions dernières 24 h | 70 |
 
 ## Répartition de la qualité
 
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-11-30T16:03:21  skill_reinforc  
-2026-11-30T16:03:26  auto_learn_exp  Flight plan score=10.0
-2026-11-30T16:03:26  auto_learn_cyc  
-2026-11-30T16:03:28  triage_restore  
-2026-11-30T16:03:28  triage          
-2026-11-30T16:05:37  auto_learn_cyc  
-2026-11-30T16:07:47  skill_reinforc  
-2026-11-30T16:07:49  auto_learn_exp  Flight level score=10.0
-2026-11-30T16:07:49  auto_learn_cyc  
-2026-11-30T16:07:51  triage_restore  
-2026-11-30T16:07:51  triage          
-2026-11-30T16:10:03  skill_reinforc  
-2026-11-30T16:10:06  auto_learn_exp  Flight planning score=10.0
-2026-11-30T16:10:06  auto_learn_cyc  
-2026-11-30T17:51:49  parallel_learn  
+2026-12-01T07:13:43  auto_learn_cyc  
+2026-12-01T07:13:45  triage_restore  
+2026-12-01T07:13:45  triage          
+2026-12-01T07:14:51  skill_reinforc  
+2026-12-01T07:14:51  skill_learn_ar  Navigating the State of Cognitive Flow: Context-Aware AI Interventions for Effective Reasoning Support
+2026-12-01T07:16:03  auto_learn_cyc  
+2026-12-01T07:17:12  skill_reinforc  
+2026-12-01T07:17:12  skill_learn_ar  Challenges for Inclusion in Software Engineering: The Case of the Emerging Papua New Guinean Society
+2026-12-01T07:18:22  auto_learn_cyc  
+2026-12-01T07:18:24  triage_restore  
+2026-12-01T07:18:24  triage          
+2026-12-01T07:19:30  skill_reinforc  
+2026-12-01T07:19:30  skill_learn_ar  SecuCode: Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computational RFID Devices
+2026-12-01T07:20:40  auto_learn_cyc  
+2026-12-01T08:10:42  parallel_learn  
 ```
 
 ## Architecture de l'agent
