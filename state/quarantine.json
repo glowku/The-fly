@@ -5484,30 +5484,30 @@
     },
     "Navigating the State of Cognitive Flow Context-Aware AI Interventions for Effect": {
       "depth": 2,
-      "created_at": "2026-11-29T22:03:01.859488+00:00",
+      "created_at": "2026-12-01T07:14:53.776589+00:00",
       "sources": [
         "https://arxiv.org/abs/2504.16021v1"
       ],
-      "updated_at": "2026-11-29T22:03:01.859495+00:00",
-      "quarantined_at": "2026-11-29T23:52:50.652446+00:00",
+      "updated_at": "2026-12-01T07:14:53.776596+00:00",
+      "quarantined_at": "2026-12-01T07:18:24.867653+00:00",
       "reason": "low_rel=0.0",
       "prev_quality": {
         "score": 10.0,
         "metrics": {
-          "words": 394,
+          "words": 425,
           "sections": 4,
           "links": 4,
           "link_list": [
-            "Semantic network",
-            "Diagrammatology",
+            "Template-Based Graph Clustering",
             "Network theory in risk assessment",
-            "Autonomous agent"
+            "Semantic network",
+            "Diagrammatology"
           ],
-          "diversity": 0.789,
+          "diversity": 0.751,
           "has_placeholder": false,
           "has_h1": true
         },
-        "updated_at": "2026-11-29T22:03:01.858542+00:00"
+        "updated_at": "2026-12-01T07:14:53.775556+00:00"
       }
     },
     "OWASP": {
@@ -6058,32 +6058,32 @@
     },
     "Challenges for Inclusion in Software Engineering The Case of the Emerging Papua": {
       "depth": 2,
-      "created_at": "2026-11-30T14:59:35.232189+00:00",
+      "created_at": "2026-12-01T07:17:14.432699+00:00",
       "sources": [
         "https://arxiv.org/abs/1911.04016v2"
       ],
-      "updated_at": "2026-11-30T14:59:35.232195+00:00",
-      "quarantined_at": "2026-11-30T15:59:03.438091+00:00",
+      "updated_at": "2026-12-01T07:17:14.432705+00:00",
+      "quarantined_at": "2026-12-01T07:18:24.867668+00:00",
       "reason": "junk",
       "prev_quality": {
         "score": 10.0,
         "metrics": {
-          "words": 343,
+          "words": 374,
           "sections": 4,
           "links": 6,
           "link_list": [
-            "Network theory in risk assessment",
-            "Insect flight",
-            "Blind contour drawing",
-            "Diagrammatology",
+            "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat",
             "Semantic network",
-            "Template-Based Graph Clustering"
+            "Diagrammatology",
+            "Network theory in risk assessment",
+            "Template-Based Graph Clustering",
+            "Flight plan"
           ],
-          "diversity": 0.863,
+          "diversity": 0.829,
           "has_placeholder": false,
           "has_h1": true
         },
-        "updated_at": "2026-11-30T14:59:35.231340+00:00"
+        "updated_at": "2026-12-01T07:17:14.431819+00:00"
       }
     },
     "Citation": {
@@ -17074,5 +17074,5 @@
     }
   ],
   "dedup_map": {},
-  "updated_at": "2026-12-01T07:13:45.837982+00:00"
+  "updated_at": "2026-12-01T07:18:24.881923+00:00"
 }

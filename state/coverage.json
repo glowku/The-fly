@@ -1067,11 +1067,11 @@
     },
     "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat": {
       "depth": 2,
-      "created_at": "2026-11-30T15:00:20.217982+00:00",
+      "created_at": "2026-12-01T07:19:32.728903+00:00",
       "sources": [
         "https://arxiv.org/abs/1807.10463v4"
       ],
-      "updated_at": "2026-11-30T15:00:20.217989+00:00"
+      "updated_at": "2026-12-01T07:19:32.728910+00:00"
     },
     "Plan": {
       "depth": 5,
@@ -1338,22 +1338,6 @@
       "kind": "skill",
       "skill": "recherche_image",
       "level": 8.62
-    },
-    "Navigating the State of Cognitive Flow Context-Aware AI Interventions for Effect": {
-      "depth": 2,
-      "created_at": "2026-12-01T07:14:53.776589+00:00",
-      "sources": [
-        "https://arxiv.org/abs/2504.16021v1"
-      ],
-      "updated_at": "2026-12-01T07:14:53.776596+00:00"
-    },
-    "Challenges for Inclusion in Software Engineering The Case of the Emerging Papua": {
-      "depth": 2,
-      "created_at": "2026-12-01T07:17:14.432699+00:00",
-      "sources": [
-        "https://arxiv.org/abs/1911.04016v2"
-      ],
-      "updated_at": "2026-12-01T07:17:14.432705+00:00"
     }
   },
   "edges": [
