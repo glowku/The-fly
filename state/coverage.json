@@ -2594,6 +2594,10 @@
       "to": "Flight plan",
       "kind": "skill_link",
       "skill": "anatomie_insecte"
+    },
+    {
+      "from": "Hoverfly",
+      "to": "Arthropod"
     }
   ],
   "frontier": [

@@ -317,7 +317,7 @@
     "last_reinforced": "2026-12-01T07:19:30.763161+00:00"
   },
   "recherche_web": {
-    "level": 8.69,
+    "level": 8.79,
     "description": "Auto-track recherche_web",
     "keywords": [
       "search",
@@ -351,9 +351,10 @@
       "Tachinidae",
       "Area (graph drawing)",
       "Angular resolution (graph drawing)",
-      "Saro Windhover"
+      "Saro Windhover",
+      "Hoverfly"
     ],
-    "last_reinforced": "2026-12-01T04:04:55.838738+00:00"
+    "last_reinforced": "2026-12-01T22:58:47.151138+00:00"
   },
   "recherche_image": {
     "level": 8.77,

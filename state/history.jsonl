@@ -9015,3 +9015,6 @@
 {"ts": "2026-12-01T15:58:23.756777+00:00", "type": "triage_restore", "restored": 0, "sample": []}
 {"ts": "2026-12-01T15:58:23.785098+00:00", "type": "triage", "moved_to_quarantine": 0, "deduped": 0, "active_nodes": 169, "active_edges": 258, "archived_edges": 0, "frontier": 17, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
 {"ts": "2026-12-01T15:58:30.303034+00:00", "type": "auto_learn_cycle", "cycle": 1, "actions": [{"wiki_learn": false}]}
+{"ts": "2026-12-01T22:58:46.737007+00:00", "type": "plan", "title": "Hoverfly", "action": "branch", "priority": 149.0, "reason": "leaf_no_children", "skill": "recherche_web", "relevance": 1.0}
+{"ts": "2026-12-01T22:58:47.151357+00:00", "type": "skill_reinforce", "skill": "recherche_web", "new_level": 8.79, "article": "Hoverfly"}
+{"ts": "2026-12-01T22:58:47.151421+00:00", "type": "branch", "title": "Hoverfly", "children_discovered": 0, "skill": "recherche_web"}
