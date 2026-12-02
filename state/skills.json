@@ -318,7 +318,7 @@
     "last_reinforced": "2026-12-01T07:19:30.763161+00:00"
   },
   "recherche_web": {
-    "level": 8.79,
+    "level": 8.89,
     "description": "Auto-track recherche_web",
     "keywords": [
       "search",
@@ -353,9 +353,10 @@
       "Area (graph drawing)",
       "Angular resolution (graph drawing)",
       "Saro Windhover",
-      "Hoverfly"
+      "Hoverfly",
+      "Housefly"
     ],
-    "last_reinforced": "2026-12-01T22:58:47.151138+00:00"
+    "last_reinforced": "2026-12-02T18:07:28.689645+00:00"
   },
   "recherche_image": {
     "level": 8.92,

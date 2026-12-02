@@ -2612,6 +2612,14 @@
       "to": "Hoverfly",
       "kind": "skill_link",
       "skill": "recherche_web"
+    },
+    {
+      "from": "Housefly",
+      "to": "Arthropod leg"
+    },
+    {
+      "from": "Housefly",
+      "to": "Arthropod"
     }
   ],
   "frontier": [
