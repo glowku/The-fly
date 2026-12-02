@@ -5360,21 +5360,22 @@
   "What Would a Graph Look Like in This Layout A Machine Learning Approach to Large": {
     "score": 10.0,
     "metrics": {
-      "words": 350,
+      "words": 408,
       "sections": 4,
-      "links": 5,
+      "links": 6,
       "link_list": [
-        "Blind contour drawing",
-        "Semantic network",
-        "Network theory in risk assessment",
         "Diagrammatology",
-        "Template-Based Graph Clustering"
+        "Network theory in risk assessment",
+        "Semantic network",
+        "Blind contour drawing",
+        "Template-Based Graph Clustering",
+        "Insect flight"
       ],
-      "diversity": 0.801,
+      "diversity": 0.731,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-01T07:12:35.453414+00:00"
+    "updated_at": "2026-12-02T15:04:48.374612+00:00"
   },
   "Domain-specific information retrieval": {
     "score": 9.5,
