@@ -7337,5 +7337,25 @@
       "has_h1": true
     },
     "updated_at": "2026-11-30T16:10:03.205998+00:00"
+  },
+  "Network address translation": {
+    "score": 10.0,
+    "metrics": {
+      "words": 420,
+      "sections": 4,
+      "links": 6,
+      "link_list": [
+        "Template-Based Graph Clustering",
+        "Diagrammatology",
+        "Semantic network",
+        "Network theory in risk assessment",
+        "RFC 3021",
+        "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat"
+      ],
+      "diversity": 0.744,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-02T06:06:36.309306+00:00"
   }
 }

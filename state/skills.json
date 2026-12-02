@@ -243,7 +243,7 @@
     "last_reinforced": "2026-12-01T07:17:12.157837+00:00"
   },
   "representation": {
-    "level": 8.76,
+    "level": 8.86,
     "description": "Viz graphes, ASCII, pages, cortex skills",
     "keywords": [
       "graph",
@@ -266,9 +266,10 @@
       "Canvassing",
       "Network theory of aging",
       "Visual Studio",
-      "Network theory in risk assessment"
+      "Network theory in risk assessment",
+      "Network address translation"
     ],
-    "last_reinforced": "2026-12-01T07:10:14.338106+00:00"
+    "last_reinforced": "2026-12-02T06:06:36.318104+00:00"
   },
   "raisonnement": {
     "level": 8.8,
