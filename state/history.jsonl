@@ -9018,3 +9018,5 @@
 {"ts": "2026-12-01T22:58:46.737007+00:00", "type": "plan", "title": "Hoverfly", "action": "branch", "priority": 149.0, "reason": "leaf_no_children", "skill": "recherche_web", "relevance": 1.0}
 {"ts": "2026-12-01T22:58:47.151357+00:00", "type": "skill_reinforce", "skill": "recherche_web", "new_level": 8.79, "article": "Hoverfly"}
 {"ts": "2026-12-01T22:58:47.151421+00:00", "type": "branch", "title": "Hoverfly", "children_discovered": 0, "skill": "recherche_web"}
+{"ts": "2026-12-02T03:38:46.022618+00:00", "type": "densify_edges", "added": 17, "orphans_before": 1, "edges_after": 276}
+{"ts": "2026-12-02T03:38:46.025331+00:00", "type": "inject_skill_nodes", "nodes": 5, "edges": 68}
