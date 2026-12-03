@@ -2630,6 +2630,10 @@
       "to": "Housefly",
       "kind": "skill_link",
       "skill": "recherche_web"
+    },
+    {
+      "from": "Entomology",
+      "to": "Aurelian (entomology)"
     }
   ],
   "frontier": [
@@ -2649,7 +2653,8 @@
     "Assembly drawing",
     "Antenna (biology)",
     "Ectoparasite",
-    "Flight dispatcher"
+    "Flight dispatcher",
+    "Aurelian (entomology)"
   ],
   "max_depth": 10
 }

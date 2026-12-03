@@ -9093,3 +9093,6 @@
 {"ts": "2026-12-03T17:15:06.334709+00:00", "type": "triage_restore", "restored": 0, "sample": []}
 {"ts": "2026-12-03T17:15:06.385767+00:00", "type": "triage", "moved_to_quarantine": 0, "deduped": 0, "active_nodes": 170, "active_edges": 264, "archived_edges": 0, "frontier": 17, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
 {"ts": "2026-12-03T17:15:13.092324+00:00", "type": "auto_learn_cycle", "cycle": 1, "actions": [{"wiki_learn": false}]}
+{"ts": "2026-12-03T19:50:31.253792+00:00", "type": "plan", "title": "Entomology", "action": "branch", "priority": 149.0, "reason": "leaf_no_children", "skill": "recherche_web", "relevance": 1.0}
+{"ts": "2026-12-03T19:50:31.586182+00:00", "type": "skill_reinforce", "skill": "recherche_web", "new_level": 8.99, "article": "Entomology"}
+{"ts": "2026-12-03T19:50:31.586244+00:00", "type": "branch", "title": "Entomology", "children_discovered": 1, "skill": "recherche_web"}
