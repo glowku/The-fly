@@ -9078,3 +9078,6 @@
 {"ts": "2026-12-03T08:19:41.489254+00:00", "type": "densify_edges", "added": 17, "orphans_before": 2, "edges_after": 279}
 {"ts": "2026-12-03T08:19:41.491733+00:00", "type": "inject_skill_nodes", "nodes": 5, "edges": 69}
 {"ts": "2026-12-03T09:38:29.679890+00:00", "type": "parallel_learn", "skill": "recherche_web", "learned": 0, "workers": 4, "parent": "Thorax"}
+{"ts": "2026-12-03T14:51:23.709190+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-03T14:51:23.739365+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-03T14:51:23.769713+00:00", "type": "triage", "moved_to_quarantine": 5, "deduped": 0, "active_nodes": 170, "active_edges": 264, "archived_edges": 84, "frontier": 17, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [{"title": "skill:ecologie", "reason": "low_rel=0.0"}, {"title": "skill:comportement", "reason": "low_rel=0.0"}, {"title": "skill:representation", "reason": "low_rel=0.0"}, {"title": "skill:raisonnement", "reason": "low_rel=0.0"}, {"title": "skill:securite_defensive", "reason": "low_rel=0.0"}], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
