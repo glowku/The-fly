@@ -272,7 +272,7 @@
     "last_reinforced": "2026-12-02T06:06:36.318104+00:00"
   },
   "raisonnement": {
-    "level": 8.8,
+    "level": 8.89,
     "description": "Planifier, router intent, anti-dérive, Graph-RAG",
     "keywords": [
       "plan",
@@ -290,9 +290,10 @@
       "Automated reasoning",
       "Thorax",
       "Semantic network",
-      "Plan"
+      "Plan",
+      "Inferences from a Sabre"
     ],
-    "last_reinforced": "2026-12-01T07:14:51.829852+00:00"
+    "last_reinforced": "2026-12-03T03:32:03.408857+00:00"
   },
   "securite_defensive": {
     "level": 8.83,

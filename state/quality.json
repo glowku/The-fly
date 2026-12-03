@@ -7358,5 +7358,23 @@
       "has_h1": true
     },
     "updated_at": "2026-12-02T06:06:36.309306+00:00"
+  },
+  "Inferences from a Sabre": {
+    "score": 8.7,
+    "metrics": {
+      "words": 145,
+      "sections": 3,
+      "links": 4,
+      "link_list": [
+        "Diptera",
+        "Insect",
+        "Plan",
+        "Fly"
+      ],
+      "diversity": 0.935,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-03T03:32:03.403835+00:00"
   }
 }
