@@ -5758,20 +5758,20 @@
   "Navigating the State of Cognitive Flow Context-Aware AI Interventions for Effect": {
     "score": 10.0,
     "metrics": {
-      "words": 425,
+      "words": 395,
       "sections": 4,
       "links": 4,
       "link_list": [
-        "Template-Based Graph Clustering",
         "Network theory in risk assessment",
-        "Semantic network",
-        "Diagrammatology"
+        "Template-Based Graph Clustering",
+        "Plan",
+        "Flight plan"
       ],
-      "diversity": 0.751,
+      "diversity": 0.804,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-01T07:14:53.775556+00:00"
+    "updated_at": "2026-12-03T03:34:58.771634+00:00"
   },
   "Technical drawing": {
     "score": 10.0,

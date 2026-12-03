@@ -273,7 +273,7 @@
     "last_reinforced": "2026-12-03T03:34:11.619321+00:00"
   },
   "raisonnement": {
-    "level": 8.89,
+    "level": 9.04,
     "description": "Planifier, router intent, anti-dérive, Graph-RAG",
     "keywords": [
       "plan",
@@ -294,7 +294,7 @@
       "Plan",
       "Inferences from a Sabre"
     ],
-    "last_reinforced": "2026-12-03T03:32:03.408857+00:00"
+    "last_reinforced": "2026-12-03T03:34:56.403288+00:00"
   },
   "securite_defensive": {
     "level": 8.98,
