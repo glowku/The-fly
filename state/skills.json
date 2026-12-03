@@ -297,7 +297,7 @@
     "last_reinforced": "2026-12-03T03:32:03.408857+00:00"
   },
   "securite_defensive": {
-    "level": 8.83,
+    "level": 8.98,
     "description": "Auto-track securite_defensive",
     "keywords": [
       "security",
@@ -317,7 +317,7 @@
       "Secure coding",
       "Data validation"
     ],
-    "last_reinforced": "2026-12-01T07:19:30.763161+00:00"
+    "last_reinforced": "2026-12-03T03:33:29.297437+00:00"
   },
   "recherche_web": {
     "level": 8.89,

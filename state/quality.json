@@ -6009,23 +6009,23 @@
     "updated_at": "2026-11-09T01:37:45.792224+00:00"
   },
   "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat": {
-    "score": 10.0,
+    "score": 9.5,
     "metrics": {
-      "words": 365,
+      "words": 461,
       "sections": 4,
       "links": 5,
       "link_list": [
-        "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat",
-        "Semantic network",
+        "Network address translation",
         "Network theory in risk assessment",
-        "Diagrammatology",
-        "What Would a Graph Look Like in This Layout A Machine Learning Approach to Large"
+        "Template-Based Graph Clustering",
+        "Flight plan",
+        "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat"
       ],
-      "diversity": 0.761,
+      "diversity": 0.746,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-01T07:19:32.727888+00:00"
+    "updated_at": "2026-12-03T03:33:31.531617+00:00"
   },
   "Neural ranking models for document retrieval": {
     "score": 10.0,
