@@ -9055,3 +9055,5 @@
 {"ts": "2026-12-02T18:07:28.689889+00:00", "type": "skill_reinforce", "skill": "recherche_web", "new_level": 8.89, "article": "Housefly"}
 {"ts": "2026-12-02T18:07:28.689935+00:00", "type": "branch", "title": "Housefly", "children_discovered": 0, "skill": "recherche_web"}
 {"ts": "2026-12-03T03:32:03.409035+00:00", "type": "skill_reinforce", "skill": "raisonnement", "new_level": 8.89, "article": "Inferences from a Sabre"}
+{"ts": "2026-12-03T03:32:46.091927+00:00", "type": "skill_reinforce", "skill": "code_et_outils", "new_level": 8.98, "article": "challenges-for-inclusion-in-software-engineering-the-case-of-the-emerg"}
+{"ts": "2026-12-03T03:32:46.091968+00:00", "type": "skill_learn_arxiv", "skill": "code_et_outils", "title": "Challenges for Inclusion in Software Engineering: The Case of the Emerging Papua New Guinean Society", "url": "https://arxiv.org/abs/1911.04016v2"}

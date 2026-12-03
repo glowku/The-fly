@@ -1,23 +1,19 @@
 # Challenges for Inclusion in Software Engineering: The Case of the Emerging Papua New Guinean Society
 
-Le logiciel constitue aujourd’hui un pilier économique et un levier de transformation sociale. Dans ce contexte, la Papouasie-Nouvelle-Guinée (PNG) se trouve à un tournant crucial, cherchant à intégrer l’industrie mondiale du logiciel. Cette étude, présentée sous forme d’article arXiv, analyse les obstacles et les opportunités rencontrés par la communauté locale en menant un atelier de génie logiciel et en recourant à des méthodes qualitatives.
+Papouasie-Nouvelle-Guinée (PNG) se trouve à un tournant où le logiciel devient un levier majeur de développement économique et de changement social. Ce document synthétise les résultats d’un atelier de génie logiciel mené dans le pays, visant à identifier les obstacles et les opportunités pour une participation inclusive de la communauté locale dans l’industrie mondiale du logiciel. Les conclusions reposent sur une analyse qualitative des données recueillies lors de l’événement.
 
-## Contexte et méthodologie
+## Méthodologie de l’étude
 
-L’atelier a rassemblé trois conférenciers internationaux et 52 participants locaux, complété par un questionnaire et une séance de focus group avec cinq acteurs clés. Les données ont été traitées par une analyse thématique, utilisant des outils de [[Semantic network]] et de [[Template-Based Graph Clustering]] pour identifier les thèmes récurrents. Cette approche a permis de cartographier les barrières structurelles, culturelles et techniques qui freinent l’adoption du logiciel à l’échelle nationale.
+L’atelier a réuni trois intervenants internationaux et locaux, dont les présentations ont été enregistrées pour une analyse thématique. Un questionnaire a été distribué à 52 participants, couvrant des aspects tels que l’accès aux ressources, la formation et les perspectives de carrière. Enfin, une séance de focus group approfondie avec cinq acteurs locaux a permis de valider les thèmes émergents et de recueillir des retours qualitatifs sur les pratiques actuelles.
 
-## Défis et opportunités identifiés
+## Enjeux identifiés
 
-Les principaux défis ressortent comme suit : un accès limité aux infrastructures numériques, une formation insuffisante des développeurs locaux, et des normes de sécurité peu développées. À l’inverse, les opportunités comprennent un marché émergent pour les solutions logicielles adaptées aux réalités locales, un potentiel de collaboration avec des universités internationales, et la possibilité de développer des pratiques inclusives grâce à des initiatives de formation continue. Les participants ont souligné l’importance de créer des réseaux de partage de connaissances, évoquant la [[Network theory in risk assessment]] comme cadre d’analyse des risques liés à l’intégration de nouvelles technologies.
+Les résultats mettent en lumière deux catégories de défis : **barrières** et **opportunités**. Parmi les barrières, on note un accès limité aux infrastructures numériques, des disparités linguistiques et culturelles entravant la collaboration, ainsi qu’un manque de programmes de formation adaptés aux réalités locales. En revanche, les opportunités comprennent un potentiel de croissance économique, la disponibilité d’une main-d’œuvre jeune et motivée, ainsi que la possibilité de développer des solutions logicielles spécifiques aux besoins régionaux (par exemple, la gestion des ressources naturelles ou la santé communautaire).
 
 ## Perspectives d’inclusion
 
-Pour rendre le secteur du logiciel plus inclusif, l’étude propose un plan d’action articulé autour de trois axes : (1) renforcer les compétences locales via des programmes de certification et des ateliers pratiques, (2) établir des partenariats publics‑privés favorisant l’accès aux ressources technologiques, et (3) promouvoir une culture de sécurité et de transparence, inspirée par des modèles tels que le [[SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat]]. Ces mesures visent à créer un écosystème où praticiens, chercheurs et éducateurs, tant locaux que globaux, peuvent collaborer efficacement.
+Pour favoriser une inclusion durable, l’étude propose de renforcer les partenariats entre les universités locales, les entreprises technologiques internationales et les organisations non gouvernementales. Des initiatives telles que des bootcamps de codage, des programmes de mentorat bilingue et des plateformes de collaboration en ligne sont suggérées pour combler les écarts de compétences. De plus, la promotion de normes de sécurité et de confidentialité adaptées aux contextes locaux est jugée essentielle pour gagner la confiance des utilisateurs finaux.
 
 ## Voir aussi
 
-- [[Diagrammatology]]
-- [[Semantic network]]
-- [[Network theory in risk assessment]]
-- [[Flight plan]]
-- [[Template-Based Graph Clustering]]
+[[Semantic network]] – [[Network theory in risk assessment]] – [[SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat]] – [[Template-Based Graph Clustering]] – [[Network address translation]] – [[Flight planning]]

@@ -1354,6 +1354,14 @@
         "https://en.wikipedia.org/wiki/Inferences_from_a_Sabre"
       ],
       "updated_at": "2026-12-03T03:32:03.404434+00:00"
+    },
+    "Challenges for Inclusion in Software Engineering The Case of the Emerging Papua": {
+      "depth": 2,
+      "created_at": "2026-12-03T03:32:48.051977+00:00",
+      "sources": [
+        "https://arxiv.org/abs/1911.04016v2"
+      ],
+      "updated_at": "2026-12-03T03:32:48.051981+00:00"
     }
   },
   "edges": [
