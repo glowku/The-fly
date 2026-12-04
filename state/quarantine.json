@@ -6058,32 +6058,31 @@
     },
     "Challenges for Inclusion in Software Engineering The Case of the Emerging Papua": {
       "depth": 2,
-      "created_at": "2026-12-03T03:32:48.051977+00:00",
+      "created_at": "2026-12-04T17:23:40.897855+00:00",
       "sources": [
         "https://arxiv.org/abs/1911.04016v2"
       ],
-      "updated_at": "2026-12-03T03:32:48.051981+00:00",
-      "quarantined_at": "2026-12-03T08:02:42.052348+00:00",
+      "updated_at": "2026-12-04T17:23:40.897860+00:00",
+      "quarantined_at": "2026-12-04T17:24:51.534129+00:00",
       "reason": "junk",
       "prev_quality": {
         "score": 10.0,
         "metrics": {
-          "words": 362,
-          "sections": 4,
-          "links": 6,
+          "words": 381,
+          "sections": 3,
+          "links": 5,
           "link_list": [
-            "Network address translation",
+            "Semantic network",
+            "Flight plan",
             "Network theory in risk assessment",
             "Template-Based Graph Clustering",
-            "Flight planning",
-            "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat",
-            "Semantic network"
+            "Knowledge graph"
           ],
-          "diversity": 0.87,
+          "diversity": 0.823,
           "has_placeholder": false,
           "has_h1": true
         },
-        "updated_at": "2026-12-03T03:32:48.051166+00:00"
+        "updated_at": "2026-12-04T17:23:40.897159+00:00"
       }
     },
     "Citation": {
@@ -17537,5 +17536,5 @@
     }
   ],
   "dedup_map": {},
-  "updated_at": "2026-12-04T17:20:14.309914+00:00"
+  "updated_at": "2026-12-04T17:24:51.543214+00:00"
 }
