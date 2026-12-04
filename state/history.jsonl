@@ -9133,3 +9133,4 @@
 {"ts": "2026-12-04T10:07:51.454001+00:00", "type": "plan", "title": "Entomology", "action": "branch", "priority": 149.0, "reason": "leaf_no_children", "skill": "recherche_web", "relevance": 1.0}
 {"ts": "2026-12-04T10:07:51.665070+00:00", "type": "skill_reinforce", "skill": "recherche_web", "new_level": 9.09, "article": "Entomology"}
 {"ts": "2026-12-04T10:07:51.665134+00:00", "type": "branch", "title": "Entomology", "children_discovered": 1, "skill": "recherche_web"}
+{"ts": "2026-12-04T16:32:54.871917+00:00", "type": "parallel_learn", "skill": "representation", "learned": 0, "workers": 4, "parent": "Force-directed graph drawing"}
