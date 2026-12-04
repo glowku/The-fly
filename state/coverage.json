@@ -1115,11 +1115,11 @@
     },
     "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat": {
       "depth": 2,
-      "created_at": "2026-12-04T05:02:55.097835+00:00",
+      "created_at": "2026-12-04T20:43:43.571000+00:00",
       "sources": [
         "https://arxiv.org/abs/1807.10463v4"
       ],
-      "updated_at": "2026-12-04T05:02:55.097841+00:00"
+      "updated_at": "2026-12-04T20:43:43.571005+00:00"
     },
     "Template-Based Graph Clustering": {
       "depth": 2,
@@ -2652,26 +2652,6 @@
     {
       "from": "Blind contour drawing",
       "to": "Compass (drawing tool)"
-    },
-    {
-      "from": "Blind contour drawing",
-      "to": "Figure drawing"
-    },
-    {
-      "from": "Blind contour drawing",
-      "to": "Drawing"
-    },
-    {
-      "from": "Blind contour drawing",
-      "to": "Geometric drawing"
-    },
-    {
-      "from": "Blind contour drawing",
-      "to": "Drawing board"
-    },
-    {
-      "from": "Blind contour drawing",
-      "to": "Fixative (drawing)"
     }
   ],
   "frontier": [

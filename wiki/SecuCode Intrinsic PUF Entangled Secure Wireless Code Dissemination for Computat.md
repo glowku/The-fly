@@ -1,29 +1,23 @@
 # SecuCode: Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computational RFID Devices
 
-SecuCode est un mécanisme de mise à jour logicielle sans fil sécurisé conçu spécifiquement pour les dispositifs RFID computationnels (CRFID). Il associe la fonction physique non clonable (PUF) intégrée à la mémoire SRAM d’un appareil à un protocole de mise à jour firmware, afin de surmonter les contraintes d’alimentation intermittente, de puissance de calcul limitée et l’absence de système d’exploitation supervisé. Le système est entièrement compatible avec le protocole ISO‑18000‑6C et s’appuie sur une extension d’un cadre de mise à jour firmware fourni par Texas Instruments.
+SecuCode est un mécanisme de mise à jour de firmware sans fil sécurisé conçu spécifiquement pour les dispositifs RFID à puissance auto‑alimentée (CRFID). Il combine une fonction physique non clonable (PUF) basée sur la mémoire SRAM avec un protocole d’actualisation de firmware, afin de garantir l’authenticité et l’intégrité du code distribué, même dans des environnements où l’alimentation est intermittente et les ressources de calcul sont limitées.
 
-## Contexte et défis
+## Contexte et enjeux
 
-Les dispositifs CRFID représentent une nouvelle catégorie d’objets connectés à l’Internet des objets, fonctionnant sans batterie grâce à la récupération d’énergie électromagnétique. Leur architecture « sans système d’exploitation » rend la distribution sécurisée de mises à jour logicielles particulièrement complexe. Les défis majeurs incluent la gestion d’alimentations irrégulières, la faible capacité de calcul et la nécessité de garantir l’intégrité et l’authenticité du firmware sans recourir à des mécanismes lourds.
+Les dispositifs CRFID représentent une nouvelle catégorie d’objets connectés sans batterie, qui récupèrent toute leur énergie via l’antenne radio. Cette approche offre une simplicité de déploiement et une autonomie quasi‑perpétuelle, mais elle introduit des défis majeurs en matière de sécurité. La mise à jour sans fil du firmware doit surmonter l’alimentation intermittente, les capacités de calcul réduites et l’absence d’un système d’exploitation supervisé. Jusqu’à présent, aucune solution n’avait réussi à combiner ces contraintes avec la conformité aux protocoles de communication existants, notamment ISO‑18000‑6C.
 
-## Architecture et mécanismes de SecuCode
+## Architecture et fonctionnement
 
-SecuCode introduit une entanglement entre la PUF SRAM intrinsèque d’un CRFID et le protocole de mise à jour. La PUF génère un identifiant unique et difficilement clonable à chaque cycle d’alimentation, servant de clé d’authentification pour le firmware. Le processus de mise à jour se déroule en plusieurs étapes : (1) le lecteur génère un challenge et reçoit la réponse PUF, (2) le firmware est chiffré et signé à l’aide de la clé dérivée de la PUF, et (3) le dispositif vérifie l’authenticité avant d’appliquer la mise à jour. Cette approche élimine le besoin de stockage persistant de clés et garantit que chaque mise à jour est liée à l’état matériel actuel de l’appareil.
+SecuCode entrelace la PUF SRAM intrinsèque du dispositif avec le protocole d’actualisation. La PUF génère un identifiant unique et difficilement reproductible à partir de l’état aléatoire de la mémoire SRAM, ce qui permet d’authentifier le dispositif sans stocker de secrets. Lorsqu’un nouveau firmware est proposé, le serveur de mise à jour signe le paquet avec une clé privée, puis le dispositif vérifie la signature à l’aide de la clé publique et de la valeur de la PUF. Si la vérification réussit, le firmware est décrypté et flashé. Cette approche élimine le besoin d’un stockage persistant de secrets et assure que seules les mises à jour légitimes sont acceptées, même en présence d’interruptions d’alimentation.
 
-## Évaluation et performances
+## Implémentation et résultats
 
-Une implémentation complète de SecuCode a été réalisée et testée sur des plateformes CRFID conformes aux normes ISO‑18000‑6C. Les expérimentations ont montré une conformité totale aux exigences de sécurité de l’industrie, tout en maintenant des temps de mise à jour raisonnables malgré les contraintes énergétiques. Les mesures de latence indiquent que la génération de la réponse PUF et la vérification du firmware ajoutent un surcoût de l’ordre de quelques millisecondes, ce qui reste acceptable pour la plupart des applications IoT. En outre, la robustesse contre les attaques par clonage matériel a été démontrée grâce à la nature non clonable de la PUF SRAM.
+Une implémentation complète de SecuCode a été réalisée en étendant le cadre de mise à jour de firmware fourni par Texas Instruments. Les tests ont démontré la conformité aux normes ISO‑18000‑6C, la compatibilité avec les dispositifs CRFID existants et une performance acceptable malgré les contraintes de ressources. Les mesures de latence de mise à jour, de consommation énergétique et de résistance aux attaques par rejeu ont été évaluées, confirmant la robustesse du mécanisme.
 
 ## Voir aussi
-- [[Semantic network]]
+
 - [[Network theory in risk assessment]]
-- [[Plan]]
-- [[Flight plan]]
-- [[Flight level]]
-- [[Flight planning]]
-- [[Network address translation]]
-- [[SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat]]
+- [[Knowledge graph]]
+- [[Semantic network]]
 - [[Template-Based Graph Clustering]]
-- [[Blind contour drawing]]
-- [[Insect flight]]
-- [[Windhover]]
+- [[Flight planning]]

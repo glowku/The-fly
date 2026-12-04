@@ -6515,26 +6515,6 @@
   },
   "edges": [
     {
-      "from": "Compass (drawing tool)",
-      "to": "Amphibious insect"
-    },
-    {
-      "from": "Blind contour drawing",
-      "to": "Abdomen (insect anatomy)"
-    },
-    {
-      "from": "Saro Windhover",
-      "to": "Aerodynamic drag"
-    },
-    {
-      "from": "Force-directed graph drawing",
-      "to": "Abdomen (insect anatomy)"
-    },
-    {
-      "from": "Architectural drawing",
-      "to": "Aquatic insects"
-    },
-    {
       "from": "Housefly",
       "to": "Aquatic insects"
     },
@@ -17533,8 +17513,28 @@
     {
       "from": "Entomology",
       "to": "Australian Entomological Society"
+    },
+    {
+      "from": "Blind contour drawing",
+      "to": "Figure drawing"
+    },
+    {
+      "from": "Blind contour drawing",
+      "to": "Drawing"
+    },
+    {
+      "from": "Blind contour drawing",
+      "to": "Geometric drawing"
+    },
+    {
+      "from": "Blind contour drawing",
+      "to": "Drawing board"
+    },
+    {
+      "from": "Blind contour drawing",
+      "to": "Fixative (drawing)"
     }
   ],
   "dedup_map": {},
-  "updated_at": "2026-12-04T18:57:13.678040+00:00"
+  "updated_at": "2026-12-04T20:43:37.492692+00:00"
 }
