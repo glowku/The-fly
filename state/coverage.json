@@ -1346,6 +1346,14 @@
       "kind": "skill",
       "skill": "recherche_image",
       "level": 9.07
+    },
+    "Knowledge graph": {
+      "depth": 6,
+      "created_at": "2026-12-04T17:19:03.642293+00:00",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Knowledge_graph"
+      ],
+      "updated_at": "2026-12-04T17:19:03.642299+00:00"
     }
   },
   "edges": [

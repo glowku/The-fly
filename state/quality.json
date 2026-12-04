@@ -7401,5 +7401,24 @@
       "has_h1": true
     },
     "updated_at": "2026-12-04T05:02:05.848069+00:00"
+  },
+  "Knowledge graph": {
+    "score": 10.0,
+    "metrics": {
+      "words": 371,
+      "sections": 4,
+      "links": 5,
+      "link_list": [
+        "Semantic network",
+        "Network theory in risk assessment",
+        "Plan",
+        "Template-Based Graph Clustering",
+        "Diagrammatology"
+      ],
+      "diversity": 0.722,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-04T17:19:03.641620+00:00"
   }
 }
