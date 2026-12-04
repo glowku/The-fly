@@ -9099,3 +9099,5 @@
 {"ts": "2026-12-04T05:01:16.100538+00:00", "type": "skill_reinforce", "skill": "recherche_image", "new_level": 9.07, "article": "what-would-a-graph-look-like-in-this-layout-a-machine-learning-approac"}
 {"ts": "2026-12-04T05:01:16.100600+00:00", "type": "skill_learn_arxiv", "skill": "recherche_image", "title": "What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization", "url": "https://arxiv.org/abs/1710.04328v1"}
 {"ts": "2026-12-04T05:02:05.854385+00:00", "type": "skill_reinforce", "skill": "code_et_outils", "new_level": 9.08, "article": "Version control"}
+{"ts": "2026-12-04T05:02:52.209160+00:00", "type": "skill_reinforce", "skill": "securite_defensive", "new_level": 9.13, "article": "secucode-intrinsic-puf-entangled-secure-wireless-code-dissemination-fo"}
+{"ts": "2026-12-04T05:02:52.209202+00:00", "type": "skill_learn_arxiv", "skill": "securite_defensive", "title": "SecuCode: Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computational RFID Devices", "url": "https://arxiv.org/abs/1807.10463v4"}

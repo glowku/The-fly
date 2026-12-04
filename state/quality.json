@@ -6010,21 +6010,28 @@
   "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat": {
     "score": 9.5,
     "metrics": {
-      "words": 461,
+      "words": 458,
       "sections": 4,
-      "links": 5,
+      "links": 12,
       "link_list": [
-        "Network address translation",
+        "Flight level",
+        "Flight planning",
+        "Blind contour drawing",
         "Network theory in risk assessment",
+        "Plan",
+        "Network address translation",
+        "Semantic network",
+        "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat",
         "Template-Based Graph Clustering",
-        "Flight plan",
-        "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat"
+        "Insect flight",
+        "Windhover",
+        "Flight plan"
       ],
-      "diversity": 0.746,
+      "diversity": 0.735,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-03T03:33:31.531617+00:00"
+    "updated_at": "2026-12-04T05:02:55.097139+00:00"
   },
   "Neural ranking models for document retrieval": {
     "score": 10.0,
