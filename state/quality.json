@@ -7375,5 +7375,24 @@
       "has_h1": true
     },
     "updated_at": "2026-12-03T03:32:03.403835+00:00"
+  },
+  "Version control": {
+    "score": 10.0,
+    "metrics": {
+      "words": 406,
+      "sections": 4,
+      "links": 5,
+      "link_list": [
+        "Network theory in risk assessment",
+        "Plan",
+        "Semantic network",
+        "Diagrammatology",
+        "Flight plan"
+      ],
+      "diversity": 0.75,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-04T05:02:05.848069+00:00"
   }
 }
