@@ -6516,10 +6516,6 @@
   },
   "edges": [
     {
-      "from": "Technical drawing tool",
-      "to": "Aerodynamic drag"
-    },
-    {
       "from": "Compass (drawing tool)",
       "to": "Amphibious insect"
     },
@@ -17534,8 +17530,12 @@
       "to": "Data validation",
       "kind": "skill_link",
       "skill": "securite_defensive"
+    },
+    {
+      "from": "Entomology",
+      "to": "Australian Entomological Society"
     }
   ],
   "dedup_map": {},
-  "updated_at": "2026-12-04T09:38:25.935524+00:00"
+  "updated_at": "2026-12-04T17:16:38.320927+00:00"
 }
