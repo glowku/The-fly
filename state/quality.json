@@ -6623,22 +6623,21 @@
   "Challenges for Inclusion in Software Engineering The Case of the Emerging Papua": {
     "score": 10.0,
     "metrics": {
-      "words": 362,
-      "sections": 4,
-      "links": 6,
+      "words": 381,
+      "sections": 3,
+      "links": 5,
       "link_list": [
-        "Network address translation",
+        "Semantic network",
+        "Flight plan",
         "Network theory in risk assessment",
         "Template-Based Graph Clustering",
-        "Flight planning",
-        "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat",
-        "Semantic network"
+        "Knowledge graph"
       ],
-      "diversity": 0.87,
+      "diversity": 0.823,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-03T03:32:48.051166+00:00"
+    "updated_at": "2026-12-04T17:23:40.897159+00:00"
   },
   "Query expansion": {
     "score": 10.0,

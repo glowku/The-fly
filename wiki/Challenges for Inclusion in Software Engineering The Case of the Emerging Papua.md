@@ -1,19 +1,19 @@
 # Challenges for Inclusion in Software Engineering: The Case of the Emerging Papua New Guinean Society
 
-Papouasie-Nouvelle-Guinée (PNG) se trouve à un tournant où le logiciel devient un levier majeur de développement économique et de changement social. Ce document synthétise les résultats d’un atelier de génie logiciel mené dans le pays, visant à identifier les obstacles et les opportunités pour une participation inclusive de la communauté locale dans l’industrie mondiale du logiciel. Les conclusions reposent sur une analyse qualitative des données recueillies lors de l’événement.
+Papouasie-Nouvelle-Guinée (PNG) se trouve à un tournant où le logiciel devient un levier majeur de développement économique et de changement sociétal. Le papier de recherche « Challenges for Inclusion in Software Engineering: The Case of the Emerging Papua New Guinean Society » analyse les obstacles et les opportunités que rencontre la communauté locale pour s’intégrer dans l’industrie mondiale du logiciel. À travers une approche qualitative, les auteurs ont organisé un atelier de génie logiciel, recueilli les retours de trois conférenciers, administré un questionnaire à 52 participants et mené un focus‑group approfondi avec cinq acteurs locaux. La synthèse thématique a permis d’identifier des barrières structurelles, des lacunes de compétences et des pistes d’inclusion.
 
-## Méthodologie de l’étude
+## Étude méthodologique et résultats clés
 
-L’atelier a réuni trois intervenants internationaux et locaux, dont les présentations ont été enregistrées pour une analyse thématique. Un questionnaire a été distribué à 52 participants, couvrant des aspects tels que l’accès aux ressources, la formation et les perspectives de carrière. Enfin, une séance de focus group approfondie avec cinq acteurs locaux a permis de valider les thèmes émergents et de recueillir des retours qualitatifs sur les pratiques actuelles.
+L’étude repose sur une triangulation de données : les enregistrements des conférences fournissent un aperçu des attentes et des défis perçus, le questionnaire quantifie l’étendue des problèmes rencontrés par les praticiens, et le focus‑group révèle les dynamiques sociales et culturelles qui influencent la participation. Les principaux défis identifiés comprennent le manque d’infrastructures numériques, la pénurie de professionnels qualifiés, et les barrières linguistiques et culturelles. À l’inverse, les opportunités soulignées incluent un potentiel de niche dans les applications mobiles locales, un intérêt croissant pour l’éducation STEM, et la possibilité de créer des partenariats internationaux grâce à des initiatives de co‑innovation.
 
-## Enjeux identifiés
+## Vers une pratique inclusive
 
-Les résultats mettent en lumière deux catégories de défis : **barrières** et **opportunités**. Parmi les barrières, on note un accès limité aux infrastructures numériques, des disparités linguistiques et culturelles entravant la collaboration, ainsi qu’un manque de programmes de formation adaptés aux réalités locales. En revanche, les opportunités comprennent un potentiel de croissance économique, la disponibilité d’une main-d’œuvre jeune et motivée, ainsi que la possibilité de développer des solutions logicielles spécifiques aux besoins régionaux (par exemple, la gestion des ressources naturelles ou la santé communautaire).
-
-## Perspectives d’inclusion
-
-Pour favoriser une inclusion durable, l’étude propose de renforcer les partenariats entre les universités locales, les entreprises technologiques internationales et les organisations non gouvernementales. Des initiatives telles que des bootcamps de codage, des programmes de mentorat bilingue et des plateformes de collaboration en ligne sont suggérées pour combler les écarts de compétences. De plus, la promotion de normes de sécurité et de confidentialité adaptées aux contextes locaux est jugée essentielle pour gagner la confiance des utilisateurs finaux.
+Les auteurs proposent un cadre d’action visant à rendre les pratiques de génie logiciel plus inclusives. Cela implique l’adoption de modèles de formation adaptés aux réalités locales, la création de réseaux de mentorat inter‑pays, et l’intégration de méthodologies agiles qui favorisent la collaboration transversale. Ils soulignent également l’importance de documenter les connaissances locales via des réseaux sémantiques et des graphes de connaissances, afin de préserver le patrimoine numérique et de faciliter l’interopérabilité avec les systèmes globaux. Enfin, la recherche suggère que l’utilisation d’outils de clustering de graphes, tels que le Template‑Based Graph Clustering, peut aider à identifier des communautés de pratique émergentes et à optimiser les flux de travail.
 
 ## Voir aussi
 
-[[Semantic network]] – [[Network theory in risk assessment]] – [[SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat]] – [[Template-Based Graph Clustering]] – [[Network address translation]] – [[Flight planning]]
+[[Semantic network]]  
+[[Knowledge graph]]  
+[[Network theory in risk assessment]]  
+[[Template-Based Graph Clustering]]  
+[[Flight plan]]
