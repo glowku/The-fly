@@ -5360,21 +5360,21 @@
   "What Would a Graph Look Like in This Layout A Machine Learning Approach to Large": {
     "score": 10.0,
     "metrics": {
-      "words": 358,
+      "words": 368,
       "sections": 4,
       "links": 5,
       "link_list": [
-        "Graph kernels",
+        "Blind contour drawing",
         "Network theory in risk assessment",
+        "Semantic network",
         "Template-Based Graph Clustering",
-        "Large-scale graph visualization",
-        "Aesthetic criteria in graph drawing"
+        "Diagrammatology"
       ],
-      "diversity": 0.772,
+      "diversity": 0.783,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-03T03:34:16.612675+00:00"
+    "updated_at": "2026-12-04T05:01:20.219878+00:00"
   },
   "Domain-specific information retrieval": {
     "score": 9.5,
