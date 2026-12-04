@@ -2648,6 +2648,30 @@
     {
       "from": "Entomology",
       "to": "Arthropod"
+    },
+    {
+      "from": "Blind contour drawing",
+      "to": "Compass (drawing tool)"
+    },
+    {
+      "from": "Blind contour drawing",
+      "to": "Figure drawing"
+    },
+    {
+      "from": "Blind contour drawing",
+      "to": "Drawing"
+    },
+    {
+      "from": "Blind contour drawing",
+      "to": "Geometric drawing"
+    },
+    {
+      "from": "Blind contour drawing",
+      "to": "Drawing board"
+    },
+    {
+      "from": "Blind contour drawing",
+      "to": "Fixative (drawing)"
     }
   ],
   "frontier": [
@@ -2669,7 +2693,12 @@
     "Ectoparasite",
     "Flight dispatcher",
     "Aurelian (entomology)",
-    "Australian Entomological Society"
+    "Australian Entomological Society",
+    "Figure drawing",
+    "Drawing",
+    "Geometric drawing",
+    "Drawing board",
+    "Fixative (drawing)"
   ],
   "max_depth": 10
 }

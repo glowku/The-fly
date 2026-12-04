@@ -319,7 +319,7 @@
     "last_reinforced": "2026-12-04T05:02:52.208947+00:00"
   },
   "recherche_web": {
-    "level": 9.09,
+    "level": 9.19,
     "description": "Auto-track recherche_web",
     "keywords": [
       "search",
@@ -356,9 +356,10 @@
       "Saro Windhover",
       "Hoverfly",
       "Housefly",
-      "Entomology"
+      "Entomology",
+      "Blind contour drawing"
     ],
-    "last_reinforced": "2026-12-04T10:07:51.664768+00:00"
+    "last_reinforced": "2026-12-04T19:21:17.261156+00:00"
   },
   "recherche_image": {
     "level": 9.22,
