@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-03 14:35:34 UTC
+**Dernière mise à jour** : 2026-12-04 08:52:34 UTC
 
 ## Objectif de l'agent
 
@@ -10,7 +10,7 @@ Formule d'optimisation : `coverage_factor × average_quality`
 
 | Objectif | Cible | Actuel |
 |----------|-------|--------|
-| Score global | maximiser | **34.084** |
+| Score global | maximiser | **34.086** |
 | Concepts traités | 200 | **175** |
 | Qualité moyenne | ≥ 7.5 | **9.74/10** |
 
@@ -19,18 +19,18 @@ Formule d'optimisation : `coverage_factor × average_quality`
 | Métrique | Valeur |
 |----------|--------|
 | Concepts traités (nœuds) | **175** |
-| Arêtes du graphe | 348 |
-| Frontière (à explorer) | 17 |
+| Arêtes du graphe | 349 |
+| Frontière (à explorer) | 18 |
 | Profondeur max | 10 |
 | Score qualité moyen | **9.74/10** |
-| Score objectif (coverage × quality) | **34.084** |
-| Actions dernières 24 h | 33 |
+| Score objectif (coverage × quality) | **34.086** |
+| Actions dernières 24 h | 38 |
 
 ## Répartition de la qualité
 
 | Niveau | Nombre d'articles |
 |--------|-------------------|
-| Excellent (≥ 8) | 362 |
+| Excellent (≥ 8) | 363 |
 | Bon (6 – 8) | 8 |
 | Moyen (4 – 6) | 4 |
 | Faible (< 4) | 0 |
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-03T08:02:41  triage_restore  
-2026-12-03T08:02:42  triage_restore  
-2026-12-03T08:02:42  triage          
-2026-12-03T08:04:38  auto_learn_cyc  
-2026-12-03T08:07:14  auto_learn_cyc  
-2026-12-03T08:07:15  triage_restore  
-2026-12-03T08:07:16  triage          
-2026-12-03T08:09:20  auto_learn_cyc  
-2026-12-03T08:11:25  auto_learn_cyc  
-2026-12-03T08:11:27  triage_restore  
-2026-12-03T08:11:27  triage          
-2026-12-03T08:13:32  auto_learn_cyc  
-2026-12-03T08:19:41  densify_edges   
-2026-12-03T08:19:41  inject_skill_n  
-2026-12-03T09:38:29  parallel_learn  
+2026-12-04T05:02:52  skill_learn_ar  SecuCode: Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computational RFID Devices
+2026-12-04T06:53:13  triage_restore  
+2026-12-04T06:53:13  triage_restore  
+2026-12-04T06:53:13  triage          
+2026-12-04T06:54:20  auto_learn_cyc  
+2026-12-04T06:56:26  auto_learn_cyc  
+2026-12-04T06:56:28  triage_restore  
+2026-12-04T06:56:28  triage          
+2026-12-04T06:58:33  auto_learn_cyc  
+2026-12-04T07:00:39  auto_learn_cyc  
+2026-12-04T07:00:40  triage_restore  
+2026-12-04T07:00:40  triage          
+2026-12-04T07:02:45  auto_learn_cyc  
+2026-12-04T08:11:01  densify_edges   
+2026-12-04T08:11:01  inject_skill_n  
 ```
 
 ## Architecture de l'agent
