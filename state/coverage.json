@@ -2636,6 +2636,14 @@
       "to": "Entomology",
       "kind": "skill_link",
       "skill": "recherche_web"
+    },
+    {
+      "from": "Entomology",
+      "to": "Australian Entomological Society"
+    },
+    {
+      "from": "Entomology",
+      "to": "Arthropod"
     }
   ],
   "frontier": [
@@ -2656,7 +2664,8 @@
     "Antenna (biology)",
     "Ectoparasite",
     "Flight dispatcher",
-    "Aurelian (entomology)"
+    "Aurelian (entomology)",
+    "Australian Entomological Society"
   ],
   "max_depth": 10
 }
