@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-04 08:52:34 UTC
+**Dernière mise à jour** : 2026-12-04 18:46:07 UTC
 
 ## Objectif de l'agent
 
@@ -10,27 +10,27 @@ Formule d'optimisation : `coverage_factor × average_quality`
 
 | Objectif | Cible | Actuel |
 |----------|-------|--------|
-| Score global | maximiser | **34.086** |
-| Concepts traités | 200 | **175** |
+| Score global | maximiser | **33.31** |
+| Concepts traités | 200 | **171** |
 | Qualité moyenne | ≥ 7.5 | **9.74/10** |
 
 ## Métriques actuelles
 
 | Métrique | Valeur |
 |----------|--------|
-| Concepts traités (nœuds) | **175** |
-| Arêtes du graphe | 349 |
-| Frontière (à explorer) | 18 |
+| Concepts traités (nœuds) | **171** |
+| Arêtes du graphe | 266 |
+| Frontière (à explorer) | 19 |
 | Profondeur max | 10 |
 | Score qualité moyen | **9.74/10** |
-| Score objectif (coverage × quality) | **34.086** |
-| Actions dernières 24 h | 38 |
+| Score objectif (coverage × quality) | **33.31** |
+| Actions dernières 24 h | 60 |
 
 ## Répartition de la qualité
 
 | Niveau | Nombre d'articles |
 |--------|-------------------|
-| Excellent (≥ 8) | 363 |
+| Excellent (≥ 8) | 364 |
 | Bon (6 – 8) | 8 |
 | Moyen (4 – 6) | 4 |
 | Faible (< 4) | 0 |
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-04T05:02:52  skill_learn_ar  SecuCode: Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computational RFID Devices
-2026-12-04T06:53:13  triage_restore  
-2026-12-04T06:53:13  triage_restore  
-2026-12-04T06:53:13  triage          
-2026-12-04T06:54:20  auto_learn_cyc  
-2026-12-04T06:56:26  auto_learn_cyc  
-2026-12-04T06:56:28  triage_restore  
-2026-12-04T06:56:28  triage          
-2026-12-04T06:58:33  auto_learn_cyc  
-2026-12-04T07:00:39  auto_learn_cyc  
-2026-12-04T07:00:40  triage_restore  
-2026-12-04T07:00:40  triage          
-2026-12-04T07:02:45  auto_learn_cyc  
-2026-12-04T08:11:01  densify_edges   
-2026-12-04T08:11:01  inject_skill_n  
+2026-12-04T17:16:45  skill_learn_ar  What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization
+2026-12-04T17:17:57  auto_learn_cyc  
+2026-12-04T17:19:03  skill_reinforc  
+2026-12-04T17:20:12  auto_learn_cyc  
+2026-12-04T17:20:14  triage_restore  
+2026-12-04T17:20:14  triage          
+2026-12-04T17:21:17  skill_reinforc  
+2026-12-04T17:21:17  skill_learn_ar  What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization
+2026-12-04T17:22:28  auto_learn_cyc  
+2026-12-04T17:23:38  skill_reinforc  
+2026-12-04T17:23:38  skill_learn_ar  Challenges for Inclusion in Software Engineering: The Case of the Emerging Papua New Guinean Society
+2026-12-04T17:24:49  auto_learn_cyc  
+2026-12-04T17:24:51  triage_restore  
+2026-12-04T17:24:51  triage          
+2026-12-04T17:27:15  auto_learn_cyc  
 ```
 
 ## Architecture de l'agent
