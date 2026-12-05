@@ -7449,5 +7449,24 @@
       "has_h1": true
     },
     "updated_at": "2026-12-05T20:22:58.177131+00:00"
+  },
+  "Fixation probability of rare nonmutator and evolution of mutation rates": {
+    "score": 10.0,
+    "metrics": {
+      "words": 432,
+      "sections": 4,
+      "links": 5,
+      "link_list": [
+        "Flight plan",
+        "Insect flight",
+        "Knowledge graph",
+        "Template-Based Graph Clustering",
+        "Plan"
+      ],
+      "diversity": 0.63,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-05T20:48:46.714018+00:00"
   }
 }
