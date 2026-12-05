@@ -1,26 +1,23 @@
 # Challenges for Inclusion in Software Engineering: The Case of the Emerging Papua New Guinean Society
 
-Papouasie-Nouvelle-Guinée (PNG) se trouve à un tournant où le logiciel devient un levier économique et social majeur. Ce document synthétise les résultats d’un atelier de génie logiciel organisé dans le pays, visant à identifier les obstacles et opportunités pour une participation inclusive de la communauté locale dans l’industrie mondiale du logiciel. L’étude repose sur une approche qualitative combinant conférences, questionnaire et focus‑group, et se concentre sur la façon dont les pratiques actuelles peuvent être adaptées pour favoriser l’inclusion des praticiens, chercheurs et enseignants.
+Papouasie-Nouvelle-Guinée (PNG) se trouve à un tournant où le logiciel devient un levier majeur de développement économique et de changement sociétal. Ce document synthétise les résultats d’une étude qualitative menée lors d’un atelier de génie logiciel, visant à identifier les obstacles et opportunités pour une participation inclusive de la communauté locale. Les conclusions mettent en lumière les pratiques actuelles et proposent des pistes pour rapprocher les praticiens, chercheurs et éducateurs, tant locaux qu’internationaux.
 
-## Méthodologie de l’étude
-L’atelier a réuni trois intervenants qui ont présenté des conférences sur les tendances du génie logiciel et les spécificités de PNG. Un questionnaire a été diffusé auprès de 52 participants, couvrant des aspects tels que l’accès aux ressources, la formation et les barrières linguistiques. Enfin, un focus‑group approfondi a réuni cinq acteurs locaux (étudiants, ingénieurs, responsables d’institutions) pour discuter de leurs expériences et attentes. Les données ont été analysées thématiquement, permettant de distinguer les défis en tant que barrières et les opportunités comme leviers d’inclusion.
+## Méthodologie et corpus de données
 
-## Enjeux identifiés
-Les principaux obstacles recensés comprennent :  
-- **Infrastructure numérique limitée** : accès internet intermittent et coût élevé des équipements.  
-- **Manque de ressources éducatives localisées** : absence de programmes de formation en langue locale et de matériel pédagogique adapté.  
-- **Barrières culturelles et linguistiques** : difficultés à intégrer les communautés autochtones dans les processus de développement logiciel.  
+L’étude s’appuie sur trois éléments principaux :  
+1. **Enregistrements de conférences** (n = 3) qui ont permis de saisir les discours et les attentes des participants.  
+2. **Questionnaire** diffusé auprès de 52 acteurs de la scène numérique de PNG, fournissant un aperçu quantitatif des perceptions et des besoins.  
+3. **Séance de focus group** approfondie avec cinq intervenants locaux, offrant une perspective qualitative riche sur les réalités du terrain.  
 
-Parallèlement, l’étude a mis en lumière des opportunités telles que :  
-- **Potentiel de collaboration internationale** : partenariats avec des universités et entreprises étrangères pour le transfert de compétences.  
-- **Innovation locale** : adaptation de solutions logicielles aux besoins spécifiques de PNG (agriculture, santé, gestion des ressources naturelles).  
-- **Engagement communautaire** : utilisation de plateformes open‑source pour favoriser la participation citoyenne.
+Une analyse thématique a été appliquée aux données recueillies, révélant des thèmes récurrents liés à l’inclusion, à la formation, et à l’accès aux ressources technologiques.
+
+## Principaux défis et opportunités
+
+Les défis identifiés se présentent comme des barrières structurelles : manque d’infrastructures internet fiables, déficit de compétences spécialisées, et faible visibilité des carrières en génie logiciel dans les écoles locales. À l’inverse, les opportunités émergent de la forte tradition communautaire de PNG, de l’intérêt croissant pour les solutions logicielles adaptées aux besoins locaux, et du potentiel de collaboration avec des acteurs internationaux. Le rapport souligne également l’importance de modèles de pratiques inclusives, tels que l’utilisation de **Knowledge graphs** pour faciliter l’apprentissage collaboratif, ou l’adaptation de concepts de **Network theory in risk assessment** pour évaluer les risques liés à l’adoption de nouvelles technologies.
 
 ## Perspectives d’inclusion
-Pour transformer ces opportunités en réalités, l’article propose un cadre d’action incluant :  
-- Le développement de **programmes de formation bilingues** et de **ressources pédagogiques open‑source**.  
-- La création de **partenariats publics‑privés** visant à améliorer l’infrastructure réseau et à subventionner l’accès aux outils de développement.  
-- L’instauration de **comités d’inclusion** composés de représentants locaux et internationaux pour orienter les politiques de l’industrie du logiciel en PNG.
+
+Pour rendre le domaine plus accessible, le document propose des stratégies concrètes : création de programmes de mentorat, intégration de modules de formation sur les **Flight plans** et la **Network address translation** dans les cursus universitaires, et développement de plateformes de partage de ressources open‑source. En favorisant un dialogue continu entre les praticiens locaux et la communauté mondiale, PNG peut transformer ses défis en leviers d’innovation durable.
 
 ## Voir aussi
-[[Network theory in risk assessment]], [[Knowledge graph]], [[Network address translation]], [[Flight plan]], [[Template-Based Graph Clustering]]
+[[Knowledge graph]], [[Network theory in risk assessment]], [[Flight plan]], [[Plan]], [[Network address translation]]

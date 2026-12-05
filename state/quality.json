@@ -6620,21 +6620,21 @@
   "Challenges for Inclusion in Software Engineering The Case of the Emerging Papua": {
     "score": 10.0,
     "metrics": {
-      "words": 399,
+      "words": 392,
       "sections": 4,
       "links": 5,
       "link_list": [
-        "Network address translation",
         "Network theory in risk assessment",
         "Knowledge graph",
-        "Template-Based Graph Clustering",
-        "Flight plan"
+        "Flight plan",
+        "Network address translation",
+        "Plan"
       ],
-      "diversity": 0.78,
+      "diversity": 0.812,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-05T02:23:34.471239+00:00"
+    "updated_at": "2026-12-05T11:06:44.987215+00:00"
   },
   "Query expansion": {
     "score": 10.0,

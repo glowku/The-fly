@@ -1362,6 +1362,14 @@
       "kind": "skill",
       "skill": "recherche_image",
       "level": 9.37
+    },
+    "Challenges for Inclusion in Software Engineering The Case of the Emerging Papua": {
+      "depth": 2,
+      "created_at": "2026-12-05T11:06:44.988001+00:00",
+      "sources": [
+        "https://arxiv.org/abs/1911.04016v2"
+      ],
+      "updated_at": "2026-12-05T11:06:44.988005+00:00"
     }
   },
   "edges": [
