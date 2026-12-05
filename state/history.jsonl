@@ -9220,3 +9220,6 @@
 {"ts": "2026-12-05T08:29:35.044107+00:00", "type": "densify_edges", "added": 14, "orphans_before": 1, "edges_after": 285}
 {"ts": "2026-12-05T08:29:35.046544+00:00", "type": "inject_skill_nodes", "nodes": 5, "edges": 71}
 {"ts": "2026-12-05T09:58:30.840576+00:00", "type": "parallel_learn", "skill": "recherche_web", "learned": 0, "workers": 4, "parent": "Thorax"}
+{"ts": "2026-12-05T10:30:31.685374+00:00", "type": "plan", "title": "ArXiv", "action": "branch", "priority": 136.3, "reason": "leaf_no_children", "skill": "recherche_web", "relevance": 0.329}
+{"ts": "2026-12-05T10:30:32.117398+00:00", "type": "skill_reinforce", "skill": "recherche_web", "new_level": 9.39, "article": "ArXiv"}
+{"ts": "2026-12-05T10:30:32.117447+00:00", "type": "branch", "title": "ArXiv", "children_discovered": 0, "skill": "recherche_web"}
