@@ -184,7 +184,7 @@
     "last_reinforced": "2026-12-05T20:48:44.203314+00:00"
   },
   "comportement": {
-    "level": 9.42,
+    "level": 9.52,
     "description": "Comportements",
     "keywords": [
       "behavior",
@@ -215,9 +215,10 @@
       "Black fly",
       "Saro Windhover",
       "Area (graph drawing)",
-      "Flight level"
+      "Flight level",
+      "Mimicry in plants"
     ],
-    "last_reinforced": "2026-11-30T16:07:47.927572+00:00"
+    "last_reinforced": "2026-12-05T21:49:01.775401+00:00"
   },
   "code_et_outils": {
     "level": 9.53,

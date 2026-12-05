@@ -7503,5 +7503,24 @@
       "has_h1": true
     },
     "updated_at": "2026-12-05T20:57:52.305173+00:00"
+  },
+  "Mimicry in plants": {
+    "score": 10.0,
+    "metrics": {
+      "words": 298,
+      "sections": 4,
+      "links": 5,
+      "link_list": [
+        "Flight planning",
+        "Insectes Sociaux",
+        "Miniature insect flight",
+        "Insect flight",
+        "Flight level"
+      ],
+      "diversity": 0.768,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-05T21:49:01.768691+00:00"
   }
 }
