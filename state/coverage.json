@@ -1362,6 +1362,14 @@
       "kind": "skill",
       "skill": "recherche_image",
       "level": 9.37
+    },
+    "Miniature insect flight": {
+      "depth": 2,
+      "created_at": "2026-12-05T20:22:58.177782+00:00",
+      "sources": [
+        "https://arxiv.org/abs/2304.00211v1"
+      ],
+      "updated_at": "2026-12-05T20:22:58.177787+00:00"
     }
   },
   "edges": [
@@ -2688,10 +2696,6 @@
     {
       "from": "Adaptive compliant wing",
       "to": "Aerodynamics"
-    },
-    {
-      "from": "Adaptive compliant wing",
-      "to": "Aerodynamic drag"
     }
   ],
   "frontier": [

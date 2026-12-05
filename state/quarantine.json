@@ -6511,12 +6511,6 @@
   "edges": [
     {
       "from": "skill:ecologie",
-      "to": "Black fly",
-      "kind": "skill_link",
-      "skill": "ecologie"
-    },
-    {
-      "from": "skill:ecologie",
       "to": "Insects in ethics",
       "kind": "skill_link",
       "skill": "ecologie"
@@ -17652,8 +17646,12 @@
       "to": "Data validation",
       "kind": "skill_link",
       "skill": "securite_defensive"
+    },
+    {
+      "from": "Adaptive compliant wing",
+      "to": "Aerodynamic drag"
     }
   ],
   "dedup_map": {},
-  "updated_at": "2026-12-05T13:13:15.344965+00:00"
+  "updated_at": "2026-12-05T20:22:53.375839+00:00"
 }

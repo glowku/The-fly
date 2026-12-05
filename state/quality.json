@@ -7429,5 +7429,25 @@
       "has_h1": true
     },
     "updated_at": "2026-12-05T00:23:30.643885+00:00"
+  },
+  "Miniature insect flight": {
+    "score": 10.0,
+    "metrics": {
+      "words": 431,
+      "sections": 4,
+      "links": 6,
+      "link_list": [
+        "Network theory in risk assessment",
+        "Flight planning",
+        "Knowledge graph",
+        "Insect flight",
+        "Flight plan",
+        "Flight level"
+      ],
+      "diversity": 0.667,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-05T20:22:58.177131+00:00"
   }
 }

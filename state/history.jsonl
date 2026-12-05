@@ -9262,3 +9262,8 @@
 {"ts": "2026-12-05T19:07:51.075195+00:00", "type": "plan", "title": "Adaptive compliant wing", "action": "branch", "priority": 149.0, "reason": "leaf_no_children", "skill": "recherche_web", "relevance": 1.0}
 {"ts": "2026-12-05T19:07:51.194106+00:00", "type": "skill_reinforce", "skill": "recherche_web", "new_level": 9.49, "article": "Adaptive compliant wing"}
 {"ts": "2026-12-05T19:07:51.194176+00:00", "type": "branch", "title": "Adaptive compliant wing", "children_discovered": 0, "skill": "recherche_web"}
+{"ts": "2026-12-05T20:22:53.306749+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-05T20:22:53.345614+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-05T20:22:53.385332+00:00", "type": "triage", "moved_to_quarantine": 0, "deduped": 0, "active_nodes": 172, "active_edges": 273, "archived_edges": 1, "frontier": 23, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
+{"ts": "2026-12-05T20:22:56.646857+00:00", "type": "skill_reinforce", "skill": "vol_et_aerodynamique", "new_level": 9.55, "article": "miniature-insect-flight"}
+{"ts": "2026-12-05T20:22:56.646906+00:00", "type": "skill_learn_arxiv", "skill": "vol_et_aerodynamique", "title": "Miniature insect flight", "url": "https://arxiv.org/abs/2304.00211v1"}
