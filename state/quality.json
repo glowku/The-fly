@@ -7490,5 +7490,18 @@
       "has_h1": true
     },
     "updated_at": "2026-12-05T20:55:21.634589+00:00"
+  },
+  "The natural stability of autonomous morphology": {
+    "score": 7.33,
+    "metrics": {
+      "words": 200,
+      "sections": 2,
+      "links": 0,
+      "link_list": [],
+      "diversity": 0.815,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-05T20:57:52.305173+00:00"
   }
 }
