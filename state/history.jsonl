@@ -9268,3 +9268,6 @@
 {"ts": "2026-12-05T20:22:56.646857+00:00", "type": "skill_reinforce", "skill": "vol_et_aerodynamique", "new_level": 9.55, "article": "miniature-insect-flight"}
 {"ts": "2026-12-05T20:22:56.646906+00:00", "type": "skill_learn_arxiv", "skill": "vol_et_aerodynamique", "title": "Miniature insect flight", "url": "https://arxiv.org/abs/2304.00211v1"}
 {"ts": "2026-12-05T20:23:03.951806+00:00", "type": "auto_learn_cycle", "cycle": 1, "actions": [{"wiki_learn": false}]}
+{"ts": "2026-12-05T20:48:38.886887+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-05T20:48:38.937891+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-05T20:48:38.991077+00:00", "type": "triage", "moved_to_quarantine": 0, "deduped": 0, "active_nodes": 173, "active_edges": 273, "archived_edges": 0, "frontier": 23, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
