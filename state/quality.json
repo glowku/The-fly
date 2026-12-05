@@ -6006,22 +6006,22 @@
   "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat": {
     "score": 10.0,
     "metrics": {
-      "words": 428,
+      "words": 401,
       "sections": 4,
       "links": 6,
       "link_list": [
-        "Network address translation",
         "Flight planning",
-        "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat",
-        "Flight level",
-        "Plan",
-        "Flight plan"
+        "Knowledge graph",
+        "Miniature insect flight",
+        "Network address translation",
+        "Drawing",
+        "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat"
       ],
-      "diversity": 0.723,
+      "diversity": 0.728,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-05T02:27:11.383376+00:00"
+    "updated_at": "2026-12-05T21:50:35.434074+00:00"
   },
   "Neural ranking models for document retrieval": {
     "score": 10.0,
