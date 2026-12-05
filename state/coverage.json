@@ -1362,14 +1362,6 @@
       "kind": "skill",
       "skill": "recherche_image",
       "level": 9.22
-    },
-    "Navigating the State of Cognitive Flow Context-Aware AI Interventions for Effect": {
-      "depth": 2,
-      "created_at": "2026-12-05T02:25:28.601439+00:00",
-      "sources": [
-        "https://arxiv.org/abs/2504.16021v1"
-      ],
-      "updated_at": "2026-12-05T02:25:28.601444+00:00"
     }
   },
   "edges": [

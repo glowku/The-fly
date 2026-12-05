@@ -5484,30 +5484,32 @@
     },
     "Navigating the State of Cognitive Flow Context-Aware AI Interventions for Effect": {
       "depth": 2,
-      "created_at": "2026-12-03T03:34:58.772515+00:00",
+      "created_at": "2026-12-05T02:25:28.601439+00:00",
       "sources": [
         "https://arxiv.org/abs/2504.16021v1"
       ],
-      "updated_at": "2026-12-03T03:34:58.772520+00:00",
-      "quarantined_at": "2026-12-03T08:02:42.052354+00:00",
+      "updated_at": "2026-12-05T02:25:28.601444+00:00",
+      "quarantined_at": "2026-12-05T02:28:00.626099+00:00",
       "reason": "low_rel=0.0",
       "prev_quality": {
         "score": 10.0,
         "metrics": {
-          "words": 395,
+          "words": 387,
           "sections": 4,
-          "links": 4,
+          "links": 6,
           "link_list": [
+            "Flight planning",
             "Network theory in risk assessment",
+            "Knowledge graph",
             "Template-Based Graph Clustering",
-            "Plan",
-            "Flight plan"
+            "Drawing",
+            "Plan"
           ],
-          "diversity": 0.804,
+          "diversity": 0.785,
           "has_placeholder": false,
           "has_h1": true
         },
-        "updated_at": "2026-12-03T03:34:58.771634+00:00"
+        "updated_at": "2026-12-05T02:25:28.600542+00:00"
       }
     },
     "OWASP": {
@@ -17652,5 +17654,5 @@
     }
   ],
   "dedup_map": {},
-  "updated_at": "2026-12-05T02:24:24.383681+00:00"
+  "updated_at": "2026-12-05T02:28:00.638536+00:00"
 }
