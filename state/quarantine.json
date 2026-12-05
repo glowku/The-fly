@@ -6506,6 +6506,29 @@
         },
         "updated_at": "2026-12-04T05:02:05.848069+00:00"
       }
+    },
+    "The natural stability of autonomous morphology": {
+      "depth": 2,
+      "created_at": "2026-12-05T20:57:52.305967+00:00",
+      "sources": [
+        "https://arxiv.org/abs/2411.03811v1"
+      ],
+      "updated_at": "2026-12-05T20:57:52.305973+00:00",
+      "quarantined_at": "2026-12-05T21:48:55.665122+00:00",
+      "reason": "low_rel=0.0",
+      "prev_quality": {
+        "score": 7.33,
+        "metrics": {
+          "words": 200,
+          "sections": 2,
+          "links": 0,
+          "link_list": [],
+          "diversity": 0.815,
+          "has_placeholder": false,
+          "has_h1": true
+        },
+        "updated_at": "2026-12-05T20:57:52.305173+00:00"
+      }
     }
   },
   "edges": [
@@ -17659,5 +17682,5 @@
     }
   ],
   "dedup_map": {},
-  "updated_at": "2026-12-05T20:56:31.841320+00:00"
+  "updated_at": "2026-12-05T21:48:55.674138+00:00"
 }
