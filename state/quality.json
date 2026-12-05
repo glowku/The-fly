@@ -7412,5 +7412,25 @@
       "has_h1": true
     },
     "updated_at": "2026-12-04T17:19:03.641620+00:00"
+  },
+  "Drawing": {
+    "score": 10.0,
+    "metrics": {
+      "words": 371,
+      "sections": 4,
+      "links": 6,
+      "link_list": [
+        "Blind contour drawing",
+        "Template-Based Graph Clustering",
+        "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat",
+        "Network address translation",
+        "Knowledge graph",
+        "Insect flight"
+      ],
+      "diversity": 0.81,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-05T00:23:30.643885+00:00"
   }
 }

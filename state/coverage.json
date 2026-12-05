@@ -1384,6 +1384,14 @@
       "kind": "skill",
       "skill": "securite_defensive",
       "level": 9.28
+    },
+    "Drawing": {
+      "depth": 3,
+      "created_at": "2026-12-05T00:23:30.645878+00:00",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Drawing"
+      ],
+      "updated_at": "2026-12-05T00:23:30.645885+00:00"
     }
   },
   "edges": [
@@ -3162,6 +3170,10 @@
       "to": "Blind contour drawing",
       "kind": "skill_link",
       "skill": "recherche_web"
+    },
+    {
+      "from": "Larva",
+      "to": "Drawing"
     }
   ],
   "frontier": [
@@ -3185,7 +3197,6 @@
     "Aurelian (entomology)",
     "Australian Entomological Society",
     "Figure drawing",
-    "Drawing",
     "Geometric drawing",
     "Drawing board",
     "Fixative (drawing)"
