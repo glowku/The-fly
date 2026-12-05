@@ -2684,6 +2684,14 @@
       "to": "Drawing",
       "kind": "skill_link",
       "skill": "recherche_web"
+    },
+    {
+      "from": "Adaptive compliant wing",
+      "to": "Aerodynamics"
+    },
+    {
+      "from": "Adaptive compliant wing",
+      "to": "Aerodynamic drag"
     }
   ],
   "frontier": [

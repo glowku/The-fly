@@ -320,7 +320,7 @@
     "last_reinforced": "2026-12-05T02:27:09.022058+00:00"
   },
   "recherche_web": {
-    "level": 9.39,
+    "level": 9.49,
     "description": "Auto-track recherche_web",
     "keywords": [
       "search",
@@ -359,9 +359,10 @@
       "Housefly",
       "Entomology",
       "Blind contour drawing",
-      "Drawing"
+      "Drawing",
+      "Adaptive compliant wing"
     ],
-    "last_reinforced": "2026-12-05T10:30:32.117080+00:00"
+    "last_reinforced": "2026-12-05T19:07:51.193757+00:00"
   },
   "recherche_image": {
     "level": 9.52,
