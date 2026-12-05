@@ -2674,6 +2674,10 @@
     {
       "from": "Larva",
       "to": "Drawing"
+    },
+    {
+      "from": "Drawing",
+      "to": "Architectural drawing"
     }
   ],
   "frontier": [
