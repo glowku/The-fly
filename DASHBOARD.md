@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-04 18:46:07 UTC
+**Dernière mise à jour** : 2026-12-05 02:17:20 UTC
 
 ## Objectif de l'agent
 
@@ -10,27 +10,27 @@ Formule d'optimisation : `coverage_factor × average_quality`
 
 | Objectif | Cible | Actuel |
 |----------|-------|--------|
-| Score global | maximiser | **33.31** |
-| Concepts traités | 200 | **171** |
+| Score global | maximiser | **33.511** |
+| Concepts traités | 200 | **172** |
 | Qualité moyenne | ≥ 7.5 | **9.74/10** |
 
 ## Métriques actuelles
 
 | Métrique | Valeur |
 |----------|--------|
-| Concepts traités (nœuds) | **171** |
-| Arêtes du graphe | 266 |
-| Frontière (à explorer) | 19 |
+| Concepts traités (nœuds) | **172** |
+| Arêtes du graphe | 271 |
+| Frontière (à explorer) | 23 |
 | Profondeur max | 10 |
 | Score qualité moyen | **9.74/10** |
-| Score objectif (coverage × quality) | **33.31** |
-| Actions dernières 24 h | 60 |
+| Score objectif (coverage × quality) | **33.511** |
+| Actions dernières 24 h | 98 |
 
 ## Répartition de la qualité
 
 | Niveau | Nombre d'articles |
 |--------|-------------------|
-| Excellent (≥ 8) | 364 |
+| Excellent (≥ 8) | 365 |
 | Bon (6 – 8) | 8 |
 | Moyen (4 – 6) | 4 |
 | Faible (< 4) | 0 |
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-04T17:16:45  skill_learn_ar  What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization
-2026-12-04T17:17:57  auto_learn_cyc  
-2026-12-04T17:19:03  skill_reinforc  
-2026-12-04T17:20:12  auto_learn_cyc  
-2026-12-04T17:20:14  triage_restore  
-2026-12-04T17:20:14  triage          
-2026-12-04T17:21:17  skill_reinforc  
-2026-12-04T17:21:17  skill_learn_ar  What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization
-2026-12-04T17:22:28  auto_learn_cyc  
-2026-12-04T17:23:38  skill_reinforc  
-2026-12-04T17:23:38  skill_learn_ar  Challenges for Inclusion in Software Engineering: The Case of the Emerging Papua New Guinean Society
-2026-12-04T17:24:49  auto_learn_cyc  
-2026-12-04T17:24:51  triage_restore  
-2026-12-04T17:24:51  triage          
-2026-12-04T17:27:15  auto_learn_cyc  
+2026-12-05T01:13:56  triage          
+2026-12-05T01:14:05  skill_reinforc  
+2026-12-05T01:14:05  skill_learn_ar  What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization
+2026-12-05T01:15:17  auto_learn_cyc  
+2026-12-05T01:17:29  auto_learn_cyc  
+2026-12-05T01:17:32  triage_restore  
+2026-12-05T01:17:32  triage          
+2026-12-05T01:19:43  auto_learn_cyc  
+2026-12-05T01:21:54  auto_learn_cyc  
+2026-12-05T01:21:56  triage_restore  
+2026-12-05T01:21:56  triage          
+2026-12-05T01:24:06  auto_learn_cyc  
+2026-12-05T01:59:18  plan            Drawing
+2026-12-05T01:59:18  skill_reinforc  
+2026-12-05T01:59:18  branch          Drawing
 ```
 
 ## Architecture de l'agent
