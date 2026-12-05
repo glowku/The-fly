@@ -9176,3 +9176,4 @@
 {"ts": "2026-12-04T21:13:40.907293+00:00", "type": "densify_edges", "added": 15, "orphans_before": 2, "edges_after": 282}
 {"ts": "2026-12-04T21:13:40.910573+00:00", "type": "inject_skill_nodes", "nodes": 5, "edges": 70}
 {"ts": "2026-12-05T00:23:30.779767+00:00", "type": "skill_reinforce", "skill": "raisonnement", "new_level": 9.24, "article": "Drawing"}
+{"ts": "2026-12-05T00:23:32.642023+00:00", "type": "parallel_learn", "skill": "raisonnement", "learned": 1, "titles": ["Drawing"], "workers": 4, "cpu": 4, "frontier_added": 0, "parent": "Larva", "recent": ["SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat", "What Would a Graph Look Like in This Layout A Machine Learning Approach to Large", "Knowledge graph", "Network address translation", "Flight planning", "Flight level", "Flight plan", "Plan"]}
