@@ -7522,5 +7522,25 @@
       "has_h1": true
     },
     "updated_at": "2026-12-05T21:49:01.768691+00:00"
+  },
+  "International Union for the Study of Social Insects": {
+    "score": 10.0,
+    "metrics": {
+      "words": 380,
+      "sections": 4,
+      "links": 6,
+      "link_list": [
+        "Insectes Sociaux",
+        "Miniature insect flight",
+        "Insect flight",
+        "Windhover",
+        "Template-Based Graph Clustering",
+        "Drawing"
+      ],
+      "diversity": 0.658,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-05T21:51:22.456142+00:00"
   }
 }

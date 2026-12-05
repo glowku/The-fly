@@ -1394,6 +1394,14 @@
         "https://en.wikipedia.org/wiki/Mimicry_in_plants"
       ],
       "updated_at": "2026-12-05T21:49:01.769329+00:00"
+    },
+    "International Union for the Study of Social Insects": {
+      "depth": 5,
+      "created_at": "2026-12-05T21:51:22.457106+00:00",
+      "sources": [
+        "https://en.wikipedia.org/wiki/International_Union_for_the_Study_of_Social_Insects"
+      ],
+      "updated_at": "2026-12-05T21:51:22.457110+00:00"
     }
   },
   "edges": [
@@ -2748,6 +2756,10 @@
     {
       "from": "Flight level",
       "to": "Mimicry in plants"
+    },
+    {
+      "from": "Apex Predator (disambiguation)",
+      "to": "International Union for the Study of Social Insects"
     }
   ],
   "frontier": [
