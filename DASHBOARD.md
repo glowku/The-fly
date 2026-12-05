@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-05 02:17:20 UTC
+**Dernière mise à jour** : 2026-12-05 12:58:49 UTC
 
 ## Objectif de l'agent
 
@@ -10,7 +10,7 @@ Formule d'optimisation : `coverage_factor × average_quality`
 
 | Objectif | Cible | Actuel |
 |----------|-------|--------|
-| Score global | maximiser | **33.511** |
+| Score global | maximiser | **33.493** |
 | Concepts traités | 200 | **172** |
 | Qualité moyenne | ≥ 7.5 | **9.74/10** |
 
@@ -19,12 +19,12 @@ Formule d'optimisation : `coverage_factor × average_quality`
 | Métrique | Valeur |
 |----------|--------|
 | Concepts traités (nœuds) | **172** |
-| Arêtes du graphe | 271 |
+| Arêtes du graphe | 272 |
 | Frontière (à explorer) | 23 |
 | Profondeur max | 10 |
 | Score qualité moyen | **9.74/10** |
-| Score objectif (coverage × quality) | **33.511** |
-| Actions dernières 24 h | 98 |
+| Score objectif (coverage × quality) | **33.493** |
+| Actions dernières 24 h | 114 |
 
 ## Répartition de la qualité
 
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-05T01:13:56  triage          
-2026-12-05T01:14:05  skill_reinforc  
-2026-12-05T01:14:05  skill_learn_ar  What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization
-2026-12-05T01:15:17  auto_learn_cyc  
-2026-12-05T01:17:29  auto_learn_cyc  
-2026-12-05T01:17:32  triage_restore  
-2026-12-05T01:17:32  triage          
-2026-12-05T01:19:43  auto_learn_cyc  
-2026-12-05T01:21:54  auto_learn_cyc  
-2026-12-05T01:21:56  triage_restore  
-2026-12-05T01:21:56  triage          
-2026-12-05T01:24:06  auto_learn_cyc  
-2026-12-05T01:59:18  plan            Drawing
-2026-12-05T01:59:18  skill_reinforc  
-2026-12-05T01:59:18  branch          Drawing
+2026-12-05T11:05:36  triage_restore  
+2026-12-05T11:05:36  triage          
+2026-12-05T11:06:42  skill_reinforc  
+2026-12-05T11:06:42  skill_learn_ar  Challenges for Inclusion in Software Engineering: The Case of the Emerging Papua New Guinean Society
+2026-12-05T11:07:52  auto_learn_cyc  
+2026-12-05T11:08:59  skill_reinforc  
+2026-12-05T11:08:59  skill_learn_ar  Navigating the State of Cognitive Flow: Context-Aware AI Interventions for Effective Reasoning Support
+2026-12-05T11:10:09  auto_learn_cyc  
+2026-12-05T11:10:11  triage_restore  
+2026-12-05T11:10:11  triage          
+2026-12-05T11:12:23  auto_learn_cyc  
+2026-12-05T11:48:54  triage_restore  
+2026-12-05T11:48:54  triage_restore  
+2026-12-05T11:48:54  triage          
+2026-12-05T11:49:08  auto_learn_cyc  
 ```
 
 ## Architecture de l'agent
