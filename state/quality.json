@@ -5759,20 +5759,22 @@
   "Navigating the State of Cognitive Flow Context-Aware AI Interventions for Effect": {
     "score": 10.0,
     "metrics": {
-      "words": 395,
+      "words": 387,
       "sections": 4,
-      "links": 4,
+      "links": 6,
       "link_list": [
+        "Flight planning",
         "Network theory in risk assessment",
+        "Knowledge graph",
         "Template-Based Graph Clustering",
-        "Plan",
-        "Flight plan"
+        "Drawing",
+        "Plan"
       ],
-      "diversity": 0.804,
+      "diversity": 0.785,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-03T03:34:58.771634+00:00"
+    "updated_at": "2026-12-05T02:25:28.600542+00:00"
   },
   "Technical drawing": {
     "score": 10.0,
