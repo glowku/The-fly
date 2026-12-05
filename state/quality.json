@@ -7468,5 +7468,27 @@
       "has_h1": true
     },
     "updated_at": "2026-12-05T20:48:46.714018+00:00"
+  },
+  "Insectes Sociaux": {
+    "score": 10.0,
+    "metrics": {
+      "words": 334,
+      "sections": 4,
+      "links": 8,
+      "link_list": [
+        "Drawing",
+        "Miniature insect flight",
+        "Flight plan",
+        "Flight planning",
+        "Flight level",
+        "Insect flight",
+        "Knowledge graph",
+        "Contour drawing"
+      ],
+      "diversity": 0.747,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-05T20:55:21.634589+00:00"
   }
 }

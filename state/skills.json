@@ -1,6 +1,6 @@
 {
   "entomologie": {
-    "level": 9.42,
+    "level": 9.52,
     "description": "Connaissance générale des insectes",
     "keywords": [
       "insect",
@@ -26,9 +26,10 @@
       "Damselfly",
       "Anax (dragonfly)",
       "Graph drawing",
-      "Contour drawing"
+      "Contour drawing",
+      "Insectes Sociaux"
     ],
-    "last_reinforced": "2026-11-14T20:58:00.666820+00:00"
+    "last_reinforced": "2026-12-05T20:55:21.645734+00:00"
   },
   "anatomie_insecte": {
     "level": 9.42,

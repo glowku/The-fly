@@ -1378,6 +1378,14 @@
       "kind": "skill",
       "skill": "recherche_image",
       "level": 9.37
+    },
+    "Insectes Sociaux": {
+      "depth": 5,
+      "created_at": "2026-12-05T20:55:21.635391+00:00",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Insectes_Sociaux"
+      ],
+      "updated_at": "2026-12-05T20:55:21.635398+00:00"
     }
   },
   "edges": [
@@ -2704,6 +2712,10 @@
     {
       "from": "Adaptive compliant wing",
       "to": "Aerodynamics"
+    },
+    {
+      "from": "Contour drawing",
+      "to": "Insectes Sociaux"
     }
   ],
   "frontier": [
