@@ -9219,3 +9219,4 @@
 {"ts": "2026-12-05T02:52:39.267718+00:00", "type": "auto_learn_cycle", "cycle": 1, "actions": [{"wiki_learn": false}]}
 {"ts": "2026-12-05T08:29:35.044107+00:00", "type": "densify_edges", "added": 14, "orphans_before": 1, "edges_after": 285}
 {"ts": "2026-12-05T08:29:35.046544+00:00", "type": "inject_skill_nodes", "nodes": 5, "edges": 71}
+{"ts": "2026-12-05T09:58:30.840576+00:00", "type": "parallel_learn", "skill": "recherche_web", "learned": 0, "workers": 4, "parent": "Thorax"}
