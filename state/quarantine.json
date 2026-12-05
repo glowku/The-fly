@@ -5484,32 +5484,25 @@
     },
     "Navigating the State of Cognitive Flow Context-Aware AI Interventions for Effect": {
       "depth": 2,
-      "created_at": "2026-12-05T02:25:28.601439+00:00",
+      "created_at": "2026-12-05T11:09:02.179872+00:00",
       "sources": [
         "https://arxiv.org/abs/2504.16021v1"
       ],
-      "updated_at": "2026-12-05T02:25:28.601444+00:00",
-      "quarantined_at": "2026-12-05T02:28:00.626099+00:00",
+      "updated_at": "2026-12-05T11:09:02.179876+00:00",
+      "quarantined_at": "2026-12-05T11:10:11.823239+00:00",
       "reason": "low_rel=0.0",
       "prev_quality": {
-        "score": 10.0,
+        "score": 8.0,
         "metrics": {
-          "words": 387,
-          "sections": 4,
-          "links": 6,
-          "link_list": [
-            "Flight planning",
-            "Network theory in risk assessment",
-            "Knowledge graph",
-            "Template-Based Graph Clustering",
-            "Drawing",
-            "Plan"
-          ],
-          "diversity": 0.785,
+          "words": 343,
+          "sections": 3,
+          "links": 0,
+          "link_list": [],
+          "diversity": 0.813,
           "has_placeholder": false,
           "has_h1": true
         },
-        "updated_at": "2026-12-05T02:25:28.600542+00:00"
+        "updated_at": "2026-12-05T11:09:02.179042+00:00"
       }
     },
     "OWASP": {
@@ -6060,31 +6053,31 @@
     },
     "Challenges for Inclusion in Software Engineering The Case of the Emerging Papua": {
       "depth": 2,
-      "created_at": "2026-12-05T02:23:34.472135+00:00",
+      "created_at": "2026-12-05T11:06:44.988001+00:00",
       "sources": [
         "https://arxiv.org/abs/1911.04016v2"
       ],
-      "updated_at": "2026-12-05T02:23:34.472140+00:00",
-      "quarantined_at": "2026-12-05T02:24:24.370775+00:00",
+      "updated_at": "2026-12-05T11:06:44.988005+00:00",
+      "quarantined_at": "2026-12-05T11:10:11.823221+00:00",
       "reason": "junk",
       "prev_quality": {
         "score": 10.0,
         "metrics": {
-          "words": 399,
+          "words": 392,
           "sections": 4,
           "links": 5,
           "link_list": [
-            "Network address translation",
             "Network theory in risk assessment",
             "Knowledge graph",
-            "Template-Based Graph Clustering",
-            "Flight plan"
+            "Flight plan",
+            "Network address translation",
+            "Plan"
           ],
-          "diversity": 0.78,
+          "diversity": 0.812,
           "has_placeholder": false,
           "has_h1": true
         },
-        "updated_at": "2026-12-05T02:23:34.471239+00:00"
+        "updated_at": "2026-12-05T11:06:44.987215+00:00"
       }
     },
     "Citation": {
@@ -17662,5 +17655,5 @@
     }
   ],
   "dedup_map": {},
-  "updated_at": "2026-12-05T11:05:36.738414+00:00"
+  "updated_at": "2026-12-05T11:10:11.833321+00:00"
 }
