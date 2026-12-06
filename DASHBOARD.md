@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-06 12:55:36 UTC
+**Dernière mise à jour** : 2026-12-06 21:38:34 UTC
 
 ## Objectif de l'agent
 
@@ -10,27 +10,27 @@ Formule d'optimisation : `coverage_factor × average_quality`
 
 | Objectif | Cible | Actuel |
 |----------|-------|--------|
-| Score global | maximiser | **35.814** |
-| Concepts traités | 200 | **184** |
-| Qualité moyenne | ≥ 7.5 | **9.73/10** |
+| Score global | maximiser | **37.389** |
+| Concepts traités | 200 | **192** |
+| Qualité moyenne | ≥ 7.5 | **9.74/10** |
 
 ## Métriques actuelles
 
 | Métrique | Valeur |
 |----------|--------|
-| Concepts traités (nœuds) | **184** |
-| Arêtes du graphe | 292 |
-| Frontière (à explorer) | 22 |
+| Concepts traités (nœuds) | **192** |
+| Arêtes du graphe | 386 |
+| Frontière (à explorer) | 23 |
 | Profondeur max | 10 |
-| Score qualité moyen | **9.73/10** |
-| Score objectif (coverage × quality) | **35.814** |
-| Actions dernières 24 h | 119 |
+| Score qualité moyen | **9.74/10** |
+| Score objectif (coverage × quality) | **37.389** |
+| Actions dernières 24 h | 132 |
 
 ## Répartition de la qualité
 
 | Niveau | Nombre d'articles |
 |--------|-------------------|
-| Excellent (≥ 8) | 376 |
+| Excellent (≥ 8) | 381 |
 | Bon (6 – 8) | 10 |
 | Moyen (4 – 6) | 4 |
 | Faible (< 4) | 0 |
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-06T03:32:37  triage_restore  
-2026-12-06T03:32:37  triage          
-2026-12-06T03:34:50  auto_learn_cyc  
-2026-12-06T08:14:11  densify_edges   
-2026-12-06T08:14:11  inject_skill_n  
-2026-12-06T09:16:38  plan            ArXiv
-2026-12-06T09:16:38  skill_reinforc  
-2026-12-06T09:16:38  branch          ArXiv
-2026-12-06T09:40:44  parallel_learn  
-2026-12-06T11:45:15  triage_restore  
-2026-12-06T11:45:15  triage_restore  
-2026-12-06T11:45:15  triage          
-2026-12-06T11:45:19  skill_reinforc  
-2026-12-06T11:45:19  skill_learn_ar  What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization
-2026-12-06T11:45:28  auto_learn_cyc  
+2026-12-06T13:58:01  triage_restore  
+2026-12-06T13:58:01  triage          
+2026-12-06T14:00:09  auto_learn_cyc  
+2026-12-06T18:05:53  plan            Cervix (insect anatomy)
+2026-12-06T18:05:54  skill_reinforc  
+2026-12-06T18:05:54  branch          Cervix (insect anatomy)
+2026-12-06T18:24:19  parallel_learn  
+2026-12-06T20:24:42  triage_restore  
+2026-12-06T20:24:42  triage_restore  
+2026-12-06T20:24:42  triage          
+2026-12-06T20:24:44  skill_reinforc  
+2026-12-06T20:24:44  skill_learn_ar  Complexity and algorithms for finding a perfect phylogeny from mixed tumor samples
+2026-12-06T20:24:51  auto_learn_cyc  
+2026-12-06T20:57:19  densify_edges   
+2026-12-06T20:57:19  inject_skill_n  
 ```
 
 ## Architecture de l'agent
