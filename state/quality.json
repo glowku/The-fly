@@ -6011,24 +6011,17 @@
     "updated_at": "2026-11-09T01:37:45.792224+00:00"
   },
   "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat": {
-    "score": 10.0,
+    "score": 7.33,
     "metrics": {
-      "words": 401,
-      "sections": 4,
-      "links": 6,
-      "link_list": [
-        "Flight planning",
-        "Knowledge graph",
-        "Miniature insect flight",
-        "Network address translation",
-        "Drawing",
-        "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat"
-      ],
-      "diversity": 0.728,
+      "words": 228,
+      "sections": 2,
+      "links": 0,
+      "link_list": [],
+      "diversity": 0.784,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-05T21:50:35.434074+00:00"
+    "updated_at": "2026-12-06T03:31:23.086245+00:00"
   },
   "Neural ranking models for document retrieval": {
     "score": 10.0,
