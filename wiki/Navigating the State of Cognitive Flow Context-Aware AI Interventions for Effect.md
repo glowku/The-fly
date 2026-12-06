@@ -1,26 +1,18 @@
 # Navigating the State of Cognitive Flow: Context-Aware AI Interventions for Effective Reasoning Support
 
-Le concept de *cognitive flow* s’inspire de la théorie du flow, décrivant un état optimal de concentration et de motivation intrinsèque lorsque la difficulté d’une tâche correspond au niveau de compétence d’un individu. Dans le contexte de l’IA augmentée, les interventions qui interrompent cet état peuvent nuire à la prise de décision plutôt que de l’améliorer. Cette étude propose un cadre d’augmentation cognitive contextuelle, adaptant les interventions en fonction de trois facteurs clés : le type, le timing et l’échelle. En exploitant des indices comportementaux multimodaux (comportement oculaire, hésitation de frappe, vitesse d’interaction), l’IA ajuste dynamiquement le soutien cognitif pour maintenir ou restaurer le flow.
+Ce travail introduit un cadre d’augmentation cognitive contextuelle visant à soutenir le raisonnement humain dans des environnements augmentés par l’intelligence artificielle. Il s’appuie sur la théorie du flow, qui décrit un état optimal de concentration et de motivation intrinsèque lorsque la difficulté d’une tâche correspond au niveau de compétence de l’individu. Le cadre proposé adapte les interventions d’IA en fonction de trois facteurs contextuels : le type, le moment et l’échelle de l’intervention, afin de préserver ou de restaurer le flow sans perturber l’engagement cognitif.
 
-## Concept de flux cognitif en IA augmentée
+## Conceptual Foundations
 
-Le *cognitive flow* étend la théorie du flow aux environnements où l’intelligence artificielle joue un rôle d’assistant. Il repose sur trois principes fondamentaux :  
-1. **Personnalisation** : chaque utilisateur reçoit des interventions adaptées à son profil cognitif.  
-2. **Adaptativité** : le système réagit en temps réel aux changements de l’état mental détectés par les capteurs multimodaux.  
-3. **Minimisation de l’intrusion** : les interventions sont conçues pour ne pas rompre la concentration, mais pour la soutenir subtilement.
+La théorie du flow, développée par Csikszentmihalyi, stipule que l’immersion profonde se produit lorsque les défis sont ni trop simples ni trop complexes. Dans le contexte de l’IA-augmented reasoning, les interventions statiques peuvent rompre cette immersion, entraînant une baisse de performance. Le cadre présenté étend cette théorie en introduisant la notion de « flow cognitif » : un état où les interventions sont personnalisées, adaptatives et minimales. Cette approche reconnaît que l’efficacité de l’aide cognitive dépend non seulement du contenu de l’intervention, mais aussi de son alignement temporel et de son intensité par rapport aux signaux comportementaux de l’utilisateur.
 
-## Cadre d’augmentation contextuelle
+## Framework and Methodology
 
-Le cadre proposé se décompose en trois axes d’adaptation :  
-- **Type** : choix entre rappels visuels, suggestions textuelles ou ajustements de la complexité de l’information.  
-- **Timing** : détection des moments de baisse d’attention (par exemple, un regard dispersé prolongé) pour introduire une intervention.  
-- **Échelle** : modulation de la granularité de l’aide, allant d’une aide fine (ex. correction de syntaxe) à une aide globale (ex. reformulation de la problématique).  
+Le modèle repose sur l’analyse multimodale de signaux comportementaux tels que le comportement oculaire, l’hésitation lors de la saisie et la vitesse d’interaction. Ces indicateurs servent de base à un algorithme d’adaptation dynamique qui ajuste le type (ex. suggestion, rappel, visualisation), le timing (instantané, différé) et l’échelle (niveau de détail, fréquence) de l’intervention. L’objectif est de maintenir l’équilibre entre défi et compétence, en intervenant uniquement lorsque les données indiquent une déviation vers l’overload cognitif ou la perte de concentration. Les résultats préliminaires montrent que cette approche contextuelle réduit les interruptions perçues et améliore la qualité des décisions prises dans des tâches complexes.
 
-En combinant ces axes, l’IA peut maintenir l’équilibre délicat entre soutien et autonomie, évitant les interruptions qui briseraient le flux cognitif.
+## Implications for AI-Augmented Reasoning
 
-## Implications pratiques et perspectives
-
-Les résultats suggèrent que passer d’interventions statiques à des interventions contextuelles améliore la performance dans des tâches de prise de décision complexes. Les applications potentielles incluent l’aide à la rédaction, la résolution de problèmes scientifiques et la prise de décision médicale. Les futures recherches devront explorer l’intégration de ces mécanismes dans des systèmes collaboratifs et l’évaluation à long terme de leur impact sur la créativité et la satisfaction utilisateur.
+En déplaçant le focus des interventions statiques vers des ajustements contextuels, le cadre promeut une immersion durable dans des processus décisionnels exigeants. Il ouvre la voie à des systèmes d’aide plus humains, capables de soutenir la créativité et la résolution de problèmes sans compromettre la motivation intrinsèque. Les applications potentielles incluent l’assistance aux ingénieurs de systèmes complexes, aux analystes de données et aux professionnels de la santé, où le maintien du flow est crucial pour la performance et la satisfaction.
 
 ## Voir aussi
-[[Drawing]], [[Miniature insect flight]], [[Insect flight]], [[Windhover]], [[Hover (EP)]], [[Template-Based Graph Clustering]]
+[[FALCON-S Fixed-wing ground-effect Aerodynamics Simulator and Flight Control Lear]], [[The Prime Focus Spectrograph Galaxy Evolution Survey]], [[Template-Based Graph Clustering]], [[Blind contour drawing]], [[Insect flight]]

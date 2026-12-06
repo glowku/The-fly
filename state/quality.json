@@ -5759,22 +5759,21 @@
   "Navigating the State of Cognitive Flow Context-Aware AI Interventions for Effect": {
     "score": 10.0,
     "metrics": {
-      "words": 398,
+      "words": 443,
       "sections": 4,
-      "links": 6,
+      "links": 5,
       "link_list": [
-        "Drawing",
-        "Miniature insect flight",
-        "Hover (EP)",
-        "Insect flight",
-        "Windhover",
-        "Template-Based Graph Clustering"
+        "Blind contour drawing",
+        "Template-Based Graph Clustering",
+        "FALCON-S Fixed-wing ground-effect Aerodynamics Simulator and Flight Control Lear",
+        "The Prime Focus Spectrograph Galaxy Evolution Survey",
+        "Insect flight"
       ],
-      "diversity": 0.781,
+      "diversity": 0.774,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-06T03:10:53.065092+00:00"
+    "updated_at": "2026-12-06T13:01:46.891692+00:00"
   },
   "Technical drawing": {
     "score": 10.0,
