@@ -7712,5 +7712,25 @@
       "has_h1": true
     },
     "updated_at": "2026-12-06T12:58:57.281869+00:00"
+  },
+  "Chemical defense in insects": {
+    "score": 10.0,
+    "metrics": {
+      "words": 297,
+      "sections": 3,
+      "links": 6,
+      "link_list": [
+        "International Union for the Study of Social Insects",
+        "Windhover",
+        "Thorax (arthropod anatomy)",
+        "FALCON-S Fixed-wing ground-effect Aerodynamics Simulator and Flight Control Lear",
+        "Cervix (insect anatomy)",
+        "Insect flight"
+      ],
+      "diversity": 0.796,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-06T13:09:34.877712+00:00"
   }
 }

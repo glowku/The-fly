@@ -78,7 +78,7 @@
     "last_reinforced": "2026-12-06T12:58:14.799139+00:00"
   },
   "vol_et_aerodynamique": {
-    "level": 9.7,
+    "level": 9.8,
     "description": "Mécanismes du vol des diptères",
     "keywords": [
       "flight",
@@ -113,9 +113,10 @@
       "Aerodynamic force",
       "Blind contour drawing",
       "miniature-insect-flight",
-      "falcon-s-fixed-wing-ground-effect-aerodynamics-simulator-and-flight-co"
+      "falcon-s-fixed-wing-ground-effect-aerodynamics-simulator-and-flight-co",
+      "Chemical defense in insects"
     ],
-    "last_reinforced": "2026-12-06T03:24:26.762094+00:00"
+    "last_reinforced": "2026-12-06T13:09:34.905953+00:00"
   },
   "ecologie": {
     "level": 9.84,

@@ -1458,6 +1458,14 @@
       "kind": "skill",
       "skill": "recherche_image",
       "level": 9.67
+    },
+    "Chemical defense in insects": {
+      "depth": 3,
+      "created_at": "2026-12-06T13:09:34.878858+00:00",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chemical_defense_in_insects"
+      ],
+      "updated_at": "2026-12-06T13:09:34.878866+00:00"
     }
   },
   "edges": [
@@ -2870,6 +2878,10 @@
       "to": "Thorax (arthropod anatomy)",
       "kind": "skill_link",
       "skill": "anatomie_insecte"
+    },
+    {
+      "from": "FALCON-S Fixed-wing ground-effect Aerodynamics Simulator and Flight Control Lear",
+      "to": "Chemical defense in insects"
     }
   ],
   "frontier": [
