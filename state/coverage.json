@@ -1474,6 +1474,14 @@
       "kind": "skill",
       "skill": "recherche_image",
       "level": 9.67
+    },
+    "Complexity and algorithms for finding a perfect phylogeny from mixed tumor sampl": {
+      "depth": 2,
+      "created_at": "2026-12-06T20:24:48.157205+00:00",
+      "sources": [
+        "https://arxiv.org/abs/1506.07675v4"
+      ],
+      "updated_at": "2026-12-06T20:24:48.157211+00:00"
     }
   },
   "edges": [
@@ -2898,10 +2906,6 @@
     {
       "from": "Cervix (insect anatomy)",
       "to": "Insect"
-    },
-    {
-      "from": "Cervix (insect anatomy)",
-      "to": "Thorax (insect anatomy)"
     }
   ],
   "frontier": [

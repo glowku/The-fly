@@ -9409,3 +9409,8 @@
 {"ts": "2026-12-06T18:05:54.544920+00:00", "type": "skill_reinforce", "skill": "recherche_web", "new_level": 9.79, "article": "Cervix (insect anatomy)"}
 {"ts": "2026-12-06T18:05:54.544966+00:00", "type": "branch", "title": "Cervix (insect anatomy)", "children_discovered": 1, "skill": "recherche_web"}
 {"ts": "2026-12-06T18:24:19.679549+00:00", "type": "parallel_learn", "skill": "evolution", "learned": 0, "workers": 4, "parent": "Chewing"}
+{"ts": "2026-12-06T20:24:42.647437+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-06T20:24:42.681483+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-06T20:24:42.717237+00:00", "type": "triage", "moved_to_quarantine": 0, "deduped": 0, "active_nodes": 186, "active_edges": 295, "archived_edges": 1, "frontier": 23, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
+{"ts": "2026-12-06T20:24:44.533078+00:00", "type": "skill_reinforce", "skill": "evolution", "new_level": 9.86, "article": "complexity-and-algorithms-for-finding-a-perfect-phylogeny-from-mixed-t"}
+{"ts": "2026-12-06T20:24:44.533120+00:00", "type": "skill_learn_arxiv", "skill": "evolution", "title": "Complexity and algorithms for finding a perfect phylogeny from mixed tumor samples", "url": "https://arxiv.org/abs/1506.07675v4"}

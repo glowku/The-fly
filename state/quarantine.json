@@ -6598,12 +6598,6 @@
   "edges": [
     {
       "from": "skill:comportement",
-      "to": "Ambush predator",
-      "kind": "skill_link",
-      "skill": "comportement"
-    },
-    {
-      "from": "skill:comportement",
       "to": "Anti-predator adaptation",
       "kind": "skill_link",
       "skill": "comportement"
@@ -17749,8 +17743,12 @@
       "to": "Data validation",
       "kind": "skill_link",
       "skill": "securite_defensive"
+    },
+    {
+      "from": "Cervix (insect anatomy)",
+      "to": "Thorax (insect anatomy)"
     }
   ],
   "dedup_map": {},
-  "updated_at": "2026-12-06T13:58:01.494198+00:00"
+  "updated_at": "2026-12-06T20:24:42.709153+00:00"
 }

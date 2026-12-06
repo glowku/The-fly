@@ -7755,5 +7755,23 @@
       "has_h1": true
     },
     "updated_at": "2026-12-06T13:11:05.349193+00:00"
+  },
+  "Complexity and algorithms for finding a perfect phylogeny from mixed tumor sampl": {
+    "score": 10.0,
+    "metrics": {
+      "words": 434,
+      "sections": 4,
+      "links": 4,
+      "link_list": [
+        "Template-Based Graph Clustering",
+        "The Prime Focus Spectrograph Galaxy Evolution Survey",
+        "Blind contour drawing",
+        "FALCON-S Fixed-wing ground-effect Aerodynamics Simulator and Flight Control Lear"
+      ],
+      "diversity": 0.772,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-06T20:24:48.156539+00:00"
   }
 }
