@@ -9351,3 +9351,5 @@
 {"ts": "2026-12-06T03:32:34.208069+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 9.71, "article": "Cervix (insect anatomy)"}
 {"ts": "2026-12-06T03:32:35.869553+00:00", "type": "auto_learn_expand", "title": "Cervix (insect anatomy)", "skill": "entomologie", "score": 10.0, "objective": 35.814}
 {"ts": "2026-12-06T03:32:35.870500+00:00", "type": "auto_learn_cycle", "cycle": 4, "actions": [{"wiki_learn": true}]}
+{"ts": "2026-12-06T03:32:37.563255+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-06T03:32:37.605824+00:00", "type": "triage", "moved_to_quarantine": 0, "deduped": 0, "active_nodes": 184, "active_edges": 285, "archived_edges": 0, "frontier": 22, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
