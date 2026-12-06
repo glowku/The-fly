@@ -9370,3 +9370,5 @@
 {"ts": "2026-12-06T12:58:14.799471+00:00", "type": "skill_learn_arxiv", "skill": "anatomie_insecte", "title": "Translating from Morphologically Complex Languages: A Paraphrase-Based Approach", "url": "https://arxiv.org/abs/2109.13724v1"}
 {"ts": "2026-12-06T12:58:55.211841+00:00", "type": "skill_reinforce", "skill": "comportement", "new_level": 9.82, "article": "evolution-of-swarm-robotics-systems-with-novelty-search"}
 {"ts": "2026-12-06T12:58:55.211881+00:00", "type": "skill_learn_arxiv", "skill": "comportement", "title": "Evolution of Swarm Robotics Systems with Novelty Search", "url": "https://arxiv.org/abs/1304.3362v1"}
+{"ts": "2026-12-06T12:59:36.166845+00:00", "type": "skill_reinforce", "skill": "recherche_image", "new_level": 9.82, "article": "what-would-a-graph-look-like-in-this-layout-a-machine-learning-approac"}
+{"ts": "2026-12-06T12:59:36.166883+00:00", "type": "skill_learn_arxiv", "skill": "recherche_image", "title": "What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization", "url": "https://arxiv.org/abs/1710.04328v1"}
