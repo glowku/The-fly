@@ -7540,5 +7540,23 @@
       "has_h1": true
     },
     "updated_at": "2026-12-05T21:51:22.456142+00:00"
+  },
+  "Fixative (drawing)": {
+    "score": 8.7,
+    "metrics": {
+      "words": 159,
+      "sections": 3,
+      "links": 4,
+      "link_list": [
+        "Fly",
+        "Diptera",
+        "Insect",
+        "Miniature insect flight"
+      ],
+      "diversity": 0.876,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-06T01:22:03.222018+00:00"
   }
 }

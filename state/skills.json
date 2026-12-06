@@ -1,6 +1,6 @@
 {
   "entomologie": {
-    "level": 9.52,
+    "level": 9.61,
     "description": "Connaissance générale des insectes",
     "keywords": [
       "insect",
@@ -27,9 +27,10 @@
       "Anax (dragonfly)",
       "Graph drawing",
       "Contour drawing",
-      "Insectes Sociaux"
+      "Insectes Sociaux",
+      "Fixative (drawing)"
     ],
-    "last_reinforced": "2026-12-05T20:55:21.645734+00:00"
+    "last_reinforced": "2026-12-06T01:22:03.425649+00:00"
   },
   "anatomie_insecte": {
     "level": 9.57,

@@ -9306,3 +9306,4 @@
 {"ts": "2026-12-06T01:06:34.795194+00:00", "type": "plan", "title": "Miniature insect flight", "action": "branch", "priority": 152.0, "reason": "leaf_no_children", "skill": "recherche_web", "relevance": 1.0}
 {"ts": "2026-12-06T01:06:36.982569+00:00", "type": "skill_reinforce", "skill": "recherche_web", "new_level": 9.59, "article": "Insect"}
 {"ts": "2026-12-06T01:06:36.982616+00:00", "type": "branch", "title": "Insect", "children_discovered": 0, "skill": "recherche_web"}
+{"ts": "2026-12-06T01:22:03.425946+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 9.61, "article": "Fixative (drawing)"}
