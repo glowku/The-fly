@@ -5757,17 +5757,24 @@
     "updated_at": "2026-11-08T17:54:02.658463+00:00"
   },
   "Navigating the State of Cognitive Flow Context-Aware AI Interventions for Effect": {
-    "score": 8.0,
+    "score": 10.0,
     "metrics": {
-      "words": 343,
-      "sections": 3,
-      "links": 0,
-      "link_list": [],
-      "diversity": 0.813,
+      "words": 398,
+      "sections": 4,
+      "links": 6,
+      "link_list": [
+        "Drawing",
+        "Miniature insect flight",
+        "Hover (EP)",
+        "Insect flight",
+        "Windhover",
+        "Template-Based Graph Clustering"
+      ],
+      "diversity": 0.781,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-05T11:09:02.179042+00:00"
+    "updated_at": "2026-12-06T03:10:53.065092+00:00"
   },
   "Technical drawing": {
     "score": 10.0,
