@@ -192,7 +192,7 @@
     "last_reinforced": "2026-12-06T03:26:44.301378+00:00"
   },
   "comportement": {
-    "level": 9.67,
+    "level": 9.82,
     "description": "Comportements",
     "keywords": [
       "behavior",
@@ -225,9 +225,10 @@
       "Area (graph drawing)",
       "Flight level",
       "Mimicry in plants",
-      "occlusion-based-object-transportation-around-obstacles-with-a-swarm-of"
+      "occlusion-based-object-transportation-around-obstacles-with-a-swarm-of",
+      "evolution-of-swarm-robotics-systems-with-novelty-search"
     ],
-    "last_reinforced": "2026-12-06T02:17:38.781768+00:00"
+    "last_reinforced": "2026-12-06T12:58:55.211453+00:00"
   },
   "code_et_outils": {
     "level": 9.68,

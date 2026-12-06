@@ -1466,6 +1466,14 @@
         "https://arxiv.org/abs/2109.13724v1"
       ],
       "updated_at": "2026-12-06T12:58:17.569034+00:00"
+    },
+    "Evolution of Swarm Robotics Systems with Novelty Search": {
+      "depth": 2,
+      "created_at": "2026-12-06T12:58:57.282476+00:00",
+      "sources": [
+        "https://arxiv.org/abs/1304.3362v1"
+      ],
+      "updated_at": "2026-12-06T12:58:57.282479+00:00"
     }
   },
   "edges": [

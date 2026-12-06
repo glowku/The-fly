@@ -9368,3 +9368,5 @@
 {"ts": "2026-12-06T11:45:28.989539+00:00", "type": "auto_learn_cycle", "cycle": 1, "actions": [{"wiki_learn": false}]}
 {"ts": "2026-12-06T12:58:14.799399+00:00", "type": "skill_reinforce", "skill": "anatomie_insecte", "new_level": 9.82, "article": "translating-from-morphologically-complex-languages-a-paraphrase-based-"}
 {"ts": "2026-12-06T12:58:14.799471+00:00", "type": "skill_learn_arxiv", "skill": "anatomie_insecte", "title": "Translating from Morphologically Complex Languages: A Paraphrase-Based Approach", "url": "https://arxiv.org/abs/2109.13724v1"}
+{"ts": "2026-12-06T12:58:55.211841+00:00", "type": "skill_reinforce", "skill": "comportement", "new_level": 9.82, "article": "evolution-of-swarm-robotics-systems-with-novelty-search"}
+{"ts": "2026-12-06T12:58:55.211881+00:00", "type": "skill_learn_arxiv", "skill": "comportement", "title": "Evolution of Swarm Robotics Systems with Novelty Search", "url": "https://arxiv.org/abs/1304.3362v1"}

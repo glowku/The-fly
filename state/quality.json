@@ -7694,5 +7694,25 @@
       "has_h1": true
     },
     "updated_at": "2026-12-06T12:58:17.568459+00:00"
+  },
+  "Evolution of Swarm Robotics Systems with Novelty Search": {
+    "score": 10.0,
+    "metrics": {
+      "words": 375,
+      "sections": 4,
+      "links": 6,
+      "link_list": [
+        "Windhover",
+        "Template-Based Graph Clustering",
+        "FALCON-S Fixed-wing ground-effect Aerodynamics Simulator and Flight Control Lear",
+        "Bird flight",
+        "Occlusion-Based Object Transportation Around Obstacles With a Swarm of Miniature",
+        "Insect flight"
+      ],
+      "diversity": 0.797,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-06T12:58:57.281869+00:00"
   }
 }
