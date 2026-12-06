@@ -3,7 +3,7 @@ skill: ecologie
 title: Persistent pods of the tree Acacia caven: a natural refuge for diverse insects including Bruchid beetles and the parasitoids Trichogrammatidae, Pteromalidae and Eulophidae
 source: arxiv
 url: https://arxiv.org/abs/0706.0171v1
-created: 2026-12-06T03:09:19.133898+00:00
+created: 2026-12-06T13:01:03.558967+00:00
 ---
 
 # Persistent pods of the tree Acacia caven: a natural refuge for diverse insects including Bruchid beetles and the parasitoids Trichogrammatidae, Pteromalidae and Eulophidae
