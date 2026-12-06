@@ -6611,24 +6611,22 @@
     "updated_at": "2026-11-10T12:19:30.695580+00:00"
   },
   "Challenges for Inclusion in Software Engineering The Case of the Emerging Papua": {
-    "score": 9.5,
+    "score": 10.0,
     "metrics": {
-      "words": 466,
+      "words": 387,
       "sections": 4,
-      "links": 6,
+      "links": 4,
       "link_list": [
-        "Drawing",
-        "Miniature insect flight",
+        "Template-Based Graph Clustering",
         "Blind contour drawing",
-        "Insect flight",
         "Windhover",
-        "Template-Based Graph Clustering"
+        "Insect flight"
       ],
-      "diversity": 0.757,
+      "diversity": 0.804,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-06T03:07:51.326971+00:00"
+    "updated_at": "2026-12-06T13:00:24.207599+00:00"
   },
   "Query expansion": {
     "score": 10.0,
