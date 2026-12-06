@@ -9339,3 +9339,5 @@
 {"ts": "2026-12-06T03:24:26.762611+00:00", "type": "skill_reinforce", "skill": "vol_et_aerodynamique", "new_level": 9.7, "article": "falcon-s-fixed-wing-ground-effect-aerodynamics-simulator-and-flight-co"}
 {"ts": "2026-12-06T03:24:26.762664+00:00", "type": "skill_learn_arxiv", "skill": "vol_et_aerodynamique", "title": "FALCON-S: Fixed-wing ground-effect Aerodynamics Simulator and Flight Control Learning Suite", "url": "https://arxiv.org/abs/2609.06046v1"}
 {"ts": "2026-12-06T03:25:37.150782+00:00", "type": "auto_learn_cycle", "cycle": 1, "actions": [{"wiki_learn": false}]}
+{"ts": "2026-12-06T03:26:44.301888+00:00", "type": "skill_reinforce", "skill": "evolution", "new_level": 9.71, "article": "the-prime-focus-spectrograph-galaxy-evolution-survey"}
+{"ts": "2026-12-06T03:26:44.301943+00:00", "type": "skill_learn_arxiv", "skill": "evolution", "title": "The Prime Focus Spectrograph Galaxy Evolution Survey", "url": "https://arxiv.org/abs/2206.14908v1"}

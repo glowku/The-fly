@@ -1434,6 +1434,14 @@
         "https://arxiv.org/abs/2609.06046v1"
       ],
       "updated_at": "2026-12-06T03:24:29.166897+00:00"
+    },
+    "The Prime Focus Spectrograph Galaxy Evolution Survey": {
+      "depth": 2,
+      "created_at": "2026-12-06T03:26:46.513205+00:00",
+      "sources": [
+        "https://arxiv.org/abs/2206.14908v1"
+      ],
+      "updated_at": "2026-12-06T03:26:46.513210+00:00"
     }
   },
   "edges": [

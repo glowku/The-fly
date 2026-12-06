@@ -7625,5 +7625,23 @@
       "has_h1": true
     },
     "updated_at": "2026-12-06T03:24:29.166204+00:00"
+  },
+  "The Prime Focus Spectrograph Galaxy Evolution Survey": {
+    "score": 10.0,
+    "metrics": {
+      "words": 204,
+      "sections": 3,
+      "links": 4,
+      "link_list": [
+        "Diptera",
+        "Insect",
+        "Fly",
+        "The Prime Focus Spectrograph Galaxy Evolution Survey"
+      ],
+      "diversity": 0.785,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-06T03:26:46.512513+00:00"
   }
 }
