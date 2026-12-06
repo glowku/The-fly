@@ -1,6 +1,6 @@
 {
   "entomologie": {
-    "level": 9.61,
+    "level": 9.71,
     "description": "Connaissance générale des insectes",
     "keywords": [
       "insect",
@@ -28,9 +28,10 @@
       "Graph drawing",
       "Contour drawing",
       "Insectes Sociaux",
-      "Fixative (drawing)"
+      "Fixative (drawing)",
+      "Cervix (insect anatomy)"
     ],
-    "last_reinforced": "2026-12-06T01:22:03.425649+00:00"
+    "last_reinforced": "2026-12-06T03:32:34.207575+00:00"
   },
   "anatomie_insecte": {
     "level": 9.67,
