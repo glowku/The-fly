@@ -1466,6 +1466,14 @@
         "https://en.wikipedia.org/wiki/Chemical_defense_in_insects"
       ],
       "updated_at": "2026-12-06T13:09:34.878866+00:00"
+    },
+    "Defense in insects": {
+      "depth": 4,
+      "created_at": "2026-12-06T13:11:05.350390+00:00",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Defense_in_insects"
+      ],
+      "updated_at": "2026-12-06T13:11:05.350398+00:00"
     }
   },
   "edges": [
@@ -2882,6 +2890,10 @@
     {
       "from": "FALCON-S Fixed-wing ground-effect Aerodynamics Simulator and Flight Control Lear",
       "to": "Chemical defense in insects"
+    },
+    {
+      "from": "Chemical defense in insects",
+      "to": "Defense in insects"
     }
   ],
   "frontier": [

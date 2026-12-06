@@ -7732,5 +7732,28 @@
       "has_h1": true
     },
     "updated_at": "2026-12-06T13:09:34.877712+00:00"
+  },
+  "Defense in insects": {
+    "score": 10.0,
+    "metrics": {
+      "words": 321,
+      "sections": 3,
+      "links": 9,
+      "link_list": [
+        "Windhover",
+        "Thorax (arthropod anatomy)",
+        "Persistent pods of the tree Acacia caven a natural refuge for diverse insects in",
+        "Bird flight",
+        "Occlusion-Based Object Transportation Around Obstacles With a Swarm of Miniature",
+        "Template-Based Graph Clustering",
+        "Cervix (insect anatomy)",
+        "Insect flight",
+        "Blind contour drawing"
+      ],
+      "diversity": 0.846,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-06T13:11:05.349193+00:00"
   }
 }
