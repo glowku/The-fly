@@ -5360,20 +5360,22 @@
   "What Would a Graph Look Like in This Layout A Machine Learning Approach to Large": {
     "score": 10.0,
     "metrics": {
-      "words": 407,
+      "words": 361,
       "sections": 4,
-      "links": 4,
+      "links": 6,
       "link_list": [
-        "Template-Based Graph Clustering",
-        "Network address translation",
-        "Knowledge graph",
-        "Drawing"
+        "Drawing",
+        "Miniature insect flight",
+        "Mimicry in plants",
+        "Fixation probability of rare nonmutator and evolution of mutation rates",
+        "Insectes Sociaux",
+        "Template-Based Graph Clustering"
       ],
-      "diversity": 0.796,
+      "diversity": 0.731,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-05T21:52:13.309885+00:00"
+    "updated_at": "2026-12-06T03:06:19.223580+00:00"
   },
   "Domain-specific information retrieval": {
     "score": 9.5,
