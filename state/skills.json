@@ -33,7 +33,7 @@
     "last_reinforced": "2026-12-06T01:22:03.425649+00:00"
   },
   "anatomie_insecte": {
-    "level": 9.57,
+    "level": 9.67,
     "description": "Morphologie et organes des insectes",
     "keywords": [
       "wing",
@@ -70,9 +70,10 @@
       "Dragonfly",
       "Angular resolution (graph drawing)",
       "Flight plan",
-      "the-natural-stability-of-autonomous-morphology"
+      "the-natural-stability-of-autonomous-morphology",
+      "Thorax (arthropod anatomy)"
     ],
-    "last_reinforced": "2026-12-05T20:57:34.598037+00:00"
+    "last_reinforced": "2026-12-06T03:29:02.377253+00:00"
   },
   "vol_et_aerodynamique": {
     "level": 9.7,

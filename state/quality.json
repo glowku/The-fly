@@ -7643,5 +7643,25 @@
       "has_h1": true
     },
     "updated_at": "2026-12-06T03:26:46.512513+00:00"
+  },
+  "Thorax (arthropod anatomy)": {
+    "score": 10.0,
+    "metrics": {
+      "words": 367,
+      "sections": 4,
+      "links": 6,
+      "link_list": [
+        "Occlusion-Based Object Transportation Around Obstacles With a Swarm of Miniature",
+        "Insectes Sociaux",
+        "Persistent pods of the tree Acacia caven a natural refuge for diverse insects in",
+        "Windhover",
+        "FALCON-S Fixed-wing ground-effect Aerodynamics Simulator and Flight Control Lear",
+        "Insect flight"
+      ],
+      "diversity": 0.769,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-06T03:29:02.367769+00:00"
   }
 }
