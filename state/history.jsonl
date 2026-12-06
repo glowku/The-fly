@@ -9405,3 +9405,6 @@
 {"ts": "2026-12-06T13:58:01.466269+00:00", "type": "triage_restore", "restored": 0, "sample": []}
 {"ts": "2026-12-06T13:58:01.502712+00:00", "type": "triage", "moved_to_quarantine": 0, "deduped": 0, "active_nodes": 186, "active_edges": 294, "archived_edges": 0, "frontier": 22, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
 {"ts": "2026-12-06T14:00:09.855743+00:00", "type": "auto_learn_cycle", "cycle": 5, "actions": [{"wiki_learn": false}]}
+{"ts": "2026-12-06T18:05:53.616286+00:00", "type": "plan", "title": "Cervix (insect anatomy)", "action": "branch", "priority": 150.5, "reason": "leaf_no_children", "skill": "recherche_web", "relevance": 1.0}
+{"ts": "2026-12-06T18:05:54.544920+00:00", "type": "skill_reinforce", "skill": "recherche_web", "new_level": 9.79, "article": "Cervix (insect anatomy)"}
+{"ts": "2026-12-06T18:05:54.544966+00:00", "type": "branch", "title": "Cervix (insect anatomy)", "children_discovered": 1, "skill": "recherche_web"}

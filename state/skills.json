@@ -336,7 +336,7 @@
     "last_reinforced": "2026-12-06T03:31:20.618978+00:00"
   },
   "recherche_web": {
-    "level": 9.69,
+    "level": 9.79,
     "description": "Auto-track recherche_web",
     "keywords": [
       "search",
@@ -376,9 +376,10 @@
       "Entomology",
       "Blind contour drawing",
       "Drawing",
-      "Adaptive compliant wing"
+      "Adaptive compliant wing",
+      "Cervix (insect anatomy)"
     ],
-    "last_reinforced": "2026-12-06T09:16:38.542470+00:00"
+    "last_reinforced": "2026-12-06T18:05:54.544673+00:00"
   },
   "recherche_image": {
     "level": 9.82,
