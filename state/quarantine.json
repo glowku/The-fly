@@ -6053,31 +6053,32 @@
     },
     "Challenges for Inclusion in Software Engineering The Case of the Emerging Papua": {
       "depth": 2,
-      "created_at": "2026-12-05T11:06:44.988001+00:00",
+      "created_at": "2026-12-06T03:07:51.327926+00:00",
       "sources": [
         "https://arxiv.org/abs/1911.04016v2"
       ],
-      "updated_at": "2026-12-05T11:06:44.988005+00:00",
-      "quarantined_at": "2026-12-05T11:10:11.823221+00:00",
+      "updated_at": "2026-12-06T03:07:51.327933+00:00",
+      "quarantined_at": "2026-12-06T03:08:37.187353+00:00",
       "reason": "junk",
       "prev_quality": {
-        "score": 10.0,
+        "score": 9.5,
         "metrics": {
-          "words": 392,
+          "words": 466,
           "sections": 4,
-          "links": 5,
+          "links": 6,
           "link_list": [
-            "Network theory in risk assessment",
-            "Knowledge graph",
-            "Flight plan",
-            "Network address translation",
-            "Plan"
+            "Drawing",
+            "Miniature insect flight",
+            "Blind contour drawing",
+            "Insect flight",
+            "Windhover",
+            "Template-Based Graph Clustering"
           ],
-          "diversity": 0.812,
+          "diversity": 0.757,
           "has_placeholder": false,
           "has_h1": true
         },
-        "updated_at": "2026-12-05T11:06:44.987215+00:00"
+        "updated_at": "2026-12-06T03:07:51.326971+00:00"
       }
     },
     "Citation": {
@@ -17682,5 +17683,5 @@
     }
   ],
   "dedup_map": {},
-  "updated_at": "2026-12-06T03:06:09.207222+00:00"
+  "updated_at": "2026-12-06T03:08:37.204768+00:00"
 }

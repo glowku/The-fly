@@ -7581,5 +7581,24 @@
       "has_h1": true
     },
     "updated_at": "2026-12-06T02:17:40.857549+00:00"
+  },
+  "Persistent pods of the tree Acacia caven a natural refuge for diverse insects in": {
+    "score": 10.0,
+    "metrics": {
+      "words": 400,
+      "sections": 4,
+      "links": 5,
+      "link_list": [
+        "Insect flight",
+        "International Union for the Study of Social Insects",
+        "Mimicry in plants",
+        "Insectes Sociaux",
+        "Windhover"
+      ],
+      "diversity": 0.722,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-06T03:09:23.780563+00:00"
   }
 }
