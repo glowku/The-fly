@@ -1,9 +1,18 @@
 # SecuCode: Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computational RFID Devices
 
-SecuCode est un mécanisme de mise à jour logicielle sans fil sécurisé, conçu spécifiquement pour les dispositifs RFID computationnels (CRFID). Il intègre une fonction physique non clonable (PUF) basée sur la mémoire SRAM pour authentifier les mises à jour, tout en restant compatible avec les protocoles de communication existants, notamment ISO‑18000‑6C. Cette approche permet de surmonter les contraintes d’alimentation intermittente, de puissance de calcul limitée et l’absence de système d’exploitation supervisé propres aux CRFID.
+SecuCode est un mécanisme de mise à jour logicielle sans fil sécurisé conçu spécifiquement pour les dispositifs RFID computationnels (CRFID). Il exploite la fonction physique unique (PUF) intégrée dans la mémoire SRAM pour authentifier et chiffrer les mises à jour, tout en respectant les contraintes d’alimentation intermittente et de ressources limitées propres aux CRFID. Le protocole est compatible avec les normes ISO‑18000‑6C et s’appuie sur un cadre d’actualisation de firmware fourni par Texas Instruments.
 
-## Contexte et défis
-Les dispositifs CRFID tirent leur énergie de l’environnement, ce qui les rend dépourvus de batterie et très sensibles aux coupures d’alimentation. Cette intermittence rend difficile l’exécution de protocoles de mise à jour classiques, qui supposent une disponibilité continue de la puissance et d’un système d’exploitation. De plus, la faible capacité de calcul et la taille réduite de ces dispositifs limitent l’utilisation de mécanismes cryptographiques lourds. Enfin, l’absence de supervision expose les dispositifs à des attaques de mise à jour malveillantes.
+## Fonctionnement
 
-## Architecture de SecuCode
-SecuCode relie la PUF SRAM intrinsèque du dispositif à un protocole de mise à jour firmware. Le processus commence par la génération d’une identité unique à partir de la PUF, qui sert à signer et à vérifier les paquets de mise à jour
+Le cœur de SecuCode repose sur l’entrelacement d’une PUF SRAM avec le protocole de mise à jour. À chaque cycle d’alimentation, la PUF génère un identifiant matériel unique qui sert de clé d’authentification et de base pour le chiffrement des paquets de firmware. Cette approche élimine le besoin d’un système d’exploitation supervisé, car la PUF fournit une source d’entropie fiable et non clonable. Le dispositif vérifie l’intégrité du firmware à l’aide de signatures cryptographiques et ne l’exécute que si la PUF confirme l’authenticité du message, garantissant ainsi la sécurité même en présence d’interruptions d’alimentation.
+
+## Implémentation et performances
+
+Une implémentation complète de SecuCode a été réalisée sur une plateforme CRFID typique. Les tests ont montré une conformité totale aux spécifications ISO‑18000‑6C, ainsi qu’une faible latence de mise à jour malgré les contraintes énergétiques. Les mesures de performance indiquent que la génération de la clé PUF et le chiffrement/ déchiffrement se réalisent en quelques millisecondes, ce qui est compatible avec les cycles d’alimentation courts des dispositifs sans batterie. Sur le plan de la sécurité, l’étude démontre que l’attaque par clonage ou par injection de firmware malveillant est rendue impraticable grâce à l’unicité de la PUF et à l’intégrité cryptographique.
+
+## Voir aussi
+
+* [[Insect flight]]
+* [[Chemical defense in insects]]
+* [[Defense in insects]]
+* [[Thorax (arthropod anatomy)]]

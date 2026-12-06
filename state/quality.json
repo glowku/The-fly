@@ -6010,17 +6010,22 @@
     "updated_at": "2026-11-09T01:37:45.792224+00:00"
   },
   "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat": {
-    "score": 7.33,
+    "score": 10.0,
     "metrics": {
-      "words": 228,
-      "sections": 2,
-      "links": 0,
-      "link_list": [],
-      "diversity": 0.784,
+      "words": 324,
+      "sections": 3,
+      "links": 4,
+      "link_list": [
+        "Chemical defense in insects",
+        "Defense in insects",
+        "Insect flight",
+        "Thorax (arthropod anatomy)"
+      ],
+      "diversity": 0.799,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-06T03:31:23.086245+00:00"
+    "updated_at": "2026-12-06T21:42:12.759006+00:00"
   },
   "Neural ranking models for document retrieval": {
     "score": 10.0,
