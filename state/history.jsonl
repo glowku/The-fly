@@ -9415,3 +9415,5 @@
 {"ts": "2026-12-06T20:24:44.533078+00:00", "type": "skill_reinforce", "skill": "evolution", "new_level": 9.86, "article": "complexity-and-algorithms-for-finding-a-perfect-phylogeny-from-mixed-t"}
 {"ts": "2026-12-06T20:24:44.533120+00:00", "type": "skill_learn_arxiv", "skill": "evolution", "title": "Complexity and algorithms for finding a perfect phylogeny from mixed tumor samples", "url": "https://arxiv.org/abs/1506.07675v4"}
 {"ts": "2026-12-06T20:24:51.583031+00:00", "type": "auto_learn_cycle", "cycle": 1, "actions": [{"wiki_learn": false}]}
+{"ts": "2026-12-06T20:57:19.947961+00:00", "type": "densify_edges", "added": 16, "orphans_before": 2, "edges_after": 311}
+{"ts": "2026-12-06T20:57:19.950100+00:00", "type": "inject_skill_nodes", "nodes": 5, "edges": 75}
