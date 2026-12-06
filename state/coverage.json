@@ -1209,6 +1209,22 @@
       ],
       "updated_at": "2026-12-06T03:32:33.972269+00:00"
     },
+    "Chemical defense in insects": {
+      "depth": 3,
+      "created_at": "2026-12-06T13:09:34.878858+00:00",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chemical_defense_in_insects"
+      ],
+      "updated_at": "2026-12-06T13:09:34.878866+00:00"
+    },
+    "Defense in insects": {
+      "depth": 4,
+      "created_at": "2026-12-06T13:11:05.350390+00:00",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Defense_in_insects"
+      ],
+      "updated_at": "2026-12-06T13:11:05.350398+00:00"
+    },
     "Template-Based Graph Clustering": {
       "depth": 2,
       "created_at": "2026-11-09T09:35:10.898704+00:00",
@@ -1458,22 +1474,6 @@
       "kind": "skill",
       "skill": "recherche_image",
       "level": 9.67
-    },
-    "Chemical defense in insects": {
-      "depth": 3,
-      "created_at": "2026-12-06T13:09:34.878858+00:00",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Chemical_defense_in_insects"
-      ],
-      "updated_at": "2026-12-06T13:09:34.878866+00:00"
-    },
-    "Defense in insects": {
-      "depth": 4,
-      "created_at": "2026-12-06T13:11:05.350390+00:00",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Defense_in_insects"
-      ],
-      "updated_at": "2026-12-06T13:11:05.350398+00:00"
     }
   },
   "edges": [
