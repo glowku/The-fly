@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-06 02:59:38 UTC
+**Dernière mise à jour** : 2026-12-06 12:55:36 UTC
 
 ## Objectif de l'agent
 
@@ -10,28 +10,28 @@ Formule d'optimisation : `coverage_factor × average_quality`
 
 | Objectif | Cible | Actuel |
 |----------|-------|--------|
-| Score global | maximiser | **34.839** |
-| Concepts traités | 200 | **179** |
+| Score global | maximiser | **35.814** |
+| Concepts traités | 200 | **184** |
 | Qualité moyenne | ≥ 7.5 | **9.73/10** |
 
 ## Métriques actuelles
 
 | Métrique | Valeur |
 |----------|--------|
-| Concepts traités (nœuds) | **179** |
-| Arêtes du graphe | 283 |
+| Concepts traités (nœuds) | **184** |
+| Arêtes du graphe | 292 |
 | Frontière (à explorer) | 22 |
 | Profondeur max | 10 |
 | Score qualité moyen | **9.73/10** |
-| Score objectif (coverage × quality) | **34.839** |
-| Actions dernières 24 h | 97 |
+| Score objectif (coverage × quality) | **35.814** |
+| Actions dernières 24 h | 119 |
 
 ## Répartition de la qualité
 
 | Niveau | Nombre d'articles |
 |--------|-------------------|
-| Excellent (≥ 8) | 372 |
-| Bon (6 – 8) | 9 |
+| Excellent (≥ 8) | 376 |
+| Bon (6 – 8) | 10 |
 | Moyen (4 – 6) | 4 |
 | Faible (< 4) | 0 |
 
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-05T21:52:58  auto_learn_cyc  
-2026-12-05T21:54:27  auto_learn_cyc  
-2026-12-05T21:54:30  triage_restore  
-2026-12-05T21:54:30  triage          
-2026-12-06T01:06:34  plan            Miniature insect flight
-2026-12-06T01:06:36  skill_reinforc  
-2026-12-06T01:06:36  branch          Insect
-2026-12-06T01:22:03  skill_reinforc  
-2026-12-06T01:22:06  parallel_learn  
-2026-12-06T02:17:35  triage_restore  
-2026-12-06T02:17:35  triage_restore  
-2026-12-06T02:17:35  triage          
-2026-12-06T02:17:38  skill_reinforc  
-2026-12-06T02:17:38  skill_learn_ar  Occlusion-Based Object Transportation Around Obstacles With a Swarm of Miniature Robots
-2026-12-06T02:17:46  auto_learn_cyc  
+2026-12-06T03:32:37  triage_restore  
+2026-12-06T03:32:37  triage          
+2026-12-06T03:34:50  auto_learn_cyc  
+2026-12-06T08:14:11  densify_edges   
+2026-12-06T08:14:11  inject_skill_n  
+2026-12-06T09:16:38  plan            ArXiv
+2026-12-06T09:16:38  skill_reinforc  
+2026-12-06T09:16:38  branch          ArXiv
+2026-12-06T09:40:44  parallel_learn  
+2026-12-06T11:45:15  triage_restore  
+2026-12-06T11:45:15  triage_restore  
+2026-12-06T11:45:15  triage          
+2026-12-06T11:45:19  skill_reinforc  
+2026-12-06T11:45:19  skill_learn_ar  What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization
+2026-12-06T11:45:28  auto_learn_cyc  
 ```
 
 ## Architecture de l'agent
