@@ -9359,3 +9359,4 @@
 {"ts": "2026-12-06T09:16:38.124242+00:00", "type": "plan", "title": "ArXiv", "action": "branch", "priority": 136.5, "reason": "leaf_no_children", "skill": "recherche_web", "relevance": 0.333}
 {"ts": "2026-12-06T09:16:38.542782+00:00", "type": "skill_reinforce", "skill": "recherche_web", "new_level": 9.69, "article": "ArXiv"}
 {"ts": "2026-12-06T09:16:38.542847+00:00", "type": "branch", "title": "ArXiv", "children_discovered": 0, "skill": "recherche_web"}
+{"ts": "2026-12-06T09:40:44.734855+00:00", "type": "parallel_learn", "skill": "representation", "learned": 0, "workers": 4, "parent": "International Symposium on Graph Drawing"}
