@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-05 21:44:30 UTC
+**Dernière mise à jour** : 2026-12-06 02:59:38 UTC
 
 ## Objectif de l'agent
 
@@ -10,27 +10,27 @@ Formule d'optimisation : `coverage_factor × average_quality`
 
 | Objectif | Cible | Actuel |
 |----------|-------|--------|
-| Score global | maximiser | **34.257** |
-| Concepts traités | 200 | **176** |
+| Score global | maximiser | **34.839** |
+| Concepts traités | 200 | **179** |
 | Qualité moyenne | ≥ 7.5 | **9.73/10** |
 
 ## Métriques actuelles
 
 | Métrique | Valeur |
 |----------|--------|
-| Concepts traités (nœuds) | **176** |
-| Arêtes du graphe | 278 |
-| Frontière (à explorer) | 23 |
+| Concepts traités (nœuds) | **179** |
+| Arêtes du graphe | 283 |
+| Frontière (à explorer) | 22 |
 | Profondeur max | 10 |
 | Score qualité moyen | **9.73/10** |
-| Score objectif (coverage × quality) | **34.257** |
-| Actions dernières 24 h | 110 |
+| Score objectif (coverage × quality) | **34.839** |
+| Actions dernières 24 h | 97 |
 
 ## Répartition de la qualité
 
 | Niveau | Nombre d'articles |
 |--------|-------------------|
-| Excellent (≥ 8) | 368 |
+| Excellent (≥ 8) | 372 |
 | Bon (6 – 8) | 9 |
 | Moyen (4 – 6) | 4 |
 | Faible (< 4) | 0 |
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-05T20:48:38  triage          
-2026-12-05T20:48:44  skill_reinforc  
-2026-12-05T20:48:44  skill_learn_ar  Fixation probability of rare nonmutator and evolution of mutation rates
-2026-12-05T20:49:52  auto_learn_cyc  
-2026-12-05T20:52:02  auto_learn_cyc  
-2026-12-05T20:52:04  triage_restore  
-2026-12-05T20:52:05  triage          
-2026-12-05T20:54:13  auto_learn_cyc  
-2026-12-05T20:55:21  skill_reinforc  
-2026-12-05T20:56:28  auto_learn_cyc  
-2026-12-05T20:56:31  triage_restore  
-2026-12-05T20:56:31  triage          
-2026-12-05T20:57:34  skill_reinforc  
-2026-12-05T20:57:34  skill_learn_ar  The natural stability of autonomous morphology
-2026-12-05T20:58:58  auto_learn_cyc  
+2026-12-05T21:52:58  auto_learn_cyc  
+2026-12-05T21:54:27  auto_learn_cyc  
+2026-12-05T21:54:30  triage_restore  
+2026-12-05T21:54:30  triage          
+2026-12-06T01:06:34  plan            Miniature insect flight
+2026-12-06T01:06:36  skill_reinforc  
+2026-12-06T01:06:36  branch          Insect
+2026-12-06T01:22:03  skill_reinforc  
+2026-12-06T01:22:06  parallel_learn  
+2026-12-06T02:17:35  triage_restore  
+2026-12-06T02:17:35  triage_restore  
+2026-12-06T02:17:35  triage          
+2026-12-06T02:17:38  skill_reinforc  
+2026-12-06T02:17:38  skill_learn_ar  Occlusion-Based Object Transportation Around Obstacles With a Swarm of Miniature Robots
+2026-12-06T02:17:46  auto_learn_cyc  
 ```
 
 ## Architecture de l'agent
