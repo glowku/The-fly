@@ -1169,6 +1169,14 @@
       ],
       "updated_at": "2026-12-05T21:51:22.457110+00:00"
     },
+    "Occlusion-Based Object Transportation Around Obstacles With a Swarm of Miniature": {
+      "depth": 2,
+      "created_at": "2026-12-06T02:17:40.858242+00:00",
+      "sources": [
+        "https://arxiv.org/abs/2605.13006v1"
+      ],
+      "updated_at": "2026-12-06T02:17:40.858248+00:00"
+    },
     "Template-Based Graph Clustering": {
       "depth": 2,
       "created_at": "2026-11-09T09:35:10.898704+00:00",
@@ -1410,14 +1418,6 @@
       "kind": "skill",
       "skill": "recherche_image",
       "level": 9.52
-    },
-    "Occlusion-Based Object Transportation Around Obstacles With a Swarm of Miniature": {
-      "depth": 2,
-      "created_at": "2026-12-06T02:17:40.858242+00:00",
-      "sources": [
-        "https://arxiv.org/abs/2605.13006v1"
-      ],
-      "updated_at": "2026-12-06T02:17:40.858248+00:00"
     }
   },
   "edges": [
