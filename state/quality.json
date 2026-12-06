@@ -7558,5 +7558,25 @@
       "has_h1": true
     },
     "updated_at": "2026-12-06T01:22:03.222018+00:00"
+  },
+  "Occlusion-Based Object Transportation Around Obstacles With a Swarm of Miniature": {
+    "score": 10.0,
+    "metrics": {
+      "words": 392,
+      "sections": 4,
+      "links": 6,
+      "link_list": [
+        "Miniature insect flight",
+        "Template-Based Graph Clustering",
+        "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat",
+        "Windhover",
+        "Knowledge graph",
+        "Insectes Sociaux"
+      ],
+      "diversity": 0.738,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-06T02:17:40.857549+00:00"
   }
 }

@@ -186,7 +186,7 @@
     "last_reinforced": "2026-12-05T20:48:44.203314+00:00"
   },
   "comportement": {
-    "level": 9.52,
+    "level": 9.67,
     "description": "Comportements",
     "keywords": [
       "behavior",
@@ -218,9 +218,10 @@
       "Saro Windhover",
       "Area (graph drawing)",
       "Flight level",
-      "Mimicry in plants"
+      "Mimicry in plants",
+      "occlusion-based-object-transportation-around-obstacles-with-a-swarm-of"
     ],
-    "last_reinforced": "2026-12-05T21:49:01.775401+00:00"
+    "last_reinforced": "2026-12-06T02:17:38.781768+00:00"
   },
   "code_et_outils": {
     "level": 9.53,
