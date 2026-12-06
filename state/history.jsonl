@@ -9336,3 +9336,5 @@
 {"ts": "2026-12-06T03:24:19.371139+00:00", "type": "triage_restore", "restored": 0, "sample": []}
 {"ts": "2026-12-06T03:24:19.411589+00:00", "type": "triage_restore", "restored": 0, "sample": []}
 {"ts": "2026-12-06T03:24:19.453400+00:00", "type": "triage", "moved_to_quarantine": 0, "deduped": 0, "active_nodes": 180, "active_edges": 283, "archived_edges": 0, "frontier": 22, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
+{"ts": "2026-12-06T03:24:26.762611+00:00", "type": "skill_reinforce", "skill": "vol_et_aerodynamique", "new_level": 9.7, "article": "falcon-s-fixed-wing-ground-effect-aerodynamics-simulator-and-flight-co"}
+{"ts": "2026-12-06T03:24:26.762664+00:00", "type": "skill_learn_arxiv", "skill": "vol_et_aerodynamique", "title": "FALCON-S: Fixed-wing ground-effect Aerodynamics Simulator and Flight Control Learning Suite", "url": "https://arxiv.org/abs/2609.06046v1"}
