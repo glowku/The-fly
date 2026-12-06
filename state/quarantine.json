@@ -5484,25 +5484,32 @@
     },
     "Navigating the State of Cognitive Flow Context-Aware AI Interventions for Effect": {
       "depth": 2,
-      "created_at": "2026-12-05T11:09:02.179872+00:00",
+      "created_at": "2026-12-06T03:10:53.066241+00:00",
       "sources": [
         "https://arxiv.org/abs/2504.16021v1"
       ],
-      "updated_at": "2026-12-05T11:09:02.179876+00:00",
-      "quarantined_at": "2026-12-05T11:10:11.823239+00:00",
+      "updated_at": "2026-12-06T03:10:53.066248+00:00",
+      "quarantined_at": "2026-12-06T03:11:39.080757+00:00",
       "reason": "low_rel=0.0",
       "prev_quality": {
-        "score": 8.0,
+        "score": 10.0,
         "metrics": {
-          "words": 343,
-          "sections": 3,
-          "links": 0,
-          "link_list": [],
-          "diversity": 0.813,
+          "words": 398,
+          "sections": 4,
+          "links": 6,
+          "link_list": [
+            "Drawing",
+            "Miniature insect flight",
+            "Hover (EP)",
+            "Insect flight",
+            "Windhover",
+            "Template-Based Graph Clustering"
+          ],
+          "diversity": 0.781,
           "has_placeholder": false,
           "has_h1": true
         },
-        "updated_at": "2026-12-05T11:09:02.179042+00:00"
+        "updated_at": "2026-12-06T03:10:53.065092+00:00"
       }
     },
     "OWASP": {
@@ -17683,5 +17690,5 @@
     }
   ],
   "dedup_map": {},
-  "updated_at": "2026-12-06T03:08:37.204768+00:00"
+  "updated_at": "2026-12-06T03:11:39.098642+00:00"
 }
