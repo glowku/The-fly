@@ -7675,5 +7675,24 @@
       "has_h1": true
     },
     "updated_at": "2026-12-06T03:32:33.971104+00:00"
+  },
+  "Translating from Morphologically Complex Languages A Paraphrase-Based Approach": {
+    "score": 10.0,
+    "metrics": {
+      "words": 312,
+      "sections": 4,
+      "links": 5,
+      "link_list": [
+        "Blind contour drawing",
+        "Windhover",
+        "Hover (EP)",
+        "Template-Based Graph Clustering",
+        "Insect flight"
+      ],
+      "diversity": 0.853,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-06T12:58:17.568459+00:00"
   }
 }

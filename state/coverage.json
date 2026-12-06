@@ -1458,6 +1458,14 @@
       "kind": "skill",
       "skill": "recherche_image",
       "level": 9.67
+    },
+    "Translating from Morphologically Complex Languages A Paraphrase-Based Approach": {
+      "depth": 2,
+      "created_at": "2026-12-06T12:58:17.569031+00:00",
+      "sources": [
+        "https://arxiv.org/abs/2109.13724v1"
+      ],
+      "updated_at": "2026-12-06T12:58:17.569034+00:00"
     }
   },
   "edges": [

@@ -34,7 +34,7 @@
     "last_reinforced": "2026-12-06T03:32:34.207575+00:00"
   },
   "anatomie_insecte": {
-    "level": 9.67,
+    "level": 9.82,
     "description": "Morphologie et organes des insectes",
     "keywords": [
       "wing",
@@ -72,9 +72,10 @@
       "Angular resolution (graph drawing)",
       "Flight plan",
       "the-natural-stability-of-autonomous-morphology",
-      "Thorax (arthropod anatomy)"
+      "Thorax (arthropod anatomy)",
+      "translating-from-morphologically-complex-languages-a-paraphrase-based-"
     ],
-    "last_reinforced": "2026-12-06T03:29:02.377253+00:00"
+    "last_reinforced": "2026-12-06T12:58:14.799139+00:00"
   },
   "vol_et_aerodynamique": {
     "level": 9.7,
