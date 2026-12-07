@@ -2932,6 +2932,14 @@
       "to": "Cervix (insect anatomy)",
       "kind": "skill_link",
       "skill": "recherche_web"
+    },
+    {
+      "from": "Defense in insects",
+      "to": "Antipredator adaptation"
+    },
+    {
+      "from": "Defense in insects",
+      "to": "Aquatic insects"
     }
   ],
   "frontier": [
@@ -2957,7 +2965,8 @@
     "Figure drawing",
     "Geometric drawing",
     "Drawing board",
-    "Thorax (insect anatomy)"
+    "Thorax (insect anatomy)",
+    "Antipredator adaptation"
   ],
   "max_depth": 10
 }

@@ -9444,3 +9444,6 @@
 {"ts": "2026-12-06T22:08:12.526737+00:00", "type": "triage_restore", "restored": 0, "sample": []}
 {"ts": "2026-12-06T22:08:12.563176+00:00", "type": "triage", "moved_to_quarantine": 0, "deduped": 0, "active_nodes": 187, "active_edges": 300, "archived_edges": 0, "frontier": 23, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
 {"ts": "2026-12-06T22:10:21.069691+00:00", "type": "auto_learn_cycle", "cycle": 5, "actions": [{"wiki_learn": false}]}
+{"ts": "2026-12-07T00:30:57.029370+00:00", "type": "plan", "title": "Defense in insects", "action": "branch", "priority": 149.0, "reason": "leaf_no_children", "skill": "recherche_web", "relevance": 1.0}
+{"ts": "2026-12-07T00:30:57.336298+00:00", "type": "skill_reinforce", "skill": "recherche_web", "new_level": 9.89, "article": "Defense in insects"}
+{"ts": "2026-12-07T00:30:57.336345+00:00", "type": "branch", "title": "Defense in insects", "children_discovered": 1, "skill": "recherche_web"}
