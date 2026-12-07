@@ -9499,3 +9499,5 @@
 {"ts": "2026-12-07T13:08:35.305090+00:00", "type": "skill_reinforce", "skill": "evolution", "new_level": 10.0, "article": "persistent-pods-of-the-tree-acacia-caven-a-natural-refuge-for-diverse-"}
 {"ts": "2026-12-07T13:08:35.305141+00:00", "type": "skill_learn_arxiv", "skill": "evolution", "title": "Persistent pods of the tree Acacia caven: a natural refuge for diverse insects including Bruchid beetles and the parasitoids Trichogrammatidae, Pteromalidae and Eulophidae", "url": "https://arxiv.org/abs/0706.0171v1"}
 {"ts": "2026-12-07T13:08:49.084473+00:00", "type": "auto_learn_cycle", "cycle": 1, "actions": [{"wiki_learn": false}]}
+{"ts": "2026-12-07T14:50:14.660782+00:00", "type": "skill_reinforce", "skill": "securite_defensive", "new_level": 10.0, "article": "secucode-intrinsic-puf-entangled-secure-wireless-code-dissemination-fo"}
+{"ts": "2026-12-07T14:50:14.660856+00:00", "type": "skill_learn_arxiv", "skill": "securite_defensive", "title": "SecuCode: Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computational RFID Devices", "url": "https://arxiv.org/abs/1807.10463v4"}
