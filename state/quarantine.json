@@ -6598,18 +6598,6 @@
   "edges": [
     {
       "from": "skill:comportement",
-      "to": "Foraging",
-      "kind": "skill_link",
-      "skill": "comportement"
-    },
-    {
-      "from": "skill:comportement",
-      "to": "Black fly",
-      "kind": "skill_link",
-      "skill": "comportement"
-    },
-    {
-      "from": "skill:comportement",
       "to": "Saro Windhover",
       "kind": "skill_link",
       "skill": "comportement"
@@ -17755,8 +17743,16 @@
       "to": "Data validation",
       "kind": "skill_link",
       "skill": "securite_defensive"
+    },
+    {
+      "from": "Defense in insects",
+      "to": "Antipredator adaptation"
+    },
+    {
+      "from": "Defense in insects",
+      "to": "Aquatic insects"
     }
   ],
   "dedup_map": {},
-  "updated_at": "2026-12-06T22:08:12.554784+00:00"
+  "updated_at": "2026-12-07T02:28:56.472746+00:00"
 }

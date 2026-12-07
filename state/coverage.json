@@ -1482,6 +1482,14 @@
       "kind": "skill",
       "skill": "recherche_image",
       "level": 9.82
+    },
+    "Royal Society for the Protection of Birds": {
+      "depth": 4,
+      "created_at": "2026-12-07T02:29:02.641659+00:00",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Royal_Society_for_the_Protection_of_Birds"
+      ],
+      "updated_at": "2026-12-07T02:29:02.641665+00:00"
     }
   },
   "edges": [
@@ -2932,14 +2940,6 @@
       "to": "Cervix (insect anatomy)",
       "kind": "skill_link",
       "skill": "recherche_web"
-    },
-    {
-      "from": "Defense in insects",
-      "to": "Antipredator adaptation"
-    },
-    {
-      "from": "Defense in insects",
-      "to": "Aquatic insects"
     }
   ],
   "frontier": [
@@ -2965,8 +2965,7 @@
     "Figure drawing",
     "Geometric drawing",
     "Drawing board",
-    "Thorax (insect anatomy)",
-    "Antipredator adaptation"
+    "Thorax (insect anatomy)"
   ],
   "max_depth": 10
 }
