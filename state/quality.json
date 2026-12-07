@@ -5360,22 +5360,20 @@
   "What Would a Graph Look Like in This Layout A Machine Learning Approach to Large": {
     "score": 10.0,
     "metrics": {
-      "words": 290,
-      "sections": 4,
-      "links": 6,
+      "words": 208,
+      "sections": 3,
+      "links": 4,
       "link_list": [
-        "Graph kernels",
-        "Graph visualization",
-        "Machine learning for network analysis",
-        "Template-Based Graph Clustering",
-        "User studies in visualization",
-        "Aesthetic criteria in graph drawing"
+        "Insect",
+        "What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization",
+        "Fly",
+        "Diptera"
       ],
-      "diversity": 0.721,
+      "diversity": 0.714,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-06T11:45:22.558300+00:00"
+    "updated_at": "2026-12-07T03:46:26.431341+00:00"
   },
   "Domain-specific information retrieval": {
     "score": 9.5,
