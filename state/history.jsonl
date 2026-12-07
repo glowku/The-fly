@@ -9492,3 +9492,4 @@
 {"ts": "2026-12-07T08:59:10.487253+00:00", "type": "inject_skill_nodes", "nodes": 5, "edges": 74}
 {"ts": "2026-12-07T09:32:19.986118+00:00", "type": "plan", "title": "The Prime Focus Spectrograph Galaxy Evolution Survey", "action": "branch", "priority": 129.8, "reason": "leaf_no_children", "skill": "evolution", "relevance": 0.285}
 {"ts": "2026-12-07T09:32:23.580738+00:00", "type": "skip", "title": "The Prime Focus Spectrograph Galaxy Evolution Survey", "reason": "no_summary"}
+{"ts": "2026-12-07T10:46:57.801415+00:00", "type": "parallel_learn", "skill": "evolution", "learned": 0, "workers": 4, "parent": "Neoptera"}
