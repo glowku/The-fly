@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-06 21:38:34 UTC
+**Dernière mise à jour** : 2026-12-07 03:01:32 UTC
 
 ## Objectif de l'agent
 
@@ -10,28 +10,28 @@ Formule d'optimisation : `coverage_factor × average_quality`
 
 | Objectif | Cible | Actuel |
 |----------|-------|--------|
-| Score global | maximiser | **37.389** |
-| Concepts traités | 200 | **192** |
+| Score global | maximiser | **36.638** |
+| Concepts traités | 200 | **188** |
 | Qualité moyenne | ≥ 7.5 | **9.74/10** |
 
 ## Métriques actuelles
 
 | Métrique | Valeur |
 |----------|--------|
-| Concepts traités (nœuds) | **192** |
-| Arêtes du graphe | 386 |
+| Concepts traités (nœuds) | **188** |
+| Arêtes du graphe | 300 |
 | Frontière (à explorer) | 23 |
 | Profondeur max | 10 |
 | Score qualité moyen | **9.74/10** |
-| Score objectif (coverage × quality) | **37.389** |
-| Actions dernières 24 h | 132 |
+| Score objectif (coverage × quality) | **36.638** |
+| Actions dernières 24 h | 139 |
 
 ## Répartition de la qualité
 
 | Niveau | Nombre d'articles |
 |--------|-------------------|
-| Excellent (≥ 8) | 381 |
-| Bon (6 – 8) | 10 |
+| Excellent (≥ 8) | 383 |
+| Bon (6 – 8) | 9 |
 | Moyen (4 – 6) | 4 |
 | Faible (< 4) | 0 |
 
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-06T13:58:01  triage_restore  
-2026-12-06T13:58:01  triage          
-2026-12-06T14:00:09  auto_learn_cyc  
-2026-12-06T18:05:53  plan            Cervix (insect anatomy)
-2026-12-06T18:05:54  skill_reinforc  
-2026-12-06T18:05:54  branch          Cervix (insect anatomy)
-2026-12-06T18:24:19  parallel_learn  
-2026-12-06T20:24:42  triage_restore  
-2026-12-06T20:24:42  triage_restore  
-2026-12-06T20:24:42  triage          
-2026-12-06T20:24:44  skill_reinforc  
-2026-12-06T20:24:44  skill_learn_ar  Complexity and algorithms for finding a perfect phylogeny from mixed tumor samples
-2026-12-06T20:24:51  auto_learn_cyc  
-2026-12-06T20:57:19  densify_edges   
-2026-12-06T20:57:19  inject_skill_n  
+2026-12-06T22:03:52  triage          
+2026-12-06T22:06:02  auto_learn_cyc  
+2026-12-06T22:08:10  auto_learn_cyc  
+2026-12-06T22:08:12  triage_restore  
+2026-12-06T22:08:12  triage          
+2026-12-06T22:10:21  auto_learn_cyc  
+2026-12-07T00:30:57  plan            Defense in insects
+2026-12-07T00:30:57  skill_reinforc  
+2026-12-07T00:30:57  branch          Defense in insects
+2026-12-07T01:38:10  parallel_learn  
+2026-12-07T02:28:56  triage_restore  
+2026-12-07T02:28:56  triage_restore  
+2026-12-07T02:28:56  triage          
+2026-12-07T02:29:02  skill_reinforc  
+2026-12-07T02:29:11  auto_learn_cyc  
 ```
 
 ## Architecture de l'agent
