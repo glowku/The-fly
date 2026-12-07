@@ -2950,6 +2950,22 @@
       "to": "Defense in insects",
       "kind": "skill_link",
       "skill": "recherche_web"
+    },
+    {
+      "from": "Defense in insects",
+      "to": "Arthropod cuticle"
+    },
+    {
+      "from": "Defense in insects",
+      "to": "Annual Review of Entomology"
+    },
+    {
+      "from": "Defense in insects",
+      "to": "Chemical defense in insects"
+    },
+    {
+      "from": "Defense in insects",
+      "to": "Antipredator adaptation"
     }
   ],
   "frontier": [
@@ -2975,7 +2991,9 @@
     "Figure drawing",
     "Geometric drawing",
     "Drawing board",
-    "Thorax (insect anatomy)"
+    "Thorax (insect anatomy)",
+    "Arthropod cuticle",
+    "Antipredator adaptation"
   ],
   "max_depth": 10
 }
