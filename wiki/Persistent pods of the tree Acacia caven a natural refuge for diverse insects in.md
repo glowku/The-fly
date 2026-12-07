@@ -1,24 +1,15 @@
 # Persistent pods of the tree Acacia caven: a natural refuge for diverse insects including Bruchid beetles and the parasit
 
-Les gousses persistantes de l’arbre Acacia caven, qui restent attachées à l’arbre au lieu de tomber, offrent un habitat naturel pour une diversité d’insectes au cours de la saison suivante. Des échantillons recueillis au printemps 1999 au Chili ont montré que ces gousses étaient indehiscentes et possédaient des parois très sclérifiées, tandis que celles collectées en Uruguay après un hiver et un printemps humides (2002) étaient partiellement déhiscentes, entraînant la détérioration des gousses et l’exposition des graines. Ce phénomène crée un refuge unique pour de nombreuses espèces, dont deux coléoptères bruchidés, un scolytid, des larves de lépidoptères, des colonies d’ants et plusieurs parasitoïdes.
+Acacia caven, a shrub or small tree native to South America, produces seed pods that can remain attached to the canopy for extended periods. These persistent pods create a unique microhabitat that supports a rich assemblage of insects, ranging from herbivores to parasitoids. Études comparatives entre le Chili et l’Uruguay ont montré que les caractéristiques morphologiques des pods influencent directement la composition et la dynamique de cette communauté.
 
-## Morphologie et phenologie des gousses persistantes
+## Morphologie et persistance des pods
 
-Les gousses de l’Acacia caven se caractérisent par une forte sclérification des parois, ce qui les rend résistantes à la déhiscence. En conditions sèches, elles restent intactes, mais sous un climat humide, elles deviennent partiellement déhiscentes, ce qui favorise la dégradation de la structure boisée et expose les graines. Cette variation morphologique influence directement la disponibilité des niches pour les insectes qui y se réfugient.
+Les pods recueillis au Chili en 1999 étaient indehiscent, présentant des parois très sclérosées qui empêchaient la libération des graines. En revanche, les pods uruguayens de 2002, après un hiver et un printemps humides, étaient partiellement déhiscentes. Cette déhiscence progressive a entraîné la détérioration des parois lignifiées et l’exposition des graines, modifiant ainsi le microenvironnement disponible pour les insectes. La persistance des pods, qu’elle soit totale ou partielle, constitue donc un facteur déterminant de la structure de la communauté.
 
-## Communauté d’insectes et interactions écologiques
+## Faune associée et interactions écologiques
 
-Les gousses persistantes abritent un éventail d’insectes, notamment les bruchidés *Pseudopachymeria spinipes* et *Stator furcatus*, un scolytid *Dendroctonus sp.*, des larves de lépidoptères, ainsi que des colonies d’ants *Camponotus sp.*. Parmi les parasitoïdes, on trouve l’oophagous *Uscana espinae* (groupe *senex*), le parasitoïde larvo‑pupéa *Monoksa dorsiplana* (Pteromalidae) dont la patriline est souvent constituée d’un mâle et de sept femelles, ainsi que deux espèces de *Horismenus* (Eulophidae). Ces interactions montrent comment les gousses persistantes servent de microhabitat complexe, favorisant la coexistence et la dynamique des populations d’insectes.
+Les pods persistent abritent plusieurs espèces d’insectes. Parmi les coléoptères, deux espèces de coléoptères bruchides, *Pseudopachymeria spinipes* et *Stator furcatus*, se nourrissent des graines. Un scolytid, *Dendroctonus* sp., y trouve également un habitat propice. Les larves de lépidoptères, ainsi que des colonies d’ants *Camponotus* sp., colonisent les cavités internes. Parmi les parasitoïdes, on compte l’oophagique *Uscana espinae* group *senex*, le parasitoïde larvo‑pupéique gregarious *Monoksa dorsiplana* (Pteromalidae) dont la patriline est souvent constituée d’un seul mâle et de sept femelles, ainsi que deux espèces de *Horismenus* spp. (Eulophidae). Ces interactions illustrent un réseau complexe de dépendances, où les pods agissent comme un refuge et une source de ressources pour divers trophoïdes.
 
-## Implications pour l’écologie forestière
+## Implications pour la recherche et la conservation
 
-La présence de ces refuges insecticoles influence la régulation des populations de graines et la santé des forêts d’Acacia caven. Les interactions entre les bruchidés, les parasitoïdes et les ant colonies peuvent moduler la survie des graines, tandis que la dégradation des gousses après la déhiscence partielle peut favoriser la dispersion des graines. Comprendre ces mécanismes est essentiel pour la gestion durable des écosystèmes où l’Acacia caven est présente.
-
-## Voir aussi
-
-* [[Thorax (arthropod anatomy)]]
-* [[Cervix (insect anatomy)]]
-* [[Insect flight]]
-* [[Anti-predator adaptation]]
-* [[Basal (phylogenetics)]]
-* [[Windhover]]
+La persistance des pods de *Acacia
