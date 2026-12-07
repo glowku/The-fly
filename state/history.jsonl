@@ -9458,3 +9458,6 @@
 {"ts": "2026-12-07T03:10:40.343336+00:00", "type": "triage", "moved_to_quarantine": 1, "deduped": 0, "active_nodes": 187, "active_edges": 300, "archived_edges": 0, "frontier": 23, "skill_articles_removed": 1, "pending_out_of_domain": 0, "sample_moved": [{"title": "Royal Society for the Protection of Birds", "reason": "low_rel=0.0"}], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
 {"ts": "2026-12-07T03:11:30.968400+00:00", "type": "auto_learn_cycle", "cycle": 1, "actions": [{"wiki_learn": false}]}
 {"ts": "2026-12-07T03:12:59.302113+00:00", "type": "auto_learn_cycle", "cycle": 2, "actions": [{"wiki_learn": false}]}
+{"ts": "2026-12-07T03:13:01.276938+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-07T03:13:01.325325+00:00", "type": "triage", "moved_to_quarantine": 0, "deduped": 0, "active_nodes": 187, "active_edges": 300, "archived_edges": 0, "frontier": 23, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
+{"ts": "2026-12-07T03:13:45.030438+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 9.91, "article": "Sikorsky R-6"}
