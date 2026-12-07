@@ -229,13 +229,12 @@
       "Area (graph drawing)",
       "Flight level",
       "Mimicry in plants",
-      "occlusion-based-object-transportation-around-obstacles-with-a-swarm-of",
-      "advanced-drone-swarm-security-by-using-blockchain-governance-game"
+      "occlusion-based-object-transportation-around-obstacles-with-a-swarm-of"
     ],
     "last_reinforced": "2026-12-07T03:44:09.927990+00:00"
   },
   "code_et_outils": {
-    "level": 9.83,
+    "level": 9.98,
     "description": "Coder HTML/JS/Python, scripts agent, APIs",
     "keywords": [
       "code",
@@ -257,9 +256,10 @@
       "evor-evolving-retrieval-for-code-generation",
       "Graph theory",
       "Code",
-      "Autonomous agent"
+      "Autonomous agent",
+      "challenges-for-inclusion-in-software-engineering-the-case-of-the-emerg"
     ],
-    "last_reinforced": "2026-12-06T13:00:20.794848+00:00"
+    "last_reinforced": "2026-12-07T03:48:50.472644+00:00"
   },
   "representation": {
     "level": 9.91,

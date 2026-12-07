@@ -6615,20 +6615,22 @@
   "Challenges for Inclusion in Software Engineering The Case of the Emerging Papua": {
     "score": 10.0,
     "metrics": {
-      "words": 387,
+      "words": 393,
       "sections": 4,
-      "links": 4,
+      "links": 6,
       "link_list": [
-        "Template-Based Graph Clustering",
-        "Blind contour drawing",
+        "Hover (EP)",
+        "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat",
+        "The Prime Focus Spectrograph Galaxy Evolution Survey",
         "Windhover",
-        "Insect flight"
+        "Complexity and algorithms for finding a perfect phylogeny from mixed tumor sampl",
+        "Template-Based Graph Clustering"
       ],
-      "diversity": 0.804,
+      "diversity": 0.819,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-06T13:00:24.207599+00:00"
+    "updated_at": "2026-12-07T03:48:52.781585+00:00"
   },
   "Query expansion": {
     "score": 10.0,
