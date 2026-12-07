@@ -9447,3 +9447,4 @@
 {"ts": "2026-12-07T00:30:57.029370+00:00", "type": "plan", "title": "Defense in insects", "action": "branch", "priority": 149.0, "reason": "leaf_no_children", "skill": "recherche_web", "relevance": 1.0}
 {"ts": "2026-12-07T00:30:57.336298+00:00", "type": "skill_reinforce", "skill": "recherche_web", "new_level": 9.89, "article": "Defense in insects"}
 {"ts": "2026-12-07T00:30:57.336345+00:00", "type": "branch", "title": "Defense in insects", "children_discovered": 1, "skill": "recherche_web"}
+{"ts": "2026-12-07T01:38:10.653274+00:00", "type": "parallel_learn", "skill": "vol_et_aerodynamique", "learned": 0, "workers": 4, "parent": "Aerodynamic force"}
