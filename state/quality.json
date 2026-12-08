@@ -5360,22 +5360,22 @@
   "What Would a Graph Look Like in This Layout A Machine Learning Approach to Large": {
     "score": 10.0,
     "metrics": {
-      "words": 352,
+      "words": 374,
       "sections": 4,
       "links": 6,
       "link_list": [
+        "Persistent pods of the tree Acacia caven a natural refuge for diverse insects in",
         "Chemical defense in insects",
         "Template-Based Graph Clustering",
-        "Windhover",
+        "Complexity and algorithms for finding a perfect phylogeny from mixed tumor sampl",
         "Insect flight",
-        "Defense in insects",
-        "Blind contour drawing"
+        "Windhover"
       ],
-      "diversity": 0.736,
+      "diversity": 0.757,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-08T15:15:28.072031+00:00"
+    "updated_at": "2026-12-08T15:18:21.258136+00:00"
   },
   "Domain-specific information retrieval": {
     "score": 9.5,

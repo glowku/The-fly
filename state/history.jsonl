@@ -9571,3 +9571,5 @@
 {"ts": "2026-12-08T15:16:54.563291+00:00", "type": "skill_learn_arxiv", "skill": "anatomie_insecte", "title": "Persistent pods of the tree Acacia caven: a natural refuge for diverse insects including Bruchid beetles and the parasitoids Trichogrammatidae, Pteromalidae and Eulophidae", "url": "https://arxiv.org/abs/0706.0171v1"}
 {"ts": "2026-12-08T15:17:37.885796+00:00", "type": "skill_reinforce", "skill": "comportement", "new_level": 10.0, "article": "noise-induced-stability-of-insect-swarms"}
 {"ts": "2026-12-08T15:17:37.885893+00:00", "type": "skill_learn_arxiv", "skill": "comportement", "title": "Noise-induced stability of insect swarms", "url": "https://arxiv.org/abs/2608.00314v2"}
+{"ts": "2026-12-08T15:18:20.248106+00:00", "type": "skill_reinforce", "skill": "recherche_image", "new_level": 10.0, "article": "what-would-a-graph-look-like-in-this-layout-a-machine-learning-approac"}
+{"ts": "2026-12-08T15:18:20.248161+00:00", "type": "skill_learn_arxiv", "skill": "recherche_image", "title": "What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization", "url": "https://arxiv.org/abs/1710.04328v1"}
