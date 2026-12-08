@@ -9559,3 +9559,6 @@
 {"ts": "2026-12-08T05:26:31.207982+00:00", "type": "triage_restore", "restored": 0, "sample": []}
 {"ts": "2026-12-08T05:26:31.257006+00:00", "type": "triage", "moved_to_quarantine": 0, "deduped": 0, "active_nodes": 189, "active_edges": 304, "archived_edges": 0, "frontier": 24, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
 {"ts": "2026-12-08T05:28:38.741430+00:00", "type": "auto_learn_cycle", "cycle": 5, "actions": [{"wiki_learn": false}]}
+{"ts": "2026-12-08T10:11:31.398081+00:00", "type": "plan", "title": "Insectes Sociaux", "action": "branch", "priority": 163.5, "reason": "leaf_no_children", "skill": "entomologie", "relevance": 1.0}
+{"ts": "2026-12-08T10:11:31.605122+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Insectes Sociaux"}
+{"ts": "2026-12-08T10:11:31.605189+00:00", "type": "branch", "title": "Insectes Sociaux", "children_discovered": 0, "skill": "entomologie"}
