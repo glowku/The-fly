@@ -9562,3 +9562,4 @@
 {"ts": "2026-12-08T10:11:31.398081+00:00", "type": "plan", "title": "Insectes Sociaux", "action": "branch", "priority": 163.5, "reason": "leaf_no_children", "skill": "entomologie", "relevance": 1.0}
 {"ts": "2026-12-08T10:11:31.605122+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Insectes Sociaux"}
 {"ts": "2026-12-08T10:11:31.605189+00:00", "type": "branch", "title": "Insectes Sociaux", "children_discovered": 0, "skill": "entomologie"}
+{"ts": "2026-12-08T12:37:13.971909+00:00", "type": "parallel_learn", "skill": "representation", "learned": 0, "workers": 4, "parent": "Force-directed graph drawing"}
