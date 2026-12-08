@@ -1249,6 +1249,14 @@
       ],
       "updated_at": "2026-12-07T13:08:43.107207+00:00"
     },
+    "A quantitative analysis of leading edge vortices in flapping wing aerodynamics": {
+      "depth": 2,
+      "created_at": "2026-12-08T04:18:39.098468+00:00",
+      "sources": [
+        "https://arxiv.org/abs/2509.05040v1"
+      ],
+      "updated_at": "2026-12-08T04:18:39.098473+00:00"
+    },
     "Template-Based Graph Clustering": {
       "depth": 2,
       "created_at": "2026-11-09T09:35:10.898704+00:00",
@@ -1490,14 +1498,6 @@
       "kind": "skill",
       "skill": "recherche_image",
       "level": 9.97
-    },
-    "A quantitative analysis of leading edge vortices in flapping wing aerodynamics": {
-      "depth": 2,
-      "created_at": "2026-12-08T04:18:39.098468+00:00",
-      "sources": [
-        "https://arxiv.org/abs/2509.05040v1"
-      ],
-      "updated_at": "2026-12-08T04:18:39.098473+00:00"
     }
   },
   "edges": [
