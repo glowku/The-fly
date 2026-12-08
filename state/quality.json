@@ -7585,21 +7585,21 @@
   "Persistent pods of the tree Acacia caven a natural refuge for diverse insects in": {
     "score": 10.0,
     "metrics": {
-      "words": 422,
+      "words": 342,
       "sections": 4,
       "links": 5,
       "link_list": [
-        "Insect flight",
-        "Cervix (insect anatomy)",
-        "Thorax (arthropod anatomy)",
+        "Persistent pods of the tree Acacia caven a natural refuge for diverse insects in",
         "Chemical defense in insects",
-        "Defense in insects"
+        "Insect flight",
+        "Defense in insects",
+        "Cervix (insect anatomy)"
       ],
-      "diversity": 0.762,
+      "diversity": 0.758,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-07T13:08:43.106475+00:00"
+    "updated_at": "2026-12-08T15:16:14.221337+00:00"
   },
   "FALCON-S Fixed-wing ground-effect Aerodynamics Simulator and Flight Control Lear": {
     "score": 10.0,

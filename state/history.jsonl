@@ -9565,3 +9565,5 @@
 {"ts": "2026-12-08T12:37:13.971909+00:00", "type": "parallel_learn", "skill": "representation", "learned": 0, "workers": 4, "parent": "Force-directed graph drawing"}
 {"ts": "2026-12-08T15:15:25.023673+00:00", "type": "skill_reinforce", "skill": "representation", "new_level": 10.0, "article": "what-would-a-graph-look-like-in-this-layout-a-machine-learning-approac"}
 {"ts": "2026-12-08T15:15:25.023791+00:00", "type": "skill_learn_arxiv", "skill": "representation", "title": "What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization", "url": "https://arxiv.org/abs/1710.04328v1"}
+{"ts": "2026-12-08T15:16:10.835229+00:00", "type": "skill_reinforce", "skill": "ecologie", "new_level": 10.0, "article": "persistent-pods-of-the-tree-acacia-caven-a-natural-refuge-for-diverse-"}
+{"ts": "2026-12-08T15:16:10.835284+00:00", "type": "skill_learn_arxiv", "skill": "ecologie", "title": "Persistent pods of the tree Acacia caven: a natural refuge for diverse insects including Bruchid beetles and the parasitoids Trichogrammatidae, Pteromalidae and Eulophidae", "url": "https://arxiv.org/abs/0706.0171v1"}
