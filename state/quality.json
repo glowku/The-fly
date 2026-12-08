@@ -5757,17 +5757,23 @@
     "updated_at": "2026-11-08T17:54:02.658463+00:00"
   },
   "Navigating the State of Cognitive Flow Context-Aware AI Interventions for Effect": {
-    "score": 7.33,
+    "score": 10.0,
     "metrics": {
-      "words": 256,
-      "sections": 2,
-      "links": 0,
-      "link_list": [],
-      "diversity": 0.78,
+      "words": 396,
+      "sections": 4,
+      "links": 5,
+      "link_list": [
+        "Template-Based Graph Clustering",
+        "Complexity and algorithms for finding a perfect phylogeny from mixed tumor sampl",
+        "Insect flight",
+        "Defense in insects",
+        "Blind contour drawing"
+      ],
+      "diversity": 0.796,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-07T03:53:22.505311+00:00"
+    "updated_at": "2026-12-08T15:19:47.207912+00:00"
   },
   "Technical drawing": {
     "score": 10.0,
