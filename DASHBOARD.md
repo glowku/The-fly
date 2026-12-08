@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-07 14:45:21 UTC
+**Dernière mise à jour** : 2026-12-08 04:50:00 UTC
 
 ## Objectif de l'agent
 
@@ -10,27 +10,27 @@ Formule d'optimisation : `coverage_factor × average_quality`
 
 | Objectif | Cible | Actuel |
 |----------|-------|--------|
-| Score global | maximiser | **36.62** |
-| Concepts traités | 200 | **188** |
+| Score global | maximiser | **36.817** |
+| Concepts traités | 200 | **189** |
 | Qualité moyenne | ≥ 7.5 | **9.74/10** |
 
 ## Métriques actuelles
 
 | Métrique | Valeur |
 |----------|--------|
-| Concepts traités (nœuds) | **188** |
-| Arêtes du graphe | 302 |
-| Frontière (à explorer) | 23 |
+| Concepts traités (nœuds) | **189** |
+| Arêtes du graphe | 304 |
+| Frontière (à explorer) | 24 |
 | Profondeur max | 10 |
 | Score qualité moyen | **9.74/10** |
-| Score objectif (coverage × quality) | **36.62** |
-| Actions dernières 24 h | 94 |
+| Score objectif (coverage × quality) | **36.817** |
+| Actions dernières 24 h | 48 |
 
 ## Répartition de la qualité
 
 | Niveau | Nombre d'articles |
 |--------|-------------------|
-| Excellent (≥ 8) | 385 |
+| Excellent (≥ 8) | 386 |
 | Bon (6 – 8) | 10 |
 | Moyen (4 – 6) | 4 |
 | Faible (< 4) | 0 |
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-07T03:52:13  triage          
-2026-12-07T03:53:17  skill_reinforc  
-2026-12-07T03:53:17  skill_learn_ar  Navigating the State of Cognitive Flow: Context-Aware AI Interventions for Effective Reasoning Support
-2026-12-07T03:54:27  auto_learn_cyc  
-2026-12-07T08:59:10  densify_edges   
-2026-12-07T08:59:10  inject_skill_n  
-2026-12-07T09:32:19  plan            The Prime Focus Spectrograph Galaxy Evolution Survey
-2026-12-07T09:32:23  skip            The Prime Focus Spectrograph Galaxy Evolution Survey
-2026-12-07T10:46:57  parallel_learn  
-2026-12-07T13:08:32  triage_restore  
-2026-12-07T13:08:32  triage_restore  
-2026-12-07T13:08:32  triage          
-2026-12-07T13:08:35  skill_reinforc  
-2026-12-07T13:08:35  skill_learn_ar  Persistent pods of the tree Acacia caven: a natural refuge for diverse insects including Bruchid beetles and the parasitoids Trichogrammatidae, Pteromalidae and Eulophidae
-2026-12-07T13:08:49  auto_learn_cyc  
+2026-12-07T16:07:11  triage_restore  
+2026-12-07T16:07:11  triage          
+2026-12-07T16:09:20  auto_learn_cyc  
+2026-12-07T23:39:15  plan            Defense in insects
+2026-12-07T23:39:15  skill_reinforc  
+2026-12-07T23:39:15  branch          Defense in insects
+2026-12-08T00:59:24  parallel_learn  
+2026-12-08T02:37:42  densify_edges   
+2026-12-08T02:37:42  inject_skill_n  
+2026-12-08T04:18:35  triage_restore  
+2026-12-08T04:18:35  triage_restore  
+2026-12-08T04:18:35  triage          
+2026-12-08T04:18:36  skill_reinforc  
+2026-12-08T04:18:36  skill_learn_ar  A quantitative analysis of leading edge vortices in flapping wing aerodynamics
+2026-12-08T04:18:43  auto_learn_cyc  
 ```
 
 ## Architecture de l'agent
