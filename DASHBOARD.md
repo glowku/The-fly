@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-08 04:50:00 UTC
+**Dernière mise à jour** : 2026-12-08 17:45:45 UTC
 
 ## Objectif de l'agent
 
@@ -10,28 +10,28 @@ Formule d'optimisation : `coverage_factor × average_quality`
 
 | Objectif | Cible | Actuel |
 |----------|-------|--------|
-| Score global | maximiser | **36.817** |
-| Concepts traités | 200 | **189** |
-| Qualité moyenne | ≥ 7.5 | **9.74/10** |
+| Score global | maximiser | **37.432** |
+| Concepts traités | 200 | **192** |
+| Qualité moyenne | ≥ 7.5 | **9.75/10** |
 
 ## Métriques actuelles
 
 | Métrique | Valeur |
 |----------|--------|
-| Concepts traités (nœuds) | **189** |
-| Arêtes du graphe | 304 |
+| Concepts traités (nœuds) | **192** |
+| Arêtes du graphe | 306 |
 | Frontière (à explorer) | 24 |
 | Profondeur max | 10 |
-| Score qualité moyen | **9.74/10** |
-| Score objectif (coverage × quality) | **36.817** |
-| Actions dernières 24 h | 48 |
+| Score qualité moyen | **9.75/10** |
+| Score objectif (coverage × quality) | **37.432** |
+| Actions dernières 24 h | 52 |
 
 ## Répartition de la qualité
 
 | Niveau | Nombre d'articles |
 |--------|-------------------|
-| Excellent (≥ 8) | 386 |
-| Bon (6 – 8) | 10 |
+| Excellent (≥ 8) | 389 |
+| Bon (6 – 8) | 9 |
 | Moyen (4 – 6) | 4 |
 | Faible (< 4) | 0 |
 
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-07T16:07:11  triage_restore  
-2026-12-07T16:07:11  triage          
-2026-12-07T16:09:20  auto_learn_cyc  
-2026-12-07T23:39:15  plan            Defense in insects
-2026-12-07T23:39:15  skill_reinforc  
-2026-12-07T23:39:15  branch          Defense in insects
-2026-12-08T00:59:24  parallel_learn  
-2026-12-08T02:37:42  densify_edges   
-2026-12-08T02:37:42  inject_skill_n  
-2026-12-08T04:18:35  triage_restore  
-2026-12-08T04:18:35  triage_restore  
-2026-12-08T04:18:35  triage          
-2026-12-08T04:18:36  skill_reinforc  
-2026-12-08T04:18:36  skill_learn_ar  A quantitative analysis of leading edge vortices in flapping wing aerodynamics
-2026-12-08T04:18:43  auto_learn_cyc  
+2026-12-08T10:11:31  branch          Insectes Sociaux
+2026-12-08T12:37:13  parallel_learn  
+2026-12-08T15:15:25  skill_reinforc  
+2026-12-08T15:15:25  skill_learn_ar  What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization
+2026-12-08T15:16:10  skill_reinforc  
+2026-12-08T15:16:10  skill_learn_ar  Persistent pods of the tree Acacia caven: a natural refuge for diverse insects including Bruchid beetles and the parasitoids Trichogrammatidae, Pteromalidae and Eulophidae
+2026-12-08T15:16:54  skill_reinforc  
+2026-12-08T15:16:54  skill_learn_ar  Persistent pods of the tree Acacia caven: a natural refuge for diverse insects including Bruchid beetles and the parasitoids Trichogrammatidae, Pteromalidae and Eulophidae
+2026-12-08T15:17:37  skill_reinforc  
+2026-12-08T15:17:37  skill_learn_ar  Noise-induced stability of insect swarms
+2026-12-08T15:18:20  skill_reinforc  
+2026-12-08T15:18:20  skill_learn_ar  What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization
+2026-12-08T15:19:02  skill_reinforc  
+2026-12-08T15:19:44  skill_reinforc  
+2026-12-08T15:19:44  skill_learn_ar  Navigating the State of Cognitive Flow: Context-Aware AI Interventions for Effective Reasoning Support
 ```
 
 ## Architecture de l'agent
