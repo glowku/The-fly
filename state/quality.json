@@ -7871,5 +7871,23 @@
       "has_h1": true
     },
     "updated_at": "2026-12-08T04:18:39.097791+00:00"
+  },
+  "Noise-induced stability of insect swarms": {
+    "score": 10.0,
+    "metrics": {
+      "words": 377,
+      "sections": 4,
+      "links": 4,
+      "link_list": [
+        "A quantitative analysis of leading edge vortices in flapping wing aerodynamics",
+        "Insect flight",
+        "Defense in insects",
+        "Windhover"
+      ],
+      "diversity": 0.769,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-08T15:17:39.970641+00:00"
   }
 }

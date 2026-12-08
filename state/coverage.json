@@ -1498,6 +1498,14 @@
       "kind": "skill",
       "skill": "recherche_image",
       "level": 9.97
+    },
+    "Noise-induced stability of insect swarms": {
+      "depth": 2,
+      "created_at": "2026-12-08T15:17:39.971304+00:00",
+      "sources": [
+        "https://arxiv.org/abs/2608.00314v2"
+      ],
+      "updated_at": "2026-12-08T15:17:39.971308+00:00"
     }
   },
   "edges": [
