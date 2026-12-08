@@ -9605,3 +9605,6 @@
 {"ts": "2026-12-08T19:06:47.319162+00:00", "type": "auto_learn_cycle", "cycle": 5, "actions": [{"wiki_learn": false}]}
 {"ts": "2026-12-08T19:07:10.007379+00:00", "type": "densify_edges", "added": 17, "orphans_before": 4, "edges_after": 323}
 {"ts": "2026-12-08T19:07:10.010357+00:00", "type": "inject_skill_nodes", "nodes": 5, "edges": 74}
+{"ts": "2026-12-08T22:00:45.764128+00:00", "type": "plan", "title": "Query language", "action": "branch", "priority": 135.3, "reason": "leaf_no_children", "skill": "recherche_web", "relevance": 0.34}
+{"ts": "2026-12-08T22:00:46.136930+00:00", "type": "skill_reinforce", "skill": "recherche_web", "new_level": 10.0, "article": "Query language"}
+{"ts": "2026-12-08T22:00:46.136973+00:00", "type": "branch", "title": "Query language", "children_discovered": 0, "skill": "recherche_web"}
