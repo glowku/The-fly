@@ -80,7 +80,7 @@
     "last_reinforced": "2026-12-07T03:15:16.822659+00:00"
   },
   "vol_et_aerodynamique": {
-    "level": 9.9,
+    "level": 10.0,
     "description": "Mécanismes du vol des diptères",
     "keywords": [
       "flight",
@@ -116,9 +116,10 @@
       "Blind contour drawing",
       "miniature-insect-flight",
       "falcon-s-fixed-wing-ground-effect-aerodynamics-simulator-and-flight-co",
-      "Chemical defense in insects"
+      "Chemical defense in insects",
+      "a-quantitative-analysis-of-leading-edge-vortices-in-flapping-wing-aero"
     ],
-    "last_reinforced": "2026-12-07T02:29:02.648179+00:00"
+    "last_reinforced": "2026-12-08T04:18:36.961313+00:00"
   },
   "ecologie": {
     "level": 9.94,

@@ -9530,3 +9530,8 @@
 {"ts": "2026-12-08T00:59:24.247597+00:00", "type": "parallel_learn", "skill": "vol_et_aerodynamique", "learned": 0, "workers": 4, "parent": "Aerodynamic force"}
 {"ts": "2026-12-08T02:37:42.246713+00:00", "type": "densify_edges", "added": 13, "orphans_before": 1, "edges_after": 319}
 {"ts": "2026-12-08T02:37:42.249784+00:00", "type": "inject_skill_nodes", "nodes": 5, "edges": 73}
+{"ts": "2026-12-08T04:18:35.258534+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-08T04:18:35.293826+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-08T04:18:35.332701+00:00", "type": "triage", "moved_to_quarantine": 5, "deduped": 0, "active_nodes": 188, "active_edges": 304, "archived_edges": 88, "frontier": 24, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [{"title": "skill:ecologie", "reason": "low_rel=0.0"}, {"title": "skill:comportement", "reason": "low_rel=0.0"}, {"title": "skill:representation", "reason": "low_rel=0.0"}, {"title": "skill:raisonnement", "reason": "low_rel=0.0"}, {"title": "skill:securite_defensive", "reason": "low_rel=0.0"}], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
+{"ts": "2026-12-08T04:18:36.961609+00:00", "type": "skill_reinforce", "skill": "vol_et_aerodynamique", "new_level": 10.0, "article": "a-quantitative-analysis-of-leading-edge-vortices-in-flapping-wing-aero"}
+{"ts": "2026-12-08T04:18:36.961667+00:00", "type": "skill_learn_arxiv", "skill": "vol_et_aerodynamique", "title": "A quantitative analysis of leading edge vortices in flapping wing aerodynamics", "url": "https://arxiv.org/abs/2509.05040v1"}
