@@ -9528,3 +9528,5 @@
 {"ts": "2026-12-07T23:39:15.667213+00:00", "type": "skill_reinforce", "skill": "recherche_web", "new_level": 9.99, "article": "Defense in insects"}
 {"ts": "2026-12-07T23:39:15.667264+00:00", "type": "branch", "title": "Defense in insects", "children_discovered": 2, "skill": "recherche_web"}
 {"ts": "2026-12-08T00:59:24.247597+00:00", "type": "parallel_learn", "skill": "vol_et_aerodynamique", "learned": 0, "workers": 4, "parent": "Aerodynamic force"}
+{"ts": "2026-12-08T02:37:42.246713+00:00", "type": "densify_edges", "added": 13, "orphans_before": 1, "edges_after": 319}
+{"ts": "2026-12-08T02:37:42.249784+00:00", "type": "inject_skill_nodes", "nodes": 5, "edges": 73}
