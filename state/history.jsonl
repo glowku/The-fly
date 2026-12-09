@@ -9636,3 +9636,4 @@
 {"ts": "2026-12-09T06:58:55.325261+00:00", "type": "skip", "title": "Noise-induced stability of insect swarms", "reason": "no_summary"}
 {"ts": "2026-12-09T12:00:53.879446+00:00", "type": "densify_edges", "added": 14, "orphans_before": 1, "edges_after": 324}
 {"ts": "2026-12-09T12:00:53.883056+00:00", "type": "inject_skill_nodes", "nodes": 5, "edges": 73}
+{"ts": "2026-12-09T13:58:09.121265+00:00", "type": "parallel_learn", "skill": "entomologie", "learned": 0, "workers": 4, "parent": "Persistent pods of the tree Acacia caven a natural refuge for diverse insects in"}
