@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-08 17:45:45 UTC
+**Dernière mise à jour** : 2026-12-09 03:19:52 UTC
 
 ## Objectif de l'agent
 
@@ -10,21 +10,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 
 | Objectif | Cible | Actuel |
 |----------|-------|--------|
-| Score global | maximiser | **37.432** |
-| Concepts traités | 200 | **192** |
+| Score global | maximiser | **38.212** |
+| Concepts traités | 200 | **196** |
 | Qualité moyenne | ≥ 7.5 | **9.75/10** |
 
 ## Métriques actuelles
 
 | Métrique | Valeur |
 |----------|--------|
-| Concepts traités (nœuds) | **192** |
-| Arêtes du graphe | 306 |
+| Concepts traités (nœuds) | **196** |
+| Arêtes du graphe | 397 |
 | Frontière (à explorer) | 24 |
 | Profondeur max | 10 |
 | Score qualité moyen | **9.75/10** |
-| Score objectif (coverage × quality) | **37.432** |
-| Actions dernières 24 h | 52 |
+| Score objectif (coverage × quality) | **38.212** |
+| Actions dernières 24 h | 79 |
 
 ## Répartition de la qualité
 
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-08T10:11:31  branch          Insectes Sociaux
-2026-12-08T12:37:13  parallel_learn  
-2026-12-08T15:15:25  skill_reinforc  
-2026-12-08T15:15:25  skill_learn_ar  What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization
-2026-12-08T15:16:10  skill_reinforc  
-2026-12-08T15:16:10  skill_learn_ar  Persistent pods of the tree Acacia caven: a natural refuge for diverse insects including Bruchid beetles and the parasitoids Trichogrammatidae, Pteromalidae and Eulophidae
-2026-12-08T15:16:54  skill_reinforc  
-2026-12-08T15:16:54  skill_learn_ar  Persistent pods of the tree Acacia caven: a natural refuge for diverse insects including Bruchid beetles and the parasitoids Trichogrammatidae, Pteromalidae and Eulophidae
-2026-12-08T15:17:37  skill_reinforc  
-2026-12-08T15:17:37  skill_learn_ar  Noise-induced stability of insect swarms
-2026-12-08T15:18:20  skill_reinforc  
-2026-12-08T15:18:20  skill_learn_ar  What Would a Graph Look Like in This Layout? A Machine Learning Approach to Large Graph Visualization
-2026-12-08T15:19:02  skill_reinforc  
-2026-12-08T15:19:44  skill_reinforc  
-2026-12-08T15:19:44  skill_learn_ar  Navigating the State of Cognitive Flow: Context-Aware AI Interventions for Effective Reasoning Support
+2026-12-08T18:58:12  auto_learn_cyc  
+2026-12-08T19:00:20  auto_learn_cyc  
+2026-12-08T19:00:22  triage_restore  
+2026-12-08T19:00:22  triage          
+2026-12-08T19:02:30  auto_learn_cyc  
+2026-12-08T19:04:37  auto_learn_cyc  
+2026-12-08T19:04:39  triage_restore  
+2026-12-08T19:04:40  triage          
+2026-12-08T19:06:47  auto_learn_cyc  
+2026-12-08T19:07:10  densify_edges   
+2026-12-08T19:07:10  inject_skill_n  
+2026-12-08T22:00:45  plan            Query language
+2026-12-08T22:00:46  skill_reinforc  
+2026-12-08T22:00:46  branch          Query language
+2026-12-09T00:26:54  parallel_learn  
 ```
 
 ## Architecture de l'agent
