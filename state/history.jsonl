@@ -9667,3 +9667,5 @@
 {"ts": "2026-12-09T22:17:25.871740+00:00", "type": "plan", "title": "Noise-induced stability of insect swarms", "action": "branch", "priority": 168.0, "reason": "leaf_no_children", "skill": "entomologie", "relevance": 1.0}
 {"ts": "2026-12-09T22:17:27.781707+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Insect"}
 {"ts": "2026-12-09T22:17:27.781770+00:00", "type": "branch", "title": "Insect", "children_discovered": 0, "skill": "entomologie"}
+{"ts": "2026-12-10T03:43:00.484215+00:00", "type": "densify_edges", "added": 14, "orphans_before": 1, "edges_after": 324}
+{"ts": "2026-12-10T03:43:00.487215+00:00", "type": "inject_skill_nodes", "nodes": 5, "edges": 74}
