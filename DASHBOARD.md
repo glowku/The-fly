@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-09 17:40:26 UTC
+**Dernière mise à jour** : 2026-12-10 07:23:46 UTC
 
 ## Objectif de l'agent
 
@@ -19,12 +19,12 @@ Formule d'optimisation : `coverage_factor × average_quality`
 | Métrique | Valeur |
 |----------|--------|
 | Concepts traités (nœuds) | **196** |
-| Arêtes du graphe | 397 |
+| Arêtes du graphe | 398 |
 | Frontière (à explorer) | 24 |
 | Profondeur max | 10 |
 | Score qualité moyen | **9.75/10** |
 | Score objectif (coverage × quality) | **38.212** |
-| Actions dernières 24 h | 61 |
+| Actions dernières 24 h | 36 |
 
 ## Répartition de la qualité
 
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-09T04:58:52  triage          
-2026-12-09T05:00:03  auto_learn_cyc  
-2026-12-09T05:02:09  auto_learn_cyc  
-2026-12-09T05:02:11  triage_restore  
-2026-12-09T05:02:11  triage          
-2026-12-09T05:04:16  auto_learn_cyc  
-2026-12-09T05:06:21  auto_learn_cyc  
-2026-12-09T05:06:23  triage_restore  
-2026-12-09T05:06:23  triage          
-2026-12-09T05:08:28  auto_learn_cyc  
-2026-12-09T06:58:53  plan            Noise-induced stability of insect swarms
-2026-12-09T06:58:55  skip            Noise-induced stability of insect swarms
-2026-12-09T12:00:53  densify_edges   
-2026-12-09T12:00:53  inject_skill_n  
-2026-12-09T13:58:09  parallel_learn  
+2026-12-09T21:33:29  auto_learn_cyc  
+2026-12-09T21:35:36  auto_learn_cyc  
+2026-12-09T21:35:38  triage_restore  
+2026-12-09T21:35:38  triage          
+2026-12-09T21:37:43  auto_learn_cyc  
+2026-12-09T21:39:48  auto_learn_cyc  
+2026-12-09T21:39:50  triage_restore  
+2026-12-09T21:39:50  triage          
+2026-12-09T21:41:55  auto_learn_cyc  
+2026-12-09T22:17:25  plan            Noise-induced stability of insect swarms
+2026-12-09T22:17:27  skill_reinforc  
+2026-12-09T22:17:27  branch          Insect
+2026-12-10T03:43:00  densify_edges   
+2026-12-10T03:43:00  inject_skill_n  
+2026-12-10T04:53:41  parallel_learn  
 ```
 
 ## Architecture de l'agent
