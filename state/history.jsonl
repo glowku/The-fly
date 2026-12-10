@@ -9669,3 +9669,4 @@
 {"ts": "2026-12-09T22:17:27.781770+00:00", "type": "branch", "title": "Insect", "children_discovered": 0, "skill": "entomologie"}
 {"ts": "2026-12-10T03:43:00.484215+00:00", "type": "densify_edges", "added": 14, "orphans_before": 1, "edges_after": 324}
 {"ts": "2026-12-10T03:43:00.487215+00:00", "type": "inject_skill_nodes", "nodes": 5, "edges": 74}
+{"ts": "2026-12-10T04:53:41.804035+00:00", "type": "parallel_learn", "skill": "entomologie", "learned": 0, "workers": 4, "parent": "Persistent pods of the tree Acacia caven a natural refuge for diverse insects in"}
