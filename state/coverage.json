@@ -1514,6 +1514,14 @@
       "kind": "skill",
       "skill": "recherche_image",
       "level": 10.0
+    },
+    "Fruit Flyer": {
+      "depth": 4,
+      "created_at": "2026-12-11T01:22:02.337573+00:00",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fruit_Flyer"
+      ],
+      "updated_at": "2026-12-11T01:22:02.337579+00:00"
     }
   },
   "edges": [
@@ -3014,6 +3022,10 @@
       "to": "Insect",
       "kind": "skill_link",
       "skill": "entomologie"
+    },
+    {
+      "from": "Insect",
+      "to": "Fruit Flyer"
     }
   ],
   "frontier": [
