@@ -9748,3 +9748,7 @@
 {"ts": "2026-12-11T21:14:30.707218+00:00", "type": "plan", "title": "Noise-induced stability of insect swarms", "action": "branch", "priority": 168.0, "reason": "leaf_no_children", "skill": "entomologie", "relevance": 1.0}
 {"ts": "2026-12-11T21:14:37.841668+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Insect"}
 {"ts": "2026-12-11T21:14:37.841710+00:00", "type": "branch", "title": "Insect", "children_discovered": 0, "skill": "entomologie"}
+{"ts": "2026-12-11T23:19:21.761364+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-11T23:19:21.798625+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-11T23:19:21.838164+00:00", "type": "triage", "moved_to_quarantine": 0, "deduped": 0, "active_nodes": 192, "active_edges": 313, "archived_edges": 0, "frontier": 24, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
+{"ts": "2026-12-11T23:19:28.390372+00:00", "type": "auto_learn_cycle", "cycle": 1, "actions": [{"wiki_learn": false}]}
