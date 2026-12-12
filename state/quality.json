@@ -662,25 +662,22 @@
   "Insect": {
     "score": 10.0,
     "metrics": {
-      "words": 373,
-      "sections": 4,
-      "links": 9,
+      "words": 274,
+      "sections": 3,
+      "links": 6,
       "link_list": [
-        "Fly",
-        "Compound eye",
-        "Insect behaviour",
-        "Aerodynamics",
-        "Halteres",
-        "Wing",
-        "Insect ecology",
-        "Palaeoptera",
-        "Evolution"
+        "Anti-predator adaptation",
+        "Basal (phylogenetics)",
+        "Insect flight",
+        "Noise-induced stability of insect swarms",
+        "Fruit Flyer",
+        "Windhover"
       ],
-      "diversity": 0.804,
+      "diversity": 0.811,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-09-16T22:50:06.692335+00:00"
+    "updated_at": "2026-12-12T11:21:26.658442+00:00"
   },
   "Aerodynamic (disambiguation)": {
     "score": 10.0,

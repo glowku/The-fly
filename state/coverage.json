@@ -187,11 +187,11 @@
     },
     "Insect": {
       "depth": 3,
-      "created_at": "2026-09-16T22:50:06.692733+00:00",
+      "created_at": "2026-12-12T11:21:26.779961+00:00",
       "sources": [
         "https://en.wikipedia.org/wiki/Insect"
       ],
-      "updated_at": "2026-09-16T22:50:06.692738+00:00"
+      "updated_at": "2026-12-12T11:21:26.779971+00:00"
     },
     "Aerodynamic (disambiguation)": {
       "depth": 3,
@@ -3560,6 +3560,22 @@
       "to": "Data validation",
       "kind": "skill_link",
       "skill": "securite_defensive"
+    },
+    {
+      "from": "Insect",
+      "to": "Aerodynamic lift"
+    },
+    {
+      "from": "Insect",
+      "to": "Aquatic insects"
+    },
+    {
+      "from": "Insect",
+      "to": "Antenna (biology)"
+    },
+    {
+      "from": "Insect",
+      "to": "Aquatic insect"
     }
   ],
   "frontier": [
@@ -3586,7 +3602,8 @@
     "Geometric drawing",
     "Drawing board",
     "Thorax (insect anatomy)",
-    "Arthropod cuticle"
+    "Arthropod cuticle",
+    "Aerodynamic lift"
   ],
   "max_depth": 10
 }
