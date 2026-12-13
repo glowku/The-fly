@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-13 01:50:20 UTC
+**Dernière mise à jour** : 2026-12-13 15:37:50 UTC
 
 ## Objectif de l'agent
 
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-12T14:43:13  triage          
-2026-12-12T14:43:16  auto_learn_cyc  
-2026-12-12T14:59:58  triage_restore  
-2026-12-12T14:59:58  triage_restore  
-2026-12-12T14:59:58  triage          
-2026-12-12T15:01:13  auto_learn_cyc  
-2026-12-12T15:03:25  auto_learn_cyc  
-2026-12-12T15:03:27  triage_restore  
-2026-12-12T15:03:27  triage          
-2026-12-12T15:05:37  auto_learn_cyc  
-2026-12-12T15:07:47  auto_learn_cyc  
-2026-12-12T15:07:49  triage_restore  
-2026-12-12T15:07:49  triage          
-2026-12-12T15:09:58  auto_learn_cyc  
-2026-12-12T21:18:55  parallel_learn  
+2026-12-13T05:56:00  triage          
+2026-12-13T05:56:06  auto_learn_cyc  
+2026-12-13T06:34:03  triage_restore  
+2026-12-13T06:34:03  triage_restore  
+2026-12-13T06:34:03  triage          
+2026-12-13T06:35:12  auto_learn_cyc  
+2026-12-13T06:37:20  auto_learn_cyc  
+2026-12-13T06:37:23  triage_restore  
+2026-12-13T06:37:23  triage          
+2026-12-13T06:39:30  auto_learn_cyc  
+2026-12-13T06:41:37  auto_learn_cyc  
+2026-12-13T06:41:39  triage_restore  
+2026-12-13T06:41:39  triage          
+2026-12-13T06:43:46  auto_learn_cyc  
+2026-12-13T09:22:29  parallel_learn  
 ```
 
 ## Architecture de l'agent
