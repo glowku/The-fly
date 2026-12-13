@@ -9814,3 +9814,7 @@
 {"ts": "2026-12-13T03:09:07.023236+00:00", "type": "branch", "title": "Insect", "children_discovered": 0, "skill": "entomologie"}
 {"ts": "2026-12-13T04:55:40.531071+00:00", "type": "densify_edges", "added": 15, "orphans_before": 1, "edges_after": 329}
 {"ts": "2026-12-13T04:55:40.533336+00:00", "type": "inject_skill_nodes", "nodes": 5, "edges": 73}
+{"ts": "2026-12-13T05:56:00.170337+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-13T05:56:00.212543+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-13T05:56:00.257888+00:00", "type": "triage", "moved_to_quarantine": 5, "deduped": 0, "active_nodes": 192, "active_edges": 314, "archived_edges": 88, "frontier": 25, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [{"title": "skill:ecologie", "reason": "low_rel=0.0"}, {"title": "skill:comportement", "reason": "low_rel=0.0"}, {"title": "skill:representation", "reason": "low_rel=0.0"}, {"title": "skill:raisonnement", "reason": "low_rel=0.0"}, {"title": "skill:securite_defensive", "reason": "low_rel=0.0"}], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
+{"ts": "2026-12-13T05:56:06.797397+00:00", "type": "auto_learn_cycle", "cycle": 1, "actions": [{"wiki_learn": false}]}
