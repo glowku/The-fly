@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-13 15:37:50 UTC
+**Dernière mise à jour** : 2026-12-14 06:06:54 UTC
 
 ## Objectif de l'agent
 
@@ -24,7 +24,7 @@ Formule d'optimisation : `coverage_factor × average_quality`
 | Profondeur max | 10 |
 | Score qualité moyen | **9.75/10** |
 | Score objectif (coverage × quality) | **37.434** |
-| Actions dernières 24 h | 34 |
+| Actions dernières 24 h | 46 |
 
 ## Répartition de la qualité
 
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-13T05:56:00  triage          
-2026-12-13T05:56:06  auto_learn_cyc  
-2026-12-13T06:34:03  triage_restore  
-2026-12-13T06:34:03  triage_restore  
-2026-12-13T06:34:03  triage          
-2026-12-13T06:35:12  auto_learn_cyc  
-2026-12-13T06:37:20  auto_learn_cyc  
-2026-12-13T06:37:23  triage_restore  
-2026-12-13T06:37:23  triage          
-2026-12-13T06:39:30  auto_learn_cyc  
-2026-12-13T06:41:37  auto_learn_cyc  
-2026-12-13T06:41:39  triage_restore  
-2026-12-13T06:41:39  triage          
-2026-12-13T06:43:46  auto_learn_cyc  
-2026-12-13T09:22:29  parallel_learn  
+2026-12-13T22:19:30  densify_edges   
+2026-12-13T22:19:30  inject_skill_n  
+2026-12-14T00:00:28  triage_restore  
+2026-12-14T00:00:28  triage_restore  
+2026-12-14T00:00:28  triage          
+2026-12-14T00:02:03  auto_learn_cyc  
+2026-12-14T00:04:53  auto_learn_cyc  
+2026-12-14T00:04:55  triage_restore  
+2026-12-14T00:04:55  triage          
+2026-12-14T00:07:05  auto_learn_cyc  
+2026-12-14T00:09:09  auto_learn_cyc  
+2026-12-14T00:09:11  triage_restore  
+2026-12-14T00:09:11  triage          
+2026-12-14T00:11:15  auto_learn_cyc  
+2026-12-14T01:28:55  parallel_learn  
 ```
 
 ## Architecture de l'agent
