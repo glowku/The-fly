@@ -1275,11 +1275,11 @@
     },
     "Insect": {
       "depth": 3,
-      "created_at": "2026-12-16T13:24:14.226112+00:00",
+      "created_at": "2026-12-16T21:52:41.309636+00:00",
       "sources": [
         "https://en.wikipedia.org/wiki/Insect"
       ],
-      "updated_at": "2026-12-16T13:24:14.226126+00:00"
+      "updated_at": "2026-12-16T21:52:41.309647+00:00"
     },
     "Template-Based Graph Clustering": {
       "depth": 2,
@@ -3564,6 +3564,14 @@
       "to": "Data validation",
       "kind": "skill_link",
       "skill": "securite_defensive"
+    },
+    {
+      "from": "Insect",
+      "to": "Apterygota"
+    },
+    {
+      "from": "Insect",
+      "to": "Abdomen (insect anatomy)"
     }
   ],
   "frontier": [
