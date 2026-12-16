@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-15 04:34:11 UTC
+**Dernière mise à jour** : 2026-12-16 01:57:52 UTC
 
 ## Objectif de l'agent
 
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-14T14:43:49  triage_restore  
-2026-12-14T14:43:49  triage_restore  
-2026-12-14T14:43:49  triage          
-2026-12-14T14:44:56  auto_learn_cyc  
-2026-12-14T14:47:03  auto_learn_cyc  
-2026-12-14T14:47:05  triage_restore  
-2026-12-14T14:47:05  triage          
-2026-12-14T14:49:10  auto_learn_cyc  
-2026-12-14T14:51:15  auto_learn_cyc  
-2026-12-14T14:51:17  triage_restore  
-2026-12-14T14:51:17  triage          
-2026-12-14T14:53:22  auto_learn_cyc  
-2026-12-14T14:56:35  densify_edges   
-2026-12-14T14:56:35  inject_skill_n  
-2026-12-14T16:37:26  parallel_learn  
+2026-12-15T12:56:44  triage_restore  
+2026-12-15T12:56:44  triage_restore  
+2026-12-15T12:56:44  triage          
+2026-12-15T12:57:53  auto_learn_cyc  
+2026-12-15T13:00:04  auto_learn_cyc  
+2026-12-15T13:00:06  triage_restore  
+2026-12-15T13:00:06  triage          
+2026-12-15T13:02:14  auto_learn_cyc  
+2026-12-15T13:04:22  auto_learn_cyc  
+2026-12-15T13:04:24  triage_restore  
+2026-12-15T13:04:24  triage          
+2026-12-15T13:06:31  auto_learn_cyc  
+2026-12-15T13:35:33  parallel_learn  
+2026-12-15T14:27:33  densify_edges   
+2026-12-15T14:27:33  inject_skill_n  
 ```
 
 ## Architecture de l'agent
