@@ -1,18 +1,20 @@
 # Insect
 
-Insects are invertebrates of the class Insecta. They are the largest group within the arthropod phylum. Insects have an exoskeleton, a three-part body, three pairs of jointed legs, compound eyes, and a pair of antennae. Insects are the most diverse group of animals, with more than a million described species; they represent more than half of all animal species.
+Les insectes sont les invertébrés appartenant à la classe Insecta, la plus étendue du phylum Arthropoda. Ils se caractérisent par un exosquelette, un corps tripartite (tête, thorax, abdomen), trois paires de pattes articulées, des yeux composés et une paire d’antenne. Avec plus d’un million d’espèces décrites, ils représentent la moitié des espèces animales connues, faisant d’eux le groupe le plus diversifié de la planète.
 
-## Contexte
+## Morphologie et anatomie
 
-Ce concept a été intégré automatiquement dans le graphe de connaissance à partir de sources encyclopédiques publiques. Il s'inscrit dans le réseau de notions reliées au sujet racine exploré par l'agent.
+La structure corporelle des insectes se compose de trois sections distinctes. La tête porte les organes sensoriels, notamment les yeux composés qui offrent une vision panoramique, et les antennes qui servent de récepteurs tactiles et olfactifs. Le thorax, la partie centrale, est relié aux trois paires de pattes et, chez la plupart des espèces volantes, aux ailes. L’abdomen abrite les organes digestifs, reproducteurs et excréteurs. L’exosquelette, composé de chitine, protège l’organisme tout en fournissant un support structurel. Cette configuration permet une grande variété de modes de vie, allant de la vie aquatique à la vie terrestre, et favorise l’adaptation à des environnements divers.
 
-## Points clés
+## Diversité et distribution
 
-Les éléments factuels proviennent du résumé source. L'article pourra être enrichi lors d'un cycle de réparation si de nouvelles informations pertinentes apparaissent dans le graphe.
+Les insectes sont répartis sur tous les continents, à l’exception de l’Antarctique, et occupent une multitude d’habitats, des forêts tropicales aux déserts arides. Leur nombre d’espèces dépasse un million, ce qui constitue plus de la moitié de l’ensemble des espèces animales. Cette diversité est le résultat d’une évolution rapide et d’une capacité d’adaptation remarquable, notamment grâce à des mécanismes d’anti-predation et à des stratégies de reproduction efficaces. Les insectes jouent un rôle crucial dans les écosystèmes, notamment en tant que pollinisateurs, décomposeurs et sources de nourriture pour d’autres animaux.
 
 ## Voir aussi
 
-[[Insect]]
-[[Fly]]
-[[Insect]]
-[[Diptera]]
+* [[Insect flight]]
+* [[Anti-predator adaptation]]
+* [[Basal (phylogenetics)]]
+* [[Alderfly]]
+* [[Windhover]]
+* [[Bird flight]]
