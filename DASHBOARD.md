@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-17 12:30:08 UTC
+**Dernière mise à jour** : 2026-12-17 18:50:42 UTC
 
 ## Objectif de l'agent
 
@@ -24,7 +24,7 @@ Formule d'optimisation : `coverage_factor × average_quality`
 | Profondeur max | 10 |
 | Score qualité moyen | **9.75/10** |
 | Score objectif (coverage × quality) | **37.434** |
-| Actions dernières 24 h | 97 |
+| Actions dernières 24 h | 111 |
 
 ## Répartition de la qualité
 
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-17T06:40:05  densify_edges   
-2026-12-17T06:40:05  inject_skill_n  
-2026-12-17T07:55:58  parallel_learn  
-2026-12-17T08:44:08  triage_restore  
-2026-12-17T08:44:08  triage_restore  
-2026-12-17T08:44:08  triage          
-2026-12-17T08:45:18  auto_learn_cyc  
-2026-12-17T08:47:28  auto_learn_cyc  
-2026-12-17T08:47:30  triage_restore  
-2026-12-17T08:47:30  triage          
-2026-12-17T08:49:37  auto_learn_cyc  
-2026-12-17T08:51:44  auto_learn_cyc  
-2026-12-17T08:51:46  triage_restore  
-2026-12-17T08:51:46  triage          
-2026-12-17T08:53:53  auto_learn_cyc  
+2026-12-17T15:39:43  plan            Insects
+2026-12-17T15:39:45  skill_reinforc  
+2026-12-17T15:39:48  expand          Insect score=10.0
+2026-12-17T16:48:42  triage_restore  
+2026-12-17T16:48:42  triage_restore  
+2026-12-17T16:48:43  triage          
+2026-12-17T16:49:49  auto_learn_cyc  
+2026-12-17T16:51:54  auto_learn_cyc  
+2026-12-17T16:51:56  triage_restore  
+2026-12-17T16:51:56  triage          
+2026-12-17T16:54:03  auto_learn_cyc  
+2026-12-17T16:56:07  auto_learn_cyc  
+2026-12-17T16:56:09  triage_restore  
+2026-12-17T16:56:09  triage          
+2026-12-17T16:58:13  auto_learn_cyc  
 ```
 
 ## Architecture de l'agent
