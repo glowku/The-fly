@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-18 18:39:56 UTC
+**Dernière mise à jour** : 2026-12-18 23:23:05 UTC
 
 ## Objectif de l'agent
 
@@ -10,21 +10,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 
 | Objectif | Cible | Actuel |
 |----------|-------|--------|
-| Score global | maximiser | **37.434** |
-| Concepts traités | 200 | **192** |
+| Score global | maximiser | **38.409** |
+| Concepts traités | 200 | **197** |
 | Qualité moyenne | ≥ 7.5 | **9.75/10** |
 
 ## Métriques actuelles
 
 | Métrique | Valeur |
 |----------|--------|
-| Concepts traités (nœuds) | **192** |
-| Arêtes du graphe | 315 |
+| Concepts traités (nœuds) | **197** |
+| Arêtes du graphe | 403 |
 | Frontière (à explorer) | 25 |
 | Profondeur max | 10 |
 | Score qualité moyen | **9.75/10** |
-| Score objectif (coverage × quality) | **37.434** |
-| Actions dernières 24 h | 130 |
+| Score objectif (coverage × quality) | **38.409** |
+| Actions dernières 24 h | 132 |
 
 ## Répartition de la qualité
 
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-18T16:28:03  auto_learn_cyc  
-2026-12-18T16:30:08  auto_learn_cyc  
-2026-12-18T16:30:10  triage_restore  
-2026-12-18T16:30:10  triage          
-2026-12-18T16:32:15  auto_learn_cyc  
-2026-12-18T16:34:19  auto_learn_cyc  
-2026-12-18T16:34:21  triage_restore  
-2026-12-18T16:34:21  triage          
-2026-12-18T16:36:25  auto_learn_cyc  
-2026-12-18T16:38:22  plan            Noise-induced stability of insect swarms
-2026-12-18T16:38:28  skip            Noise-induced stability of insect swarms
-2026-12-18T17:40:37  triage_restore  
-2026-12-18T17:40:37  triage_restore  
-2026-12-18T17:40:37  triage          
-2026-12-18T17:40:46  auto_learn_cyc  
+2026-12-18T20:47:52  triage          
+2026-12-18T20:49:58  auto_learn_cyc  
+2026-12-18T20:52:04  auto_learn_cyc  
+2026-12-18T20:52:06  triage_restore  
+2026-12-18T20:52:06  triage          
+2026-12-18T20:54:12  auto_learn_cyc  
+2026-12-18T20:57:18  plan            Noise-induced stability of insect swarms
+2026-12-18T20:57:22  skill_reinforc  
+2026-12-18T20:57:22  branch          Insect
+2026-12-18T21:53:44  triage_restore  
+2026-12-18T21:53:44  triage_restore  
+2026-12-18T21:53:45  triage          
+2026-12-18T21:53:51  auto_learn_cyc  
+2026-12-18T22:27:42  densify_edges   
+2026-12-18T22:27:42  inject_skill_n  
 ```
 
 ## Architecture de l'agent
