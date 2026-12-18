@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-18 04:13:07 UTC
+**Dernière mise à jour** : 2026-12-18 12:05:02 UTC
 
 ## Objectif de l'agent
 
@@ -24,7 +24,7 @@ Formule d'optimisation : `coverage_factor × average_quality`
 | Profondeur max | 10 |
 | Score qualité moyen | **9.75/10** |
 | Score objectif (coverage × quality) | **37.434** |
-| Actions dernières 24 h | 125 |
+| Actions dernières 24 h | 131 |
 
 ## Répartition de la qualité
 
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-18T00:29:36  triage          
-2026-12-18T00:29:46  auto_learn_cyc  
-2026-12-18T01:05:37  parallel_learn  
-2026-12-18T01:39:07  triage_restore  
-2026-12-18T01:39:07  triage_restore  
-2026-12-18T01:39:07  triage          
-2026-12-18T01:40:33  auto_learn_cyc  
-2026-12-18T01:43:08  auto_learn_cyc  
-2026-12-18T01:43:44  triage_restore  
-2026-12-18T01:43:44  triage          
-2026-12-18T01:46:20  auto_learn_cyc  
-2026-12-18T01:48:26  auto_learn_cyc  
-2026-12-18T01:48:28  triage_restore  
-2026-12-18T01:48:28  triage          
-2026-12-18T01:50:33  auto_learn_cyc  
+2026-12-18T08:42:29  auto_learn_cyc  
+2026-12-18T08:42:31  triage_restore  
+2026-12-18T08:42:31  triage          
+2026-12-18T08:44:40  auto_learn_cyc  
+2026-12-18T08:46:48  auto_learn_cyc  
+2026-12-18T08:46:50  triage_restore  
+2026-12-18T08:46:50  triage          
+2026-12-18T08:48:59  auto_learn_cyc  
+2026-12-18T09:28:22  triage_restore  
+2026-12-18T09:28:22  triage_restore  
+2026-12-18T09:28:22  triage          
+2026-12-18T09:28:25  auto_learn_cyc  
+2026-12-18T10:44:00  plan            Noise-induced stability of insect swarms
+2026-12-18T10:44:03  skill_reinforc  
+2026-12-18T10:44:03  branch          Insect
 ```
 
 ## Architecture de l'agent
