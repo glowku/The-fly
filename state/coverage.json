@@ -1275,11 +1275,11 @@
     },
     "Insect": {
       "depth": 3,
-      "created_at": "2026-12-17T15:39:45.401578+00:00",
+      "created_at": "2026-12-19T23:18:03.334809+00:00",
       "sources": [
         "https://en.wikipedia.org/wiki/Insect"
       ],
-      "updated_at": "2026-12-17T15:39:45.401590+00:00"
+      "updated_at": "2026-12-19T23:18:03.334816+00:00"
     },
     "Figure drawing": {
       "depth": 3,
@@ -3832,6 +3832,22 @@
       "to": "Data validation",
       "kind": "skill_link",
       "skill": "securite_defensive"
+    },
+    {
+      "from": "Insect",
+      "to": "Abdomen (insect anatomy)"
+    },
+    {
+      "from": "Insect",
+      "to": "Antenna (biology)"
+    },
+    {
+      "from": "Insect",
+      "to": "Aerodynamic lift"
+    },
+    {
+      "from": "Insect",
+      "to": "Aquatic insects"
     }
   ],
   "frontier": [
