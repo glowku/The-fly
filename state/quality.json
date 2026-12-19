@@ -7932,5 +7932,25 @@
       "has_h1": true
     },
     "updated_at": "2026-12-11T01:22:02.336884+00:00"
+  },
+  "Figure drawing": {
+    "score": 10.0,
+    "metrics": {
+      "words": 403,
+      "sections": 4,
+      "links": 6,
+      "link_list": [
+        "Windhover",
+        "Blind contour drawing",
+        "SecuCode Intrinsic PUF Entangled Secure Wireless Code Dissemination for Computat",
+        "Insect",
+        "Insect flight",
+        "Noise-induced stability of insect swarms"
+      ],
+      "diversity": 0.769,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-19T00:58:15.311991+00:00"
   }
 }
