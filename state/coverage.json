@@ -3242,6 +3242,38 @@
     {
       "from": "Aerolíneas Argentinas Flight 342",
       "to": "Aeroflot Flight 498"
+    },
+    {
+      "from": "Thorax (arthropod anatomy)",
+      "to": "Chemical communication in insects"
+    },
+    {
+      "from": "Thorax (arthropod anatomy)",
+      "to": "Chemical defense in insects"
+    },
+    {
+      "from": "Thorax (arthropod anatomy)",
+      "to": "Human interactions with insects"
+    },
+    {
+      "from": "Thorax (arthropod anatomy)",
+      "to": "Cephalothorax"
+    },
+    {
+      "from": "Thorax (arthropod anatomy)",
+      "to": "Evolution of insects"
+    },
+    {
+      "from": "Thorax (arthropod anatomy)",
+      "to": "Insect"
+    },
+    {
+      "from": "Thorax (arthropod anatomy)",
+      "to": "Cervix (insect anatomy)"
+    },
+    {
+      "from": "Thorax (arthropod anatomy)",
+      "to": "Glossary of entomology terms"
     }
   ],
   "frontier": [
@@ -3269,7 +3301,9 @@
     "Arthropod cuticle",
     "Aerodynamic lift",
     "Aer Lingus Flight 164",
-    "AIRES Flight 585"
+    "AIRES Flight 585",
+    "Human interactions with insects",
+    "Glossary of entomology terms"
   ],
   "max_depth": 10
 }
