@@ -7991,5 +7991,25 @@
       "has_h1": true
     },
     "updated_at": "2026-12-19T08:25:25.385187+00:00"
+  },
+  "Aloha IslandAir Flight 1712": {
+    "score": 10.0,
+    "metrics": {
+      "words": 364,
+      "sections": 4,
+      "links": 6,
+      "link_list": [
+        "Insect flight",
+        "Noise-induced stability of insect swarms",
+        "Figure drawing",
+        "Windhover",
+        "Air Ontario Flight 1363",
+        "Flight dispatcher"
+      ],
+      "diversity": 0.74,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-19T08:29:50.855502+00:00"
   }
 }
