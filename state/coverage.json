@@ -1321,6 +1321,14 @@
       ],
       "updated_at": "2026-12-19T11:47:37.424857+00:00"
     },
+    "Aeroméxico Flight 498": {
+      "depth": 5,
+      "created_at": "2026-12-19T11:49:14.782043+00:00",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aerom%C3%A9xico_Flight_498"
+      ],
+      "updated_at": "2026-12-19T11:49:14.782049+00:00"
+    },
     "Template-Based Graph Clustering": {
       "depth": 2,
       "created_at": "2026-11-09T09:35:10.898704+00:00",
@@ -1570,14 +1578,6 @@
       "kind": "skill",
       "skill": "recherche_image",
       "level": 10.0
-    },
-    "Aeroméxico Flight 498": {
-      "depth": 5,
-      "created_at": "2026-12-19T11:49:14.782043+00:00",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Aerom%C3%A9xico_Flight_498"
-      ],
-      "updated_at": "2026-12-19T11:49:14.782049+00:00"
     }
   },
   "edges": [
