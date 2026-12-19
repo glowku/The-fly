@@ -10371,3 +10371,6 @@
 {"ts": "2026-12-19T14:38:48.105342+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Aeroflot Flight 3603"}
 {"ts": "2026-12-19T14:38:49.954874+00:00", "type": "auto_learn_expand", "title": "Aeroflot Flight 3603", "skill": "entomologie", "score": 10.0, "objective": 39.013}
 {"ts": "2026-12-19T14:38:49.955910+00:00", "type": "auto_learn_cycle", "cycle": 5, "actions": [{"wiki_learn": true}]}
+{"ts": "2026-12-19T16:39:36.301608+00:00", "type": "plan", "title": "Black fly", "action": "branch", "priority": 162.0, "reason": "leaf_no_children", "skill": "entomologie", "relevance": 1.0}
+{"ts": "2026-12-19T16:39:36.782817+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Black fly"}
+{"ts": "2026-12-19T16:39:36.782869+00:00", "type": "branch", "title": "Black fly", "children_discovered": 0, "skill": "entomologie"}
