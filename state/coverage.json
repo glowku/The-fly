@@ -1297,6 +1297,14 @@
       ],
       "updated_at": "2026-12-19T07:15:02.753806+00:00"
     },
+    "Air Ontario Flight 1363": {
+      "depth": 4,
+      "created_at": "2026-12-19T08:25:25.386383+00:00",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Air_Ontario_Flight_1363"
+      ],
+      "updated_at": "2026-12-19T08:25:25.386392+00:00"
+    },
     "Template-Based Graph Clustering": {
       "depth": 2,
       "created_at": "2026-11-09T09:35:10.898704+00:00",
@@ -1538,14 +1546,6 @@
       "kind": "skill",
       "skill": "recherche_image",
       "level": 10.0
-    },
-    "Air Ontario Flight 1363": {
-      "depth": 4,
-      "created_at": "2026-12-19T08:25:25.386383+00:00",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Air_Ontario_Flight_1363"
-      ],
-      "updated_at": "2026-12-19T08:25:25.386392+00:00"
     }
   },
   "edges": [
