@@ -6688,18 +6688,6 @@
   "edges": [
     {
       "from": "skill:ecologie",
-      "to": "Insects in ethics",
-      "kind": "skill_link",
-      "skill": "ecologie"
-    },
-    {
-      "from": "skill:ecologie",
-      "to": "Damselfly",
-      "kind": "skill_link",
-      "skill": "ecologie"
-    },
-    {
-      "from": "skill:ecologie",
       "to": "Dragonfly",
       "kind": "skill_link",
       "skill": "ecologie"
@@ -18005,8 +17993,16 @@
     {
       "from": "AVAir Flight 3378",
       "to": "AIRES Flight 585"
+    },
+    {
+      "from": "Thorax (arthropod anatomy)",
+      "to": "Human interactions with insects"
+    },
+    {
+      "from": "Thorax (arthropod anatomy)",
+      "to": "Glossary of entomology terms"
     }
   ],
   "dedup_map": {},
-  "updated_at": "2026-12-19T18:50:41.877479+00:00"
+  "updated_at": "2026-12-19T21:03:14.839640+00:00"
 }
