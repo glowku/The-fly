@@ -1,24 +1,19 @@
 # Insect
 
-Les insectes sont des invertébrés appartenant à la classe **Insecta**. Ils constituent le groupe le plus étendu du phylum Arthropoda. Leur morphologie se caractérise par un exosquelette, un corps segmenté en trois parties (tête, thorax, abdomen), trois paires de pattes articulées, des yeux composés et une paire d’antenne. Avec plus d’un million d’espèces décrites, ils représentent plus de la moitié de toutes les espèces animales.
+Les insectes sont les invertébrés de la classe Insecta, représentant le groupe le plus vaste du phylum Arthropoda. Ils se caractérisent par un exosquelette, un corps tripartite (tête, thorax, abdomen), trois paires de pattes articulées, des yeux composés et une paire d’antenne. Avec plus d’un million d’espèces décrites, ils constituent plus de la moitié de toutes les espèces animales connues.
 
 ## Morphologie et anatomie
 
-Le corps d’un insecte est divisé en trois sections distinctes. La tête porte les organes sensoriels, notamment les yeux composés qui offrent une vision panoramique, et les antennes, instruments de perception chimique et tactile. Le thorax, qui supporte les trois paires de pattes, est souvent la partie la plus développée, surtout chez les espèces volantes. L’abdomen abrite les organes digestifs, reproducteurs et, chez les femelles, les ovaires. L’exosquelette, composé de chitine, protège l’insecte tout en permettant un développement sans perte de masse.
+L’exosquelette des insectes, composé de chitine, offre protection et soutien, tout en limitant la perte d’eau. Le corps est divisé en trois parties distinctes : la tête, qui abrite les organes sensoriels et la bouche ; le thorax, sur lequel reposent les pattes et, dans la plupart des cas, les ailes ; et l’abdomen, contenant les systèmes digestif, reproducteur et respiratoire. Les pattes articulées permettent une grande variété de mouvements, tandis que les yeux composés offrent une vision panoramique. Les antennes, souvent très sensibles, servent à détecter les vibrations, les odeurs et les changements de température.
 
-## Diversité et répartition
+## Diversité et distribution
 
-Les insectes sont le groupe d’arthropodes le plus diversifié, avec plus d’un million d’espèces validées. Cette diversité se manifeste dans une large gamme d’habitats, allant des forêts tropicales aux déserts, en passant par les milieux aquatiques et urbains. Ils occupent un rôle central dans les écosystèmes, agissant comme pollinisateurs, décomposeurs, et sources de nourriture pour de nombreux prédateurs. La classification phylogénétique révèle que les insectes partagent des ancêtres communs, mais ont évolué de façon très divergente, donnant naissance à des adaptations uniques.
+Les insectes se répartissent dans presque tous les habitats terrestres et aquatiques, des forêts tropicales aux déserts arides, en passant par les zones humides et les milieux marins. Leur diversité est illustrée par des groupes aussi variés que les coléoptères, les lépidoptères, les hyménoptères et les orthoptères. Cette variété est le résultat d’une évolution rapide et d’une capacité d’adaptation remarquable, qui ont permis à plus d’un million d’espèces de se spécialiser dans des niches écologiques très différentes.
 
-## Rôle écologique et interactions
+## Adaptations et écologie
 
-Les insectes jouent un rôle crucial dans les chaînes alimentaires et les cycles biogéochimiques. Leur capacité à polliniser les plantes, à décomposer la matière organique et à servir de nourriture à d’autres animaux souligne leur importance écologique. De plus, leurs adaptations anti‑prédateurs, telles que la mimétisme ou la fuite rapide, illustrent la complexité des interactions entre espèces.
+Les insectes ont développé de nombreuses adaptations pour survivre et prospérer. Le vol, par exemple, est un moyen efficace de déplacement, d’évasion et de recherche de nourriture, comme le montre le phénomène de [[Insect flight]] et les stratégies de [[Windhover]] comparées à celles des oiseaux. Les stratégies anti-predation, telles que la mimétisme, la camouflage ou la production de substances chimiques, sont courantes parmi les insectes. Certains groupes, comme les [[Alderfly]], illustrent la diversité morphologique et fonctionnelle qui caractérise ce phylum.
 
 ## Voir aussi
 
-- [[Insect flight]]
-- [[Anti‑predator adaptation]]
-- [[Basal (phylogenetics)]]
-- [[Bird flight]]
-- [[Fruit Flyer]]
-- [[Hover (EP)]]
+[[Insect flight]] [[Windhover]] [[Bird flight]] [[Anti-predator adaptation]] [[Alderfly]] [[Basal (phylogenetics)]]
