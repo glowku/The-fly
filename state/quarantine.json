@@ -6688,12 +6688,6 @@
   "edges": [
     {
       "from": "skill:ecologie",
-      "to": "Black fly",
-      "kind": "skill_link",
-      "skill": "ecologie"
-    },
-    {
-      "from": "skill:ecologie",
       "to": "Insects in ethics",
       "kind": "skill_link",
       "skill": "ecologie"
@@ -18007,8 +18001,12 @@
     {
       "from": "Noise-induced stability of insect swarms",
       "to": "Aer Lingus Flight 164"
+    },
+    {
+      "from": "AVAir Flight 3378",
+      "to": "AIRES Flight 585"
     }
   ],
   "dedup_map": {},
-  "updated_at": "2026-12-19T16:57:27.874076+00:00"
+  "updated_at": "2026-12-19T18:43:14.256631+00:00"
 }
