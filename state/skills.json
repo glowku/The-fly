@@ -34,9 +34,10 @@
       "Insect",
       "Fruit Flyer",
       "Figure drawing",
-      "Flight dispatcher"
+      "Flight dispatcher",
+      "Air Ontario Flight 1363"
     ],
-    "last_reinforced": "2026-12-19T07:15:02.889708+00:00"
+    "last_reinforced": "2026-12-19T08:25:25.577324+00:00"
   },
   "anatomie_insecte": {
     "level": 10.0,

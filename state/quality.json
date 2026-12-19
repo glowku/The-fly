@@ -7972,5 +7972,24 @@
       "has_h1": true
     },
     "updated_at": "2026-12-19T07:15:02.752139+00:00"
+  },
+  "Air Ontario Flight 1363": {
+    "score": 10.0,
+    "metrics": {
+      "words": 375,
+      "sections": 4,
+      "links": 5,
+      "link_list": [
+        "Fruit Flyer",
+        "Insect",
+        "Insect flight",
+        "Windhover",
+        "Flight dispatcher"
+      ],
+      "diversity": 0.695,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-19T08:25:25.385187+00:00"
   }
 }
