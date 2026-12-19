@@ -43,9 +43,10 @@
       "Arrow Air Flight 1285R",
       "Aeroflot Flight 101/435",
       "Air India Flight 182",
-      "Aeroflot Flight 7841"
+      "Aeroflot Flight 7841",
+      "Aeroflot Flight 3603"
     ],
-    "last_reinforced": "2026-12-19T14:36:33.640588+00:00"
+    "last_reinforced": "2026-12-19T14:38:48.104891+00:00"
   },
   "anatomie_insecte": {
     "level": 10.0,

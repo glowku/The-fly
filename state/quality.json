@@ -8142,5 +8142,25 @@
       "has_h1": true
     },
     "updated_at": "2026-12-19T14:36:33.552417+00:00"
+  },
+  "Aeroflot Flight 3603": {
+    "score": 10.0,
+    "metrics": {
+      "words": 250,
+      "sections": 3,
+      "links": 6,
+      "link_list": [
+        "Aerolíneas Argentinas Flight 342",
+        "Aeroméxico Flight 498",
+        "Aloha IslandAir Flight 1712",
+        "Aeroflot Flight 101/435",
+        "Aeroflot Flight 7841",
+        "Air India Flight 182"
+      ],
+      "diversity": 0.721,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-19T14:38:48.017782+00:00"
   }
 }
