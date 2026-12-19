@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-19 16:37:06 UTC
+**Dernière mise à jour** : 2026-12-19 20:55:58 UTC
 
 ## Objectif de l'agent
 
@@ -10,27 +10,27 @@ Formule d'optimisation : `coverage_factor × average_quality`
 
 | Objectif | Cible | Actuel |
 |----------|-------|--------|
-| Score global | maximiser | **39.013** |
-| Concepts traités | 200 | **204** |
+| Score global | maximiser | **39.003** |
+| Concepts traités | 200 | **205** |
 | Qualité moyenne | ≥ 7.5 | **9.75/10** |
 
 ## Métriques actuelles
 
 | Métrique | Valeur |
 |----------|--------|
-| Concepts traités (nœuds) | **204** |
-| Arêtes du graphe | 334 |
-| Frontière (à explorer) | 24 |
+| Concepts traités (nœuds) | **205** |
+| Arêtes du graphe | 344 |
+| Frontière (à explorer) | 27 |
 | Profondeur max | 10 |
 | Score qualité moyen | **9.75/10** |
-| Score objectif (coverage × quality) | **39.013** |
-| Actions dernières 24 h | 154 |
+| Score objectif (coverage × quality) | **39.003** |
+| Actions dernières 24 h | 160 |
 
 ## Répartition de la qualité
 
 | Niveau | Nombre d'articles |
 |--------|-------------------|
-| Excellent (≥ 8) | 402 |
+| Excellent (≥ 8) | 403 |
 | Bon (6 – 8) | 9 |
 | Moyen (4 – 6) | 4 |
 | Faible (< 4) | 0 |
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-19T14:32:10  auto_learn_exp  Aeroflot Flight 101/435 score=10.0
-2026-12-19T14:32:10  auto_learn_cyc  
-2026-12-19T14:32:12  triage_restore  
-2026-12-19T14:32:12  triage          
-2026-12-19T14:34:22  skill_reinforc  
-2026-12-19T14:34:23  auto_learn_exp  Air India Flight 182 score=10.0
-2026-12-19T14:34:23  auto_learn_cyc  
-2026-12-19T14:36:33  skill_reinforc  
-2026-12-19T14:36:35  auto_learn_exp  Aeroflot Flight 7841 score=10.0
-2026-12-19T14:36:35  auto_learn_cyc  
-2026-12-19T14:36:37  triage_restore  
-2026-12-19T14:36:37  triage          
-2026-12-19T14:38:48  skill_reinforc  
-2026-12-19T14:38:49  auto_learn_exp  Aeroflot Flight 3603 score=10.0
-2026-12-19T14:38:49  auto_learn_cyc  
+2026-12-19T18:43:14  triage_restore  
+2026-12-19T18:43:14  triage_restore  
+2026-12-19T18:43:14  triage          
+2026-12-19T18:44:20  auto_learn_cyc  
+2026-12-19T18:46:27  auto_learn_cyc  
+2026-12-19T18:46:30  triage_restore  
+2026-12-19T18:46:30  triage          
+2026-12-19T18:48:34  auto_learn_cyc  
+2026-12-19T18:50:40  auto_learn_cyc  
+2026-12-19T18:50:41  triage_restore  
+2026-12-19T18:50:41  triage          
+2026-12-19T18:52:46  auto_learn_cyc  
+2026-12-19T20:03:26  plan            Thorax (arthropod anatomy)
+2026-12-19T20:03:27  skill_reinforc  
+2026-12-19T20:03:27  branch          Thorax (arthropod anatomy)
 ```
 
 ## Architecture de l'agent
