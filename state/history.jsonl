@@ -10322,3 +10322,5 @@
 {"ts": "2026-12-19T08:29:54.846026+00:00", "type": "triage_restore", "restored": 0, "sample": []}
 {"ts": "2026-12-19T08:29:54.883454+00:00", "type": "triage", "moved_to_quarantine": 0, "deduped": 0, "active_nodes": 196, "active_edges": 320, "archived_edges": 0, "frontier": 23, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
 {"ts": "2026-12-19T08:32:08.707445+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "AVAir Flight 3378"}
+{"ts": "2026-12-19T08:32:10.332378+00:00", "type": "auto_learn_expand", "title": "AVAir Flight 3378", "skill": "entomologie", "score": 9.5, "objective": 38.416}
+{"ts": "2026-12-19T08:32:10.333140+00:00", "type": "auto_learn_cycle", "cycle": 5, "actions": [{"wiki_learn": true}]}
