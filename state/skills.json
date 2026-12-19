@@ -41,9 +41,10 @@
       "Aerolíneas Argentinas Flight 342",
       "Aeroméxico Flight 498",
       "Arrow Air Flight 1285R",
-      "Aeroflot Flight 101/435"
+      "Aeroflot Flight 101/435",
+      "Air India Flight 182"
     ],
-    "last_reinforced": "2026-12-19T14:32:08.629243+00:00"
+    "last_reinforced": "2026-12-19T14:34:22.173355+00:00"
   },
   "anatomie_insecte": {
     "level": 10.0,

@@ -1594,6 +1594,14 @@
       "kind": "skill",
       "skill": "recherche_image",
       "level": 10.0
+    },
+    "Air India Flight 182": {
+      "depth": 6,
+      "created_at": "2026-12-19T14:34:22.086449+00:00",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Air_India_Flight_182"
+      ],
+      "updated_at": "2026-12-19T14:34:22.086475+00:00"
     }
   },
   "edges": [
@@ -3190,6 +3198,10 @@
     {
       "from": "Blue-winged Olive flies",
       "to": "Aeroflot Flight 101/435"
+    },
+    {
+      "from": "Blacker's Art of Fly Making",
+      "to": "Air India Flight 182"
     }
   ],
   "frontier": [

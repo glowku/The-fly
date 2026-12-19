@@ -8103,5 +8103,25 @@
       "has_h1": true
     },
     "updated_at": "2026-12-19T14:32:08.539428+00:00"
+  },
+  "Air India Flight 182": {
+    "score": 10.0,
+    "metrics": {
+      "words": 353,
+      "sections": 3,
+      "links": 6,
+      "link_list": [
+        "Template-Based Graph Clustering",
+        "Aeroméxico Flight 498",
+        "Aloha IslandAir Flight 1712",
+        "Air Ontario Flight 1363",
+        "Aeroflot Flight 101/435",
+        "Flight dispatcher"
+      ],
+      "diversity": 0.802,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-19T14:34:22.084933+00:00"
   }
 }
