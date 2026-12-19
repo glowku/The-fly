@@ -8083,5 +8083,25 @@
       "has_h1": true
     },
     "updated_at": "2026-12-19T14:29:53.133557+00:00"
+  },
+  "Aeroflot Flight 101/435": {
+    "score": 10.0,
+    "metrics": {
+      "words": 227,
+      "sections": 3,
+      "links": 6,
+      "link_list": [
+        "Template-Based Graph Clustering",
+        "Insect flight",
+        "Windhover",
+        "Hover (EP)",
+        "Flight dispatcher",
+        "Blind contour drawing"
+      ],
+      "diversity": 0.746,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-19T14:32:08.539428+00:00"
   }
 }

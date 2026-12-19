@@ -1586,6 +1586,14 @@
         "https://en.wikipedia.org/wiki/Arrow_Air_Flight_1285R"
       ],
       "updated_at": "2026-12-19T14:29:53.135024+00:00"
+    },
+    "Aeroflot Flight 101/435": {
+      "depth": 6,
+      "created_at": "2026-12-19T14:32:08.541270+00:00",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aeroflot_Flight_101%2F435"
+      ],
+      "updated_at": "2026-12-19T14:32:08.541277+00:00"
     }
   },
   "edges": [
@@ -3178,6 +3186,10 @@
     {
       "from": "Air Ontario Flight 1363",
       "to": "Arrow Air Flight 1285R"
+    },
+    {
+      "from": "Blue-winged Olive flies",
+      "to": "Aeroflot Flight 101/435"
     }
   ],
   "frontier": [
