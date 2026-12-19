@@ -8066,5 +8066,22 @@
       "has_h1": true
     },
     "updated_at": "2026-12-19T11:49:14.780511+00:00"
+  },
+  "Arrow Air Flight 1285R": {
+    "score": 9.5,
+    "metrics": {
+      "words": 382,
+      "sections": 4,
+      "links": 3,
+      "link_list": [
+        "Aeroméxico Flight 498",
+        "Aloha IslandAir Flight 1712",
+        "Air Ontario Flight 1363"
+      ],
+      "diversity": 0.684,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-19T14:29:53.133557+00:00"
   }
 }
