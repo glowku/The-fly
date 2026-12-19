@@ -1305,6 +1305,14 @@
       ],
       "updated_at": "2026-12-19T08:25:25.386392+00:00"
     },
+    "Aloha IslandAir Flight 1712": {
+      "depth": 4,
+      "created_at": "2026-12-19T08:29:50.856632+00:00",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aloha_IslandAir_Flight_1712"
+      ],
+      "updated_at": "2026-12-19T08:29:50.856640+00:00"
+    },
     "Template-Based Graph Clustering": {
       "depth": 2,
       "created_at": "2026-11-09T09:35:10.898704+00:00",
@@ -1546,14 +1554,6 @@
       "kind": "skill",
       "skill": "recherche_image",
       "level": 10.0
-    },
-    "Aloha IslandAir Flight 1712": {
-      "depth": 4,
-      "created_at": "2026-12-19T08:29:50.856632+00:00",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Aloha_IslandAir_Flight_1712"
-      ],
-      "updated_at": "2026-12-19T08:29:50.856640+00:00"
     }
   },
   "edges": [
