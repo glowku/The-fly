@@ -10324,3 +10324,6 @@
 {"ts": "2026-12-19T08:32:08.707445+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "AVAir Flight 3378"}
 {"ts": "2026-12-19T08:32:10.332378+00:00", "type": "auto_learn_expand", "title": "AVAir Flight 3378", "skill": "entomologie", "score": 9.5, "objective": 38.416}
 {"ts": "2026-12-19T08:32:10.333140+00:00", "type": "auto_learn_cycle", "cycle": 5, "actions": [{"wiki_learn": true}]}
+{"ts": "2026-12-19T11:37:53.344194+00:00", "type": "plan", "title": "Fruit Flyer", "action": "branch", "priority": 165.0, "reason": "leaf_no_children", "skill": "entomologie", "relevance": 1.0}
+{"ts": "2026-12-19T11:37:53.721720+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Fruit Flyer"}
+{"ts": "2026-12-19T11:37:53.721782+00:00", "type": "branch", "title": "Fruit Flyer", "children_discovered": 0, "skill": "entomologie"}
