@@ -7952,5 +7952,25 @@
       "has_h1": true
     },
     "updated_at": "2026-12-19T00:58:15.311991+00:00"
+  },
+  "Flight dispatcher": {
+    "score": 10.0,
+    "metrics": {
+      "words": 433,
+      "sections": 5,
+      "links": 6,
+      "link_list": [
+        "Windhover",
+        "Bird flight",
+        "Template-Based Graph Clustering",
+        "Insect",
+        "Insect flight",
+        "Anti-predator adaptation"
+      ],
+      "diversity": 0.714,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-19T07:15:02.752139+00:00"
   }
 }
