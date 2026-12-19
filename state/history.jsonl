@@ -10391,3 +10391,4 @@
 {"ts": "2026-12-19T16:57:27.836060+00:00", "type": "triage_restore", "restored": 0, "sample": []}
 {"ts": "2026-12-19T16:57:27.884344+00:00", "type": "triage", "moved_to_quarantine": 0, "deduped": 0, "active_nodes": 205, "active_edges": 336, "archived_edges": 0, "frontier": 24, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
 {"ts": "2026-12-19T16:57:31.896550+00:00", "type": "auto_learn_cycle", "cycle": 1, "actions": [{"wiki_learn": false}]}
+{"ts": "2026-12-19T17:59:12.947421+00:00", "type": "parallel_learn", "skill": "entomologie", "learned": 0, "titles": [], "workers": 4, "cpu": 4, "frontier_added": 1, "parent": "AVAir Flight 3378", "recent": ["Aeroflot Flight 498", "Aeroflot Flight 3603", "Aeroflot Flight 7841", "Air India Flight 182", "Aeroflot Flight 101/435", "Arrow Air Flight 1285R", "Aeroméxico Flight 498", "Aerolíneas Argentinas Flight 342"]}

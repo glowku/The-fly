@@ -3242,6 +3242,10 @@
     {
       "from": "Aerolíneas Argentinas Flight 342",
       "to": "Aeroflot Flight 498"
+    },
+    {
+      "from": "AVAir Flight 3378",
+      "to": "AIRES Flight 585"
     }
   ],
   "frontier": [
@@ -3268,7 +3272,8 @@
     "Thorax (insect anatomy)",
     "Arthropod cuticle",
     "Aerodynamic lift",
-    "Aer Lingus Flight 164"
+    "Aer Lingus Flight 164",
+    "AIRES Flight 585"
   ],
   "max_depth": 10
 }
