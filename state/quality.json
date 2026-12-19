@@ -8011,5 +8011,22 @@
       "has_h1": true
     },
     "updated_at": "2026-12-19T08:29:50.855502+00:00"
+  },
+  "AVAir Flight 3378": {
+    "score": 9.5,
+    "metrics": {
+      "words": 327,
+      "sections": 4,
+      "links": 3,
+      "link_list": [
+        "Air Ontario Flight 1363",
+        "Flight dispatcher",
+        "Aloha IslandAir Flight 1712"
+      ],
+      "diversity": 0.73,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-19T08:32:08.516936+00:00"
   }
 }
