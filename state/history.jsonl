@@ -10407,3 +10407,4 @@
 {"ts": "2026-12-19T20:03:26.632164+00:00", "type": "plan", "title": "Thorax (arthropod anatomy)", "action": "branch", "priority": 146.0, "reason": "leaf_no_children", "skill": "entomologie", "relevance": 1.0}
 {"ts": "2026-12-19T20:03:27.140160+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Thorax (arthropod anatomy)"}
 {"ts": "2026-12-19T20:03:27.140214+00:00", "type": "branch", "title": "Thorax (arthropod anatomy)", "children_discovered": 2, "skill": "entomologie"}
+{"ts": "2026-12-19T20:57:31.159241+00:00", "type": "parallel_learn", "skill": "entomologie", "learned": 0, "workers": 4, "parent": "AVAir Flight 3378"}
