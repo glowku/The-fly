@@ -10374,3 +10374,6 @@
 {"ts": "2026-12-19T16:39:36.301608+00:00", "type": "plan", "title": "Black fly", "action": "branch", "priority": 162.0, "reason": "leaf_no_children", "skill": "entomologie", "relevance": 1.0}
 {"ts": "2026-12-19T16:39:36.782817+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Black fly"}
 {"ts": "2026-12-19T16:39:36.782869+00:00", "type": "branch", "title": "Black fly", "children_discovered": 0, "skill": "entomologie"}
+{"ts": "2026-12-19T16:48:53.603989+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-19T16:48:53.639318+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-19T16:48:53.690780+00:00", "type": "triage", "moved_to_quarantine": 0, "deduped": 0, "active_nodes": 204, "active_edges": 335, "archived_edges": 0, "frontier": 24, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
