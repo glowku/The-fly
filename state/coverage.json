@@ -1329,6 +1329,14 @@
       ],
       "updated_at": "2026-11-14T20:53:23.656346+00:00"
     },
+    "AVAir Flight 3378": {
+      "depth": 5,
+      "created_at": "2026-12-19T08:32:08.518116+00:00",
+      "sources": [
+        "https://en.wikipedia.org/wiki/AVAir_Flight_3378"
+      ],
+      "updated_at": "2026-12-19T08:32:08.518124+00:00"
+    },
     "Insect flight": {
       "depth": 2,
       "created_at": "2026-09-16T13:55:50.280207+00:00",
@@ -1554,14 +1562,6 @@
       "kind": "skill",
       "skill": "recherche_image",
       "level": 10.0
-    },
-    "AVAir Flight 3378": {
-      "depth": 5,
-      "created_at": "2026-12-19T08:32:08.518116+00:00",
-      "sources": [
-        "https://en.wikipedia.org/wiki/AVAir_Flight_3378"
-      ],
-      "updated_at": "2026-12-19T08:32:08.518124+00:00"
     }
   },
   "edges": [
