@@ -1337,6 +1337,22 @@
       ],
       "updated_at": "2026-12-19T14:32:08.541277+00:00"
     },
+    "Air India Flight 182": {
+      "depth": 6,
+      "created_at": "2026-12-19T14:34:22.086449+00:00",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Air_India_Flight_182"
+      ],
+      "updated_at": "2026-12-19T14:34:22.086475+00:00"
+    },
+    "Aeroflot Flight 7841": {
+      "depth": 6,
+      "created_at": "2026-12-19T14:36:33.553982+00:00",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aeroflot_Flight_7841"
+      ],
+      "updated_at": "2026-12-19T14:36:33.553988+00:00"
+    },
     "Template-Based Graph Clustering": {
       "depth": 2,
       "created_at": "2026-11-09T09:35:10.898704+00:00",
@@ -1594,22 +1610,6 @@
       "kind": "skill",
       "skill": "recherche_image",
       "level": 10.0
-    },
-    "Air India Flight 182": {
-      "depth": 6,
-      "created_at": "2026-12-19T14:34:22.086449+00:00",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Air_India_Flight_182"
-      ],
-      "updated_at": "2026-12-19T14:34:22.086475+00:00"
-    },
-    "Aeroflot Flight 7841": {
-      "depth": 6,
-      "created_at": "2026-12-19T14:36:33.553982+00:00",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Aeroflot_Flight_7841"
-      ],
-      "updated_at": "2026-12-19T14:36:33.553988+00:00"
     }
   },
   "edges": [
