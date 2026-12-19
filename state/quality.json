@@ -8028,5 +8028,24 @@
       "has_h1": true
     },
     "updated_at": "2026-12-19T08:32:08.516936+00:00"
+  },
+  "Aerolíneas Argentinas Flight 342": {
+    "score": 10.0,
+    "metrics": {
+      "words": 317,
+      "sections": 4,
+      "links": 5,
+      "link_list": [
+        "Air Ontario Flight 1363",
+        "Flight dispatcher",
+        "Aloha IslandAir Flight 1712",
+        "AVAir Flight 3378",
+        "Fruit Flyer"
+      ],
+      "diversity": 0.769,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-19T11:47:37.423435+00:00"
   }
 }

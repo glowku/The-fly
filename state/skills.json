@@ -37,9 +37,10 @@
       "Flight dispatcher",
       "Air Ontario Flight 1363",
       "Aloha IslandAir Flight 1712",
-      "AVAir Flight 3378"
+      "AVAir Flight 3378",
+      "Aerolíneas Argentinas Flight 342"
     ],
-    "last_reinforced": "2026-12-19T11:37:53.721373+00:00"
+    "last_reinforced": "2026-12-19T11:47:37.546170+00:00"
   },
   "anatomie_insecte": {
     "level": 10.0,
