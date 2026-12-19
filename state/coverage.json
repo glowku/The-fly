@@ -1570,6 +1570,14 @@
       "kind": "skill",
       "skill": "recherche_image",
       "level": 10.0
+    },
+    "Aeroméxico Flight 498": {
+      "depth": 5,
+      "created_at": "2026-12-19T11:49:14.782043+00:00",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aerom%C3%A9xico_Flight_498"
+      ],
+      "updated_at": "2026-12-19T11:49:14.782049+00:00"
     }
   },
   "edges": [
@@ -3118,6 +3126,10 @@
     {
       "from": "Fruit Flyer",
       "to": "Aerolíneas Argentinas Flight 342"
+    },
+    {
+      "from": "Aloha IslandAir Flight 1712",
+      "to": "Aeroméxico Flight 498"
     }
   ],
   "frontier": [

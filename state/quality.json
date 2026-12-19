@@ -8047,5 +8047,24 @@
       "has_h1": true
     },
     "updated_at": "2026-12-19T11:47:37.423435+00:00"
+  },
+  "Aeroméxico Flight 498": {
+    "score": 10.0,
+    "metrics": {
+      "words": 368,
+      "sections": 4,
+      "links": 5,
+      "link_list": [
+        "Air Ontario Flight 1363",
+        "Aerolíneas Argentinas Flight 342",
+        "Flight dispatcher",
+        "Aloha IslandAir Flight 1712",
+        "AVAir Flight 3378"
+      ],
+      "diversity": 0.727,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-19T11:49:14.780511+00:00"
   }
 }
