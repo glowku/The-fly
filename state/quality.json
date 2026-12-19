@@ -8123,5 +8123,24 @@
       "has_h1": true
     },
     "updated_at": "2026-12-19T14:34:22.084933+00:00"
+  },
+  "Aeroflot Flight 7841": {
+    "score": 10.0,
+    "metrics": {
+      "words": 383,
+      "sections": 4,
+      "links": 5,
+      "link_list": [
+        "Aerolíneas Argentinas Flight 342",
+        "Aeroméxico Flight 498",
+        "Air Ontario Flight 1363",
+        "Arrow Air Flight 1285R",
+        "Aeroflot Flight 101/435"
+      ],
+      "diversity": 0.712,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-19T14:36:33.552417+00:00"
   }
 }
