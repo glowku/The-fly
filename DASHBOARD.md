@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-19 04:07:40 UTC
+**Dernière mise à jour** : 2026-12-19 11:34:49 UTC
 
 ## Objectif de l'agent
 
@@ -10,27 +10,27 @@ Formule d'optimisation : `coverage_factor × average_quality`
 
 | Objectif | Cible | Actuel |
 |----------|-------|--------|
-| Score global | maximiser | **37.632** |
-| Concepts traités | 200 | **193** |
+| Score global | maximiser | **38.416** |
+| Concepts traités | 200 | **197** |
 | Qualité moyenne | ≥ 7.5 | **9.75/10** |
 
 ## Métriques actuelles
 
 | Métrique | Valeur |
 |----------|--------|
-| Concepts traités (nœuds) | **193** |
-| Arêtes du graphe | 316 |
-| Frontière (à explorer) | 24 |
+| Concepts traités (nœuds) | **197** |
+| Arêtes du graphe | 321 |
+| Frontière (à explorer) | 23 |
 | Profondeur max | 10 |
 | Score qualité moyen | **9.75/10** |
-| Score objectif (coverage × quality) | **37.632** |
-| Actions dernières 24 h | 129 |
+| Score objectif (coverage × quality) | **38.416** |
+| Actions dernières 24 h | 133 |
 
 ## Répartition de la qualité
 
 | Niveau | Nombre d'articles |
 |--------|-------------------|
-| Excellent (≥ 8) | 391 |
+| Excellent (≥ 8) | 395 |
 | Bon (6 – 8) | 9 |
 | Moyen (4 – 6) | 4 |
 | Faible (< 4) | 0 |
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-19T00:14:39  branch          Insect
-2026-12-19T00:58:15  skill_reinforc  
-2026-12-19T00:58:17  parallel_learn  
-2026-12-19T01:31:41  triage_restore  
-2026-12-19T01:31:41  triage_restore  
-2026-12-19T01:31:41  triage          
-2026-12-19T01:32:54  auto_learn_cyc  
-2026-12-19T01:35:06  auto_learn_cyc  
-2026-12-19T01:35:07  triage_restore  
-2026-12-19T01:35:07  triage          
-2026-12-19T01:37:16  auto_learn_cyc  
-2026-12-19T01:39:25  auto_learn_cyc  
-2026-12-19T01:39:26  triage_restore  
-2026-12-19T01:39:26  triage          
-2026-12-19T01:41:35  auto_learn_cyc  
+2026-12-19T08:23:11  auto_learn_cyc  
+2026-12-19T08:25:25  skill_reinforc  
+2026-12-19T08:25:27  auto_learn_exp  Air Ontario Flight 1363 score=10.0
+2026-12-19T08:25:27  auto_learn_cyc  
+2026-12-19T08:25:28  triage_restore  
+2026-12-19T08:25:28  triage          
+2026-12-19T08:27:39  auto_learn_cyc  
+2026-12-19T08:29:51  skill_reinforc  
+2026-12-19T08:29:52  auto_learn_exp  Aloha IslandAir Flight 1712 score=10.0
+2026-12-19T08:29:52  auto_learn_cyc  
+2026-12-19T08:29:54  triage_restore  
+2026-12-19T08:29:54  triage          
+2026-12-19T08:32:08  skill_reinforc  
+2026-12-19T08:32:10  auto_learn_exp  AVAir Flight 3378 score=9.5
+2026-12-19T08:32:10  auto_learn_cyc  
 ```
 
 ## Architecture de l'agent
