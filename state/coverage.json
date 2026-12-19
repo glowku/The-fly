@@ -3698,6 +3698,10 @@
       "to": "Data validation",
       "kind": "skill_link",
       "skill": "securite_defensive"
+    },
+    {
+      "from": "Noise-induced stability of insect swarms",
+      "to": "Aer Lingus Flight 164"
     }
   ],
   "frontier": [
@@ -3723,7 +3727,8 @@
     "Drawing board",
     "Thorax (insect anatomy)",
     "Arthropod cuticle",
-    "Aerodynamic lift"
+    "Aerodynamic lift",
+    "Aer Lingus Flight 164"
   ],
   "max_depth": 10
 }
