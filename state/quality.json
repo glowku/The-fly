@@ -8162,5 +8162,23 @@
       "has_h1": true
     },
     "updated_at": "2026-12-19T14:38:48.017782+00:00"
+  },
+  "Aeroflot Flight 498": {
+    "score": 8.7,
+    "metrics": {
+      "words": 155,
+      "sections": 3,
+      "links": 4,
+      "link_list": [
+        "Diptera",
+        "Fly",
+        "Insect",
+        "Aerolíneas Argentinas Flight 342"
+      ],
+      "diversity": 0.823,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-19T16:51:06.519684+00:00"
   }
 }

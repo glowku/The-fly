@@ -44,9 +44,10 @@
       "Aeroflot Flight 101/435",
       "Air India Flight 182",
       "Aeroflot Flight 7841",
-      "Aeroflot Flight 3603"
+      "Aeroflot Flight 3603",
+      "Aeroflot Flight 498"
     ],
-    "last_reinforced": "2026-12-19T16:39:36.782548+00:00"
+    "last_reinforced": "2026-12-19T16:51:06.555932+00:00"
   },
   "anatomie_insecte": {
     "level": 10.0,
