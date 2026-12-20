@@ -10474,3 +10474,4 @@
 {"ts": "2026-12-20T05:39:38.985267+00:00", "type": "auto_learn_cycle", "cycle": 5, "actions": [{"wiki_learn": false}]}
 {"ts": "2026-12-20T05:41:15.484191+00:00", "type": "densify_edges", "added": 13, "orphans_before": 1, "edges_after": 363}
 {"ts": "2026-12-20T05:41:15.488102+00:00", "type": "inject_skill_nodes", "nodes": 5, "edges": 74}
+{"ts": "2026-12-20T07:24:04.682176+00:00", "type": "parallel_learn", "skill": "entomologie", "learned": 0, "workers": 4, "parent": "Noise-induced stability of insect swarms"}
