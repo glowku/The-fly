@@ -1,19 +1,20 @@
 # Insect
 
-Les insectes sont les invertébrés de la classe Insecta, représentant le groupe le plus vaste du phylum Arthropoda. Ils se caractérisent par un exosquelette, un corps tripartite (tête, thorax, abdomen), trois paires de pattes articulées, des yeux composés et une paire d’antenne. Avec plus d’un million d’espèces décrites, ils constituent plus de la moitié de toutes les espèces animales connues.
+Les insectes sont des invertébrés appartenant à la classe Insecta, constituant le plus grand groupe du phylum Arthropoda. Ils se caractérisent par un exosquelette, un corps tripartite (tête, tronc et abdomen), trois paires de pattes articulées, des yeux composés et une paire d’antenne. Avec plus d’un million d’espèces décrites, ils représentent plus de la moitié de l’ensemble des espèces animales.
 
-## Morphologie et anatomie
+## Morphologie et caractéristiques
 
-L’exosquelette des insectes, composé de chitine, offre protection et soutien, tout en limitant la perte d’eau. Le corps est divisé en trois parties distinctes : la tête, qui abrite les organes sensoriels et la bouche ; le thorax, sur lequel reposent les pattes et, dans la plupart des cas, les ailes ; et l’abdomen, contenant les systèmes digestif, reproducteur et respiratoire. Les pattes articulées permettent une grande variété de mouvements, tandis que les yeux composés offrent une vision panoramique. Les antennes, souvent très sensibles, servent à détecter les vibrations, les odeurs et les changements de température.
+La structure corporelle des insectes est organisée en trois segments distincts. La tête porte les organes sensoriels, notamment les yeux composés qui offrent une vision panoramique, ainsi que les antennes, qui servent de récepteurs tactiles et olfactifs. Le tronc, ou thorax, supporte les trois paires de pattes et, chez la plupart des espèces, les ailes. L’abdomen abrite les systèmes digestif, reproducteur et respiratoire. Leurs exosquelettes, constitués de chitine, assurent protection et soutien, tout en limitant la perte d’eau, ce qui permet une grande diversité d’habitats.
 
-## Diversité et distribution
+## Diversité et importance écologique
 
-Les insectes se répartissent dans presque tous les habitats terrestres et aquatiques, des forêts tropicales aux déserts arides, en passant par les zones humides et les milieux marins. Leur diversité est illustrée par des groupes aussi variés que les coléoptères, les lépidoptères, les hyménoptères et les orthoptères. Cette variété est le résultat d’une évolution rapide et d’une capacité d’adaptation remarquable, qui ont permis à plus d’un million d’espèces de se spécialiser dans des niches écologiques très différentes.
-
-## Adaptations et écologie
-
-Les insectes ont développé de nombreuses adaptations pour survivre et prospérer. Le vol, par exemple, est un moyen efficace de déplacement, d’évasion et de recherche de nourriture, comme le montre le phénomène de [[Insect flight]] et les stratégies de [[Windhover]] comparées à celles des oiseaux. Les stratégies anti-predation, telles que la mimétisme, la camouflage ou la production de substances chimiques, sont courantes parmi les insectes. Certains groupes, comme les [[Alderfly]], illustrent la diversité morphologique et fonctionnelle qui caractérise ce phylum.
+Les insectes se distinguent par une diversité biologique exceptionnelle, dépassant un million d’espèces décrites. Cette richesse les place au cœur des écosystèmes terrestres et aquatiques, où ils jouent des rôles clés tels que pollinisateurs, décomposeurs et sources de nourriture pour de nombreux prédateurs. Leur abondance et leur adaptabilité ont conduit à une représentation dominante parmi les espèces animales, dépassant la moitié de la biodiversité globale. Les adaptations anti-prédatrices, les stratégies de reproduction et les interactions symbiotiques illustrent la complexité de leurs relations écologiques.
 
 ## Voir aussi
 
-[[Insect flight]] [[Windhover]] [[Bird flight]] [[Anti-predator adaptation]] [[Alderfly]] [[Basal (phylogenetics)]]
+* [[Insect flight]]
+* [[Windhover]]
+* [[Bird flight]]
+* [[Anti-predator adaptation]]
+* [[Basal (phylogenetics)]]
+* [[Alderfly]]

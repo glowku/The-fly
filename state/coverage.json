@@ -1275,11 +1275,11 @@
     },
     "Insect": {
       "depth": 3,
-      "created_at": "2026-12-19T23:18:03.334809+00:00",
+      "created_at": "2026-12-20T22:43:01.424106+00:00",
       "sources": [
         "https://en.wikipedia.org/wiki/Insect"
       ],
-      "updated_at": "2026-12-19T23:18:03.334816+00:00"
+      "updated_at": "2026-12-20T22:43:01.424120+00:00"
     },
     "Figure drawing": {
       "depth": 3,
@@ -3862,6 +3862,14 @@
       "to": "Data validation",
       "kind": "skill_link",
       "skill": "securite_defensive"
+    },
+    {
+      "from": "Insect",
+      "to": "Abdomen (insect anatomy)"
+    },
+    {
+      "from": "Insect",
+      "to": "Aquatic insects"
     }
   ],
   "frontier": [
