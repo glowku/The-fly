@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-19 20:55:58 UTC
+**Dernière mise à jour** : 2026-12-20 00:31:17 UTC
 
 ## Objectif de l'agent
 
@@ -19,12 +19,12 @@ Formule d'optimisation : `coverage_factor × average_quality`
 | Métrique | Valeur |
 |----------|--------|
 | Concepts traités (nœuds) | **205** |
-| Arêtes du graphe | 344 |
+| Arêtes du graphe | 349 |
 | Frontière (à explorer) | 27 |
 | Profondeur max | 10 |
 | Score qualité moyen | **9.75/10** |
 | Score objectif (coverage × quality) | **39.003** |
-| Actions dernières 24 h | 160 |
+| Actions dernières 24 h | 172 |
 
 ## Répartition de la qualité
 
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-19T18:43:14  triage_restore  
-2026-12-19T18:43:14  triage_restore  
-2026-12-19T18:43:14  triage          
-2026-12-19T18:44:20  auto_learn_cyc  
-2026-12-19T18:46:27  auto_learn_cyc  
-2026-12-19T18:46:30  triage_restore  
-2026-12-19T18:46:30  triage          
-2026-12-19T18:48:34  auto_learn_cyc  
-2026-12-19T18:50:40  auto_learn_cyc  
-2026-12-19T18:50:41  triage_restore  
-2026-12-19T18:50:41  triage          
-2026-12-19T18:52:46  auto_learn_cyc  
-2026-12-19T20:03:26  plan            Thorax (arthropod anatomy)
-2026-12-19T20:03:27  skill_reinforc  
-2026-12-19T20:03:27  branch          Thorax (arthropod anatomy)
+2026-12-19T23:17:48  triage          
+2026-12-19T23:19:00  auto_learn_cyc  
+2026-12-19T23:21:13  auto_learn_cyc  
+2026-12-19T23:21:14  triage_restore  
+2026-12-19T23:21:14  triage          
+2026-12-19T23:23:24  auto_learn_cyc  
+2026-12-19T23:25:33  auto_learn_cyc  
+2026-12-19T23:25:35  triage_restore  
+2026-12-19T23:25:35  triage          
+2026-12-19T23:27:44  auto_learn_cyc  
+2026-12-19T23:51:26  triage_restore  
+2026-12-19T23:51:26  triage_restore  
+2026-12-19T23:51:26  triage          
+2026-12-19T23:51:32  auto_learn_cyc  
+2026-12-20T00:18:05  parallel_learn  
 ```
 
 ## Architecture de l'agent
