@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-20 19:49:23 UTC
+**Dernière mise à jour** : 2026-12-20 23:07:09 UTC
 
 ## Objectif de l'agent
 
@@ -11,15 +11,15 @@ Formule d'optimisation : `coverage_factor × average_quality`
 | Objectif | Cible | Actuel |
 |----------|-------|--------|
 | Score global | maximiser | **39.006** |
-| Concepts traités | 200 | **206** |
+| Concepts traités | 200 | **211** |
 | Qualité moyenne | ≥ 7.5 | **9.75/10** |
 
 ## Métriques actuelles
 
 | Métrique | Valeur |
 |----------|--------|
-| Concepts traités (nœuds) | **206** |
-| Arêtes du graphe | 352 |
+| Concepts traités (nœuds) | **211** |
+| Arêtes du graphe | 442 |
 | Frontière (à explorer) | 26 |
 | Profondeur max | 10 |
 | Score qualité moyen | **9.75/10** |
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-20T18:43:19  triage_restore  
-2026-12-20T18:43:20  triage_restore  
-2026-12-20T18:43:20  triage          
-2026-12-20T18:44:30  auto_learn_cyc  
-2026-12-20T18:46:38  auto_learn_cyc  
-2026-12-20T18:46:40  triage_restore  
-2026-12-20T18:46:40  triage          
-2026-12-20T18:48:48  auto_learn_cyc  
-2026-12-20T18:50:55  auto_learn_cyc  
-2026-12-20T18:50:57  triage_restore  
-2026-12-20T18:50:57  triage          
-2026-12-20T18:53:05  auto_learn_cyc  
-2026-12-20T19:28:18  plan            Larvacean
-2026-12-20T19:28:19  skill_reinforc  
-2026-12-20T19:28:19  branch          Larvacean
+2026-12-20T19:55:09  triage          
+2026-12-20T19:56:38  auto_learn_cyc  
+2026-12-20T19:58:06  auto_learn_cyc  
+2026-12-20T19:58:07  triage_restore  
+2026-12-20T19:58:08  triage          
+2026-12-20T21:29:57  triage_restore  
+2026-12-20T21:29:57  triage_restore  
+2026-12-20T21:29:58  triage          
+2026-12-20T21:30:04  auto_learn_cyc  
+2026-12-20T21:56:43  densify_edges   
+2026-12-20T21:56:43  inject_skill_n  
+2026-12-20T22:42:59  plan            Insects
+2026-12-20T22:43:01  skill_reinforc  
+2026-12-20T22:43:03  expand          Insect score=10.0
+2026-12-20T22:58:07  parallel_learn  
 ```
 
 ## Architecture de l'agent
