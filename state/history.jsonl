@@ -10520,3 +10520,7 @@
 {"ts": "2026-12-20T15:05:40.393904+00:00", "type": "plan", "title": "Larvacean", "action": "branch", "priority": 146.0, "reason": "leaf_no_children", "skill": "entomologie", "relevance": 1.0}
 {"ts": "2026-12-20T15:05:40.883595+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Larvacean"}
 {"ts": "2026-12-20T15:05:40.883645+00:00", "type": "branch", "title": "Larvacean", "children_discovered": 0, "skill": "entomologie"}
+{"ts": "2026-12-20T17:14:53.243964+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-20T17:14:53.275982+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-20T17:14:53.310907+00:00", "type": "triage", "moved_to_quarantine": 0, "deduped": 0, "active_nodes": 205, "active_edges": 351, "archived_edges": 0, "frontier": 27, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
+{"ts": "2026-12-20T17:15:04.570785+00:00", "type": "auto_learn_cycle", "cycle": 1, "actions": [{"wiki_learn": false}]}
