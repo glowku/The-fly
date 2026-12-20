@@ -1626,6 +1626,14 @@
       "kind": "skill",
       "skill": "recherche_image",
       "level": 10.0
+    },
+    "AIRES Flight 585": {
+      "depth": 6,
+      "created_at": "2026-12-20T18:07:02.528581+00:00",
+      "sources": [
+        "https://en.wikipedia.org/wiki/AIRES_Flight_585"
+      ],
+      "updated_at": "2026-12-20T18:07:02.528590+00:00"
     }
   },
   "edges": [
@@ -3318,6 +3326,10 @@
       "to": "Mimicry in plants",
       "kind": "skill_link",
       "skill": "entomologie"
+    },
+    {
+      "from": "AVAir Flight 3378",
+      "to": "AIRES Flight 585"
     }
   ],
   "frontier": [
@@ -3345,7 +3357,6 @@
     "Arthropod cuticle",
     "Aerodynamic lift",
     "Aer Lingus Flight 164",
-    "AIRES Flight 585",
     "Human interactions with insects",
     "Glossary of entomology terms"
   ],
