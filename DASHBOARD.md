@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-20 07:40:27 UTC
+**Dernière mise à jour** : 2026-12-20 14:07:04 UTC
 
 ## Objectif de l'agent
 
@@ -11,20 +11,20 @@ Formule d'optimisation : `coverage_factor × average_quality`
 | Objectif | Cible | Actuel |
 |----------|-------|--------|
 | Score global | maximiser | **39.003** |
-| Concepts traités | 200 | **210** |
+| Concepts traités | 200 | **205** |
 | Qualité moyenne | ≥ 7.5 | **9.75/10** |
 
 ## Métriques actuelles
 
 | Métrique | Valeur |
 |----------|--------|
-| Concepts traités (nœuds) | **210** |
-| Arêtes du graphe | 437 |
+| Concepts traités (nœuds) | **205** |
+| Arêtes du graphe | 351 |
 | Frontière (à explorer) | 27 |
 | Profondeur max | 10 |
 | Score qualité moyen | **9.75/10** |
 | Score objectif (coverage × quality) | **39.003** |
-| Actions dernières 24 h | 169 |
+| Actions dernières 24 h | 157 |
 
 ## Répartition de la qualité
 
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-20T05:29:59  triage_restore  
-2026-12-20T05:29:59  triage_restore  
-2026-12-20T05:29:59  triage          
-2026-12-20T05:31:07  auto_learn_cyc  
-2026-12-20T05:33:14  auto_learn_cyc  
-2026-12-20T05:33:16  triage_restore  
-2026-12-20T05:33:17  triage          
-2026-12-20T05:35:23  auto_learn_cyc  
-2026-12-20T05:37:30  auto_learn_cyc  
-2026-12-20T05:37:32  triage_restore  
-2026-12-20T05:37:32  triage          
-2026-12-20T05:39:38  auto_learn_cyc  
-2026-12-20T05:41:15  densify_edges   
-2026-12-20T05:41:15  inject_skill_n  
-2026-12-20T07:24:04  parallel_learn  
+2026-12-20T12:01:40  triage          
+2026-12-20T12:01:50  auto_learn_cyc  
+2026-12-20T12:45:08  triage_restore  
+2026-12-20T12:45:08  triage_restore  
+2026-12-20T12:45:08  triage          
+2026-12-20T12:46:16  auto_learn_cyc  
+2026-12-20T12:48:25  auto_learn_cyc  
+2026-12-20T12:48:27  triage_restore  
+2026-12-20T12:48:27  triage          
+2026-12-20T12:50:34  auto_learn_cyc  
+2026-12-20T12:52:41  auto_learn_cyc  
+2026-12-20T12:52:43  triage_restore  
+2026-12-20T12:52:43  triage          
+2026-12-20T12:54:50  auto_learn_cyc  
+2026-12-20T13:57:06  parallel_learn  
 ```
 
 ## Architecture de l'agent
