@@ -3308,6 +3308,10 @@
       "to": "Thorax (arthropod anatomy)",
       "kind": "skill_link",
       "skill": "entomologie"
+    },
+    {
+      "from": "Mimicry in plants",
+      "to": "Automimicry"
     }
   ],
   "frontier": [
