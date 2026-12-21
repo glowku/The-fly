@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-21 04:18:25 UTC
+**Dernière mise à jour** : 2026-12-21 14:26:25 UTC
 
 ## Objectif de l'agent
 
@@ -11,20 +11,20 @@ Formule d'optimisation : `coverage_factor × average_quality`
 | Objectif | Cible | Actuel |
 |----------|-------|--------|
 | Score global | maximiser | **39.006** |
-| Concepts traités | 200 | **206** |
+| Concepts traités | 200 | **211** |
 | Qualité moyenne | ≥ 7.5 | **9.75/10** |
 
 ## Métriques actuelles
 
 | Métrique | Valeur |
 |----------|--------|
-| Concepts traités (nœuds) | **206** |
-| Arêtes du graphe | 354 |
+| Concepts traités (nœuds) | **211** |
+| Arêtes du graphe | 443 |
 | Frontière (à explorer) | 26 |
 | Profondeur max | 10 |
 | Score qualité moyen | **9.75/10** |
 | Score objectif (coverage × quality) | **39.006** |
-| Actions dernières 24 h | 133 |
+| Actions dernières 24 h | 105 |
 
 ## Répartition de la qualité
 
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-20T23:46:13  triage_restore  
-2026-12-20T23:46:13  triage          
-2026-12-20T23:47:37  auto_learn_cyc  
-2026-12-20T23:49:48  auto_learn_cyc  
-2026-12-20T23:49:50  triage_restore  
-2026-12-20T23:49:50  triage          
-2026-12-20T23:51:59  auto_learn_cyc  
-2026-12-20T23:54:08  auto_learn_cyc  
-2026-12-20T23:54:11  triage_restore  
-2026-12-20T23:54:11  triage          
-2026-12-20T23:56:37  auto_learn_cyc  
-2026-12-21T01:52:43  plan            Larvacean
-2026-12-21T01:52:43  skill_reinforc  
-2026-12-21T01:52:43  branch          Larvacean
-2026-12-21T03:14:03  parallel_learn  
+2026-12-21T06:04:26  auto_learn_cyc  
+2026-12-21T06:06:38  auto_learn_cyc  
+2026-12-21T06:06:40  triage_restore  
+2026-12-21T06:06:40  triage          
+2026-12-21T06:08:47  auto_learn_cyc  
+2026-12-21T06:10:55  auto_learn_cyc  
+2026-12-21T06:10:57  triage_restore  
+2026-12-21T06:10:57  triage          
+2026-12-21T06:13:04  auto_learn_cyc  
+2026-12-21T06:23:09  densify_edges   
+2026-12-21T06:23:09  inject_skill_n  
+2026-12-21T08:31:40  plan            Insects
+2026-12-21T08:31:42  skill_reinforc  
+2026-12-21T08:31:45  expand          Insect score=10.0
+2026-12-21T11:23:39  parallel_learn  
 ```
 
 ## Architecture de l'agent
