@@ -10655,3 +10655,4 @@
 {"ts": "2026-12-21T18:41:43.312610+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Insect"}
 {"ts": "2026-12-21T18:41:45.310884+00:00", "type": "expand", "title": "Insect", "score": 10.0, "depth": 3, "discovered": 22, "objective": 39.006, "skill": "entomologie"}
 {"ts": "2026-12-21T20:37:03.663447+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Aer Lingus Flight 164"}
+{"ts": "2026-12-21T20:37:06.540581+00:00", "type": "parallel_learn", "skill": "entomologie", "learned": 1, "titles": ["Aer Lingus Flight 164"], "workers": 4, "cpu": 4, "frontier_added": 0, "parent": "Noise-induced stability of insect swarms", "recent": ["Insect", "AIRES Flight 585", "Aeroflot Flight 498", "Aeroflot Flight 3603", "Aeroflot Flight 7841", "Air India Flight 182", "Aeroflot Flight 101/435", "Arrow Air Flight 1285R"]}
