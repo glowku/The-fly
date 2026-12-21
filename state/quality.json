@@ -662,22 +662,20 @@
   "Insect": {
     "score": 10.0,
     "metrics": {
-      "words": 258,
+      "words": 295,
       "sections": 3,
-      "links": 6,
+      "links": 4,
       "link_list": [
-        "Bird flight",
-        "Basal (phylogenetics)",
-        "Alderfly",
+        "Anti-predator adaptation",
         "Insect flight",
-        "Windhover",
-        "Anti-predator adaptation"
+        "Basal (phylogenetics)",
+        "Alderfly"
       ],
-      "diversity": 0.822,
+      "diversity": 0.807,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-20T22:43:01.152396+00:00"
+    "updated_at": "2026-12-21T08:31:42.576318+00:00"
   },
   "Aerodynamic (disambiguation)": {
     "score": 10.0,

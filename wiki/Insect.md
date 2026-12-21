@@ -1,20 +1,18 @@
 # Insect
 
-Les insectes sont des invertébrés appartenant à la classe Insecta, constituant le plus grand groupe du phylum Arthropoda. Ils se caractérisent par un exosquelette, un corps tripartite (tête, tronc et abdomen), trois paires de pattes articulées, des yeux composés et une paire d’antenne. Avec plus d’un million d’espèces décrites, ils représentent plus de la moitié de l’ensemble des espèces animales.
+Les insectes sont des invertébrés appartenant à la classe **Insecta**. Ils constituent le groupe le plus étendu du phylum Arthropoda et représentent la majorité de la biodiversité animale. Leur anatomie se caractérise par un exosquelette rigide, un corps segmenté en trois parties distinctes, ainsi que des structures spécialisées adaptées à une variété d'environnements. Les insectes jouent un rôle crucial dans les écosystèmes, que ce soit comme pollinisateurs, décomposeurs ou sources de nourriture pour d’autres animaux.
 
-## Morphologie et caractéristiques
+## Morphologie et anatomie
 
-La structure corporelle des insectes est organisée en trois segments distincts. La tête porte les organes sensoriels, notamment les yeux composés qui offrent une vision panoramique, ainsi que les antennes, qui servent de récepteurs tactiles et olfactifs. Le tronc, ou thorax, supporte les trois paires de pattes et, chez la plupart des espèces, les ailes. L’abdomen abrite les systèmes digestif, reproducteur et respiratoire. Leurs exosquelettes, constitués de chitine, assurent protection et soutien, tout en limitant la perte d’eau, ce qui permet une grande diversité d’habitats.
+Les insectes possèdent un **exosquelette** qui protège leurs organes internes et fournit un support structurel. Le corps est divisé en trois sections : la tête, le thorax et l’abdomen. La tête abrite les **yeux composés**, qui offrent une vision panoramique, ainsi qu’une paire d’**antennes** utilisées pour la perception chimique et tactile. Le thorax porte trois paires de **pattes articulées**, ce qui permet une locomotion variée, allant de la marche à la course, en passant par la volée. Certains groupes d’insectes ont développé des adaptations spécifiques, comme des ailes pour le vol, bien que la capacité de vol ne soit pas universelle à travers la classe.
 
 ## Diversité et importance écologique
 
-Les insectes se distinguent par une diversité biologique exceptionnelle, dépassant un million d’espèces décrites. Cette richesse les place au cœur des écosystèmes terrestres et aquatiques, où ils jouent des rôles clés tels que pollinisateurs, décomposeurs et sources de nourriture pour de nombreux prédateurs. Leur abondance et leur adaptabilité ont conduit à une représentation dominante parmi les espèces animales, dépassant la moitié de la biodiversité globale. Les adaptations anti-prédatrices, les stratégies de reproduction et les interactions symbiotiques illustrent la complexité de leurs relations écologiques.
+Avec plus d’un **million d’espèces décrites**, les insectes représentent plus de la moitié de toutes les espèces animales connues. Cette diversité est le résultat d’une évolution rapide et d’une capacité d’adaptation remarquable à divers habitats, allant des forêts tropicales aux déserts arides. Les insectes sont essentiels à la pollinisation des plantes, à la décomposition de la matière organique, et constituent une part importante de la chaîne alimentaire. Leur abondance et leur variété en font des indicateurs clés de la santé écologique et de la stabilité des écosystèmes.
 
 ## Voir aussi
 
 * [[Insect flight]]
-* [[Windhover]]
-* [[Bird flight]]
 * [[Anti-predator adaptation]]
 * [[Basal (phylogenetics)]]
 * [[Alderfly]]
