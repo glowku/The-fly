@@ -1664,6 +1664,14 @@
       "kind": "skill",
       "skill": "securite_defensive",
       "level": 10.0
+    },
+    "Aer Lingus Flight 164": {
+      "depth": 3,
+      "created_at": "2026-12-21T20:37:03.449951+00:00",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aer_Lingus_Flight_164"
+      ],
+      "updated_at": "2026-12-21T20:37:03.449956+00:00"
     }
   },
   "edges": [
@@ -3874,6 +3882,10 @@
     {
       "from": "Insect",
       "to": "Aerodynamic lift"
+    },
+    {
+      "from": "Noise-induced stability of insect swarms",
+      "to": "Aer Lingus Flight 164"
     }
   ],
   "frontier": [
@@ -3900,7 +3912,6 @@
     "Thorax (insect anatomy)",
     "Arthropod cuticle",
     "Aerodynamic lift",
-    "Aer Lingus Flight 164",
     "Human interactions with insects",
     "Glossary of entomology terms"
   ],

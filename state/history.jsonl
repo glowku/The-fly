@@ -10654,3 +10654,4 @@
 {"ts": "2026-12-21T18:41:41.249701+00:00", "type": "plan", "title": "Insects", "action": "expand", "priority": 119.6, "reason": "frontier_new", "skill": "entomologie", "relevance": 1.0}
 {"ts": "2026-12-21T18:41:43.312610+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Insect"}
 {"ts": "2026-12-21T18:41:45.310884+00:00", "type": "expand", "title": "Insect", "score": 10.0, "depth": 3, "discovered": 22, "objective": 39.006, "skill": "entomologie"}
+{"ts": "2026-12-21T20:37:03.663447+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Aer Lingus Flight 164"}
