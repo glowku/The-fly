@@ -662,21 +662,22 @@
   "Insect": {
     "score": 10.0,
     "metrics": {
-      "words": 290,
+      "words": 252,
       "sections": 3,
-      "links": 5,
+      "links": 6,
       "link_list": [
+        "Windhover",
+        "Alderfly",
+        "Anti‑predator adaptation",
+        "Spiracle (arthropods)",
         "Insect flight",
-        "Basal (phylogenetics)",
-        "Apex Predator – Easy Meat",
-        "Anti-predator adaptation",
-        "Alderfly"
+        "Basal (phylogenetics)"
       ],
-      "diversity": 0.765,
+      "diversity": 0.771,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-21T18:41:43.218787+00:00"
+    "updated_at": "2026-12-22T01:12:56.421222+00:00"
   },
   "Aerodynamic (disambiguation)": {
     "score": 10.0,

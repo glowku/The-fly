@@ -1,19 +1,20 @@
 # Insect
 
-Les insectes sont les invertébrés de la classe **Insecta**, qui constitue le groupe le plus étendu du phylum Arthropoda. Ils se distinguent par un exosquelette rigide, un corps segmenté en trois parties (tête, thorax, abdomen) et trois paires de pattes articulées. Les yeux composés et les antennes sont des caractéristiques morphologiques majeures. Avec plus d’un million d’espèces décrites, les insectes représentent plus de la moitié de toutes les espèces animales connues, faisant d’eux le groupe le plus diversifié de la vie terrestre.
+Les insectes sont des invertébrés appartenant à la classe **Insecta**. Ils constituent le groupe le plus étendu du phylum arthropode, avec plus d’un million d’espèces décrites. Leur morphologie se caractérise par un exosquelette, un corps segmenté en trois parties (tête, thorax, abdomen), trois paires de pattes articulées, des yeux composés et une paire d’antennes. Les insectes représentent plus de la moitié de l’ensemble des espèces animales connues.
 
-## Caractéristiques morphologiques
+## Morphologie
 
-Les insectes possèdent un exosquelette qui protège leur corps et limite la perte d’eau, un avantage crucial pour la survie dans des environnements variés. Le corps est divisé en trois sections distinctes : la tête, qui abrite les organes sensoriels tels que les yeux composés et les antennes; le thorax, qui porte les trois paires de pattes et, chez la plupart des espèces volantes, les ailes; et l’abdomen, qui contient les systèmes digestif, reproducteur et excréteur. Les pattes articulées permettent une locomotion souple et adaptée à divers habitats, tandis que les yeux composés offrent une vision panoramique essentielle à la navigation et à la détection des prédateurs.
+Leur squelette externe, l’exosquelette, offre protection et support aux tissus internes. Le corps est divisé en trois sections distinctes : la tête, qui abrite les organes sensoriels et la bouche ; le thorax, qui porte les trois paires de pattes et, chez de nombreuses espèces, les ailes ; l’abdomen, qui contient les organes digestifs, reproducteurs et respiratoires. Les yeux composés, constitués de milliers de facettes, permettent une vision panoramique, tandis que les antennes servent de récepteurs sensoriels essentiels à la navigation et à la communication.
 
-## Diversité et importance écologique
+## Diversité et importance
 
-La diversité des insectes est remarquable, avec plus d’un million d’espèces officiellement décrites, mais les estimations suggèrent que le nombre réel pourrait atteindre plusieurs millions. Cette abondance confère aux insectes un rôle écologique majeur : pollinisation, décomposition, régulation des populations d’autres arthropodes et participation à la chaîne alimentaire. En tant que groupe dominant au sein des arthropodes, ils illustrent l’efficacité évolutive de la division du travail et de la spécialisation des fonctions corporelles.
+La diversité des insectes est sans précédent parmi les animaux. Plus d’un million d’espèces ont été décrites, et on estime que ces organismes représentent plus de la moitié de toutes les espèces animales. Cette richesse taxonomique reflète une capacité d’adaptation remarquable à une variété d’habitats, de la terre ferme aux milieux aquatiques. Les insectes jouent un rôle crucial dans les écosystèmes, notamment en tant que pollinisateurs, décomposeurs et sources de nourriture pour de nombreux prédateurs.
 
 ## Voir aussi
 
 * [[Insect flight]]
-* [[Anti-predator adaptation]]
-* [[Alderfly]]
+* [[Windhover]]
+* [[Spiracle (arthropods)]]
+* [[Anti‑predator adaptation]]
 * [[Basal (phylogenetics)]]
-* [[Apex Predator – Easy Meat]]
+* [[Alderfly]]
