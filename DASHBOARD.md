@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-22 20:14:36 UTC
+**Dernière mise à jour** : 2026-12-23 01:58:21 UTC
 
 ## Objectif de l'agent
 
@@ -11,20 +11,20 @@ Formule d'optimisation : `coverage_factor × average_quality`
 | Objectif | Cible | Actuel |
 |----------|-------|--------|
 | Score global | maximiser | **38.996** |
-| Concepts traités | 200 | **207** |
+| Concepts traités | 200 | **212** |
 | Qualité moyenne | ≥ 7.5 | **9.75/10** |
 
 ## Métriques actuelles
 
 | Métrique | Valeur |
 |----------|--------|
-| Concepts traités (nœuds) | **207** |
-| Arêtes du graphe | 356 |
+| Concepts traités (nœuds) | **212** |
+| Arêtes du graphe | 445 |
 | Frontière (à explorer) | 25 |
 | Profondeur max | 10 |
 | Score qualité moyen | **9.75/10** |
 | Score objectif (coverage × quality) | **38.996** |
-| Actions dernières 24 h | 99 |
+| Actions dernières 24 h | 101 |
 
 ## Répartition de la qualité
 
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-22T16:03:30  triage          
-2026-12-22T16:04:38  auto_learn_cyc  
-2026-12-22T16:06:45  auto_learn_cyc  
-2026-12-22T16:06:47  triage_restore  
-2026-12-22T16:06:47  triage          
-2026-12-22T16:08:53  auto_learn_cyc  
-2026-12-22T16:10:59  auto_learn_cyc  
-2026-12-22T16:11:01  triage_restore  
-2026-12-22T16:11:01  triage          
-2026-12-22T16:13:07  auto_learn_cyc  
-2026-12-22T16:41:16  triage_restore  
-2026-12-22T16:41:16  triage_restore  
-2026-12-22T16:41:16  triage          
-2026-12-22T16:41:26  auto_learn_cyc  
-2026-12-22T18:31:46  parallel_learn  
+2026-12-22T21:43:51  auto_learn_cyc  
+2026-12-22T21:45:58  auto_learn_cyc  
+2026-12-22T21:46:00  triage_restore  
+2026-12-22T21:46:00  triage          
+2026-12-22T21:48:08  auto_learn_cyc  
+2026-12-22T22:58:54  triage_restore  
+2026-12-22T22:58:54  triage_restore  
+2026-12-22T22:58:54  triage          
+2026-12-22T22:59:06  auto_learn_cyc  
+2026-12-22T23:34:35  densify_edges   
+2026-12-22T23:34:35  inject_skill_n  
+2026-12-23T00:04:07  parallel_learn  
+2026-12-23T01:34:57  plan            Insects
+2026-12-23T01:35:07  skill_reinforc  
+2026-12-23T01:35:10  expand          Insect score=10.0
 ```
 
 ## Architecture de l'agent
