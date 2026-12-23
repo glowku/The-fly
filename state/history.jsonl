@@ -10819,3 +10819,5 @@
 {"ts": "2026-12-23T06:35:11.416829+00:00", "type": "densify_edges", "added": 14, "orphans_before": 1, "edges_after": 370}
 {"ts": "2026-12-23T06:35:11.421048+00:00", "type": "inject_skill_nodes", "nodes": 5, "edges": 73}
 {"ts": "2026-12-23T08:03:33.603255+00:00", "type": "parallel_learn", "skill": "entomologie", "learned": 0, "workers": 4, "parent": "Miniature insect flight"}
+{"ts": "2026-12-23T08:27:00.723219+00:00", "type": "plan", "title": "Insects", "action": "expand", "priority": 119.6, "reason": "frontier_new", "skill": "entomologie", "relevance": 1.0}
+{"ts": "2026-12-23T08:27:02.712241+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Insect"}

@@ -1,26 +1,24 @@
 # Insect
 
-Les insectes sont les invertébrés du classe Insecta, constituant le groupe le plus vaste du phylum Arthropoda. Leur morphologie se caractérise par un exosquelette protégé, un corps segmenté en trois parties distinctes (tête, thorax et abdomen), trois paires de pattes articulées, des yeux composés et une paire d’antenne. Avec plus d’un million d’espèces décrites, ils représentent plus de la moitié de l’ensemble des espèces animales.
+Les insectes sont les invertébrés du classe Insecta, constituant le groupe le plus vaste du phylum Arthropoda. Ils se caractérisent par un exosquelette rigide, un corps segmenté en trois parties (tête, thorax, abdomen), trois paires de pattes articulées, des yeux composés et une paire d’antenne. Avec plus d’un million d’espèces décrites, ils représentent plus de la moitié de toutes les espèces animales connues, illustrant une diversité sans précédent.
 
-## Morphologie et physiologie
+## Morphologie et anatomie
 
-Leur exosquelette, composé de chitine, offre protection et soutien tout en limitant la perte d’eau. Le thorax porte les trois paires de pattes et, chez la plupart des espèces volantes, les ailes. Les yeux composés, constitués de milliers de facettes, permettent une vision panoramique. Les antennes, souvent très sensibles, servent de récepteurs sensoriels. Le système respiratoire repose sur des spiracles, de petites ouvertures situées le long du corps, qui régulent l’échange gazeux avec l’environnement [[Spiracle (arthropods)]].
+Le squelette externe des insectes, appelé exosquelette, fournit protection et soutien tout en limitant la perte d’eau. Le corps est divisé en trois sections distinctes : la tête, qui abrite les organes sensoriels et la bouche ; le thorax, sur lequel reposent les trois paires de pattes et, dans la plupart des cas, les ailes ; et l’abdomen, contenant les systèmes digestif, reproducteur et respiratoire. Les yeux composés, constitués de milliers de facettes, offrent une vision panoramique, tandis que les antennes servent de récepteurs sensoriels sophistiqués.
 
-## Diversité et adaptations
+## Diversité et importance écologique
 
-Les insectes se distinguent par une incroyable diversité morphologique et écologique. Leur capacité à évoluer dans presque tous les habitats terrestres et aquatiques est illustrée par des adaptations telles que la résistance aux prédateurs, la capacité de vol, ou la spécialisation alimentaire. Les mécanismes anti‑prédateurs, tels que la mimétisme ou la fuite rapide, sont fréquents dans ce groupe [[Anti‑predator adaptation]].
+Les insectes occupent pratiquement tous les habitats terrestres et aquatiques, des forêts tropicales aux déserts arides. Leur abondance et leur variété en font des pollinisateurs essentiels, des décomposeurs clés et des éléments fondamentaux de nombreuses chaînes alimentaires. La capacité des insectes à coloniser des niches écologiques variées a conduit à une évolution rapide et à une spécialisation des formes et des comportements.
 
-Le vol, un phénomène fascinant, est étudié sous l’angle de la mécanique aérodynamique. Les insectes utilisent des mouvements d’ailes complexes pour générer portance et propulsion, un principe comparé à celui du vol des oiseaux [[Insect flight]] et parfois même à la « windhover » (vol stationnaire) [[Windhover]].
+## Adaptations et comportements
 
-## Rôle écologique et importance
-
-En tant que pollinisateurs, décomposeurs et sources de nourriture, les insectes jouent un rôle crucial dans les écosystèmes. Leur abondance et leur diversité en font des indicateurs de santé environnementale. Parmi les espèces emblématiques, l’Alderfly (Alderfly) illustre la variété de niches occupées par les insectes [[Alderfly]].
+La capacité de vol, développée chez la plupart des insectes, est un exemple d’adaptation remarquable, comparée aux [[Bird flight]] et aux techniques de vol de [[Windhover]] chez les oiseaux. Les [[Spiracle (arthropods)]] permettent un échange gazeux efficace, même dans des environnements à faible teneur en oxygène. Les stratégies anti-predation, telles que la mimicry ou la libération de substances chimiques, illustrent la complexité des interactions prédateur‑proie. Des espèces comme l’[[Alderfly]] montrent la diversité morphologique et fonctionnelle au sein de la classe.
 
 ## Voir aussi
 
-* [[Insect flight]]
-* [[Windhover]]
-* [[Bird flight]]
-* [[Anti‑predator adaptation]]
-* [[Spiracle (arthropods)]]
-* [[Alderfly]]
+- [[Insect flight]]
+- [[Anti-predator adaptation]]
+- [[Spiracle (arthropods)]]
+- [[Alderfly]]
+- [[Basal (phylogenetics)]]
+- [[Bird flight]]
