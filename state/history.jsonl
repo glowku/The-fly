@@ -10785,3 +10785,4 @@
 {"ts": "2026-12-22T22:59:06.087801+00:00", "type": "auto_learn_cycle", "cycle": 1, "actions": [{"wiki_learn": false}]}
 {"ts": "2026-12-22T23:34:35.192477+00:00", "type": "densify_edges", "added": 14, "orphans_before": 1, "edges_after": 370}
 {"ts": "2026-12-22T23:34:35.195950+00:00", "type": "inject_skill_nodes", "nodes": 5, "edges": 73}
+{"ts": "2026-12-23T00:04:07.872235+00:00", "type": "parallel_learn", "skill": "entomologie", "learned": 0, "workers": 4, "parent": "Miniature insect flight"}
