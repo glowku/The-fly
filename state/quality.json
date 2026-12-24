@@ -662,22 +662,21 @@
   "Insect": {
     "score": 10.0,
     "metrics": {
-      "words": 351,
-      "sections": 4,
-      "links": 6,
+      "words": 287,
+      "sections": 3,
+      "links": 5,
       "link_list": [
+        "Windhover",
         "Alderfly",
-        "Bird flight",
-        "Basal (phylogenetics)",
-        "Anti-predator adaptation",
+        "Spiracle (arthropods)",
         "Insect flight",
-        "Spiracle (arthropods)"
+        "Anti-predator adaptation"
       ],
-      "diversity": 0.794,
+      "diversity": 0.814,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-23T15:56:59.264869+00:00"
+    "updated_at": "2026-12-24T08:25:41.368127+00:00"
   },
   "Aerodynamic (disambiguation)": {
     "score": 10.0,
