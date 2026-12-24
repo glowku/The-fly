@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-24 13:21:39 UTC
+**Dernière mise à jour** : 2026-12-24 19:48:22 UTC
 
 ## Objectif de l'agent
 
@@ -11,15 +11,15 @@ Formule d'optimisation : `coverage_factor × average_quality`
 | Objectif | Cible | Actuel |
 |----------|-------|--------|
 | Score global | maximiser | **38.996** |
-| Concepts traités | 200 | **207** |
+| Concepts traités | 200 | **212** |
 | Qualité moyenne | ≥ 7.5 | **9.75/10** |
 
 ## Métriques actuelles
 
 | Métrique | Valeur |
 |----------|--------|
-| Concepts traités (nœuds) | **207** |
-| Arêtes du graphe | 356 |
+| Concepts traités (nœuds) | **212** |
+| Arêtes du graphe | 443 |
 | Frontière (à explorer) | 25 |
 | Profondeur max | 10 |
 | Score qualité moyen | **9.75/10** |
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-24T09:10:22  triage          
-2026-12-24T09:11:31  auto_learn_cyc  
-2026-12-24T09:13:40  auto_learn_cyc  
-2026-12-24T09:13:42  triage_restore  
-2026-12-24T09:13:42  triage          
-2026-12-24T09:15:49  auto_learn_cyc  
-2026-12-24T09:17:56  auto_learn_cyc  
-2026-12-24T09:17:59  triage_restore  
-2026-12-24T09:17:59  triage          
-2026-12-24T09:20:06  auto_learn_cyc  
-2026-12-24T10:10:59  triage_restore  
-2026-12-24T10:11:00  triage_restore  
-2026-12-24T10:11:00  triage          
-2026-12-24T10:11:09  auto_learn_cyc  
-2026-12-24T12:58:35  parallel_learn  
+2026-12-24T17:27:49  auto_learn_cyc  
+2026-12-24T17:27:51  triage_restore  
+2026-12-24T17:27:51  triage          
+2026-12-24T17:30:02  auto_learn_cyc  
+2026-12-24T17:32:11  auto_learn_cyc  
+2026-12-24T17:32:13  triage_restore  
+2026-12-24T17:32:13  triage          
+2026-12-24T17:34:21  auto_learn_cyc  
+2026-12-24T18:41:32  triage_restore  
+2026-12-24T18:41:32  triage_restore  
+2026-12-24T18:41:32  triage          
+2026-12-24T18:41:44  auto_learn_cyc  
+2026-12-24T19:15:55  densify_edges   
+2026-12-24T19:15:55  inject_skill_n  
+2026-12-24T19:43:58  parallel_learn  
 ```
 
 ## Architecture de l'agent
