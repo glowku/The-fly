@@ -1,19 +1,22 @@
 # Insect
 
-Les insectes sont les invertébrés du classe Insecta, représentant le plus grand groupe du phylum Arthropoda. Ils se distinguent par un exosquelette, un corps tripartite (tête, tronc et abdomen), trois paires de pattes articulées, des yeux composés et une paire d’antenne. Avec plus d’un million d’espèces décrites, ils constituent plus de la moitié de toutes les espèces animales connues, illustrant une diversité biologique exceptionnelle.
+Les insectes sont les invertébrés du classe Insecta, constituant le groupe le plus vaste du phylum Arthropoda. Leur morphologie se caractérise par un exosquelette, un corps tripartite (tête, tronc et abdomen), trois paires de pattes articulées, des yeux composés et une paire d’antenne. Avec plus d’un million d’espèces décrites, ils représentent plus de la moitié de toutes les espèces animales.
 
 ## Morphologie et anatomie
 
-Le corps d’un insecte est divisé en trois sections distinctes : la tête, qui abrite les organes sensoriels et la bouche; le tronc (ou thorax), sur lequel reposent les trois paires de pattes et, dans la plupart des cas, les ailes; et l’abdomen, contenant les organes digestifs, reproducteurs et respiratoires. L’exosquelette, composé de chitine, offre protection et soutien structurel tout en permettant la croissance par exuviation. Les yeux composés, formés de milliers de facettes, confèrent une vision panoramique, tandis que les antennes servent de récepteurs sensoriels. Les insectes respirent à travers un réseau de tubes appelé trachées, dont les ouvertures externes sont appelées spiracles (voir [[Spiracle (arthropods)]]).
+Les insectes possèdent un exosquelette protégeant leurs organes internes tout en permettant une croissance par moult. Le corps est divisé en trois sections distinctes : la tête, qui abrite les antennes et les yeux composés; le thorax, sur lequel reposent les trois paires de pattes et, dans la plupart des cas, les ailes; et l’abdomen, contenant les systèmes digestif, reproducteur et respiratoire. Les spiracles, ouvertures respiratoires situées le long du thorax et de l’abdomen, permettent l’échange gazeux avec l’environnement.
 
-## Diversité et écologie
+## Diversité et distribution
 
-Les insectes occupent pratiquement tous les habitats terrestres et aquatiques, des forêts tropicales aux déserts, en passant par les zones humides et les milieux urbains. Leur rôle écologique est immense : pollinisateurs essentiels pour la reproduction des plantes, décomposeurs qui recyclent la matière organique, et sources de nourriture pour une multitude d’autres animaux. Certains groupes, comme les coléoptères (coléoptères), les lépidoptères (papillons) et les hyménoptères (abeilles, guêpes), sont particulièrement diversifiés. Les adaptations anti-predatrices, telles que la camouflage, la mimétisme ou la défense chimique, sont courantes dans ce groupe (voir [[Anti-predator adaptation]]).
+Les insectes sont le groupe d’animaux le plus diversifié, avec plus d’un million d’espèces validées. Cette diversité se manifeste par une variété de formes, de tailles et de modes de vie, allant des coléoptères aux hyménoptères, en passant par les lépidoptères et les dipteres. Leur présence est mondiale, s’adaptant à presque tous les habitats, des forêts tropicales aux déserts arides, et ils jouent un rôle crucial dans les écosystèmes, notamment en tant que pollinisateurs, décomposeurs et sources de nourriture pour d’autres animaux.
+
+## Rôle écologique et économique
+
+En tant que pollinisateurs, les insectes assurent la reproduction de nombreuses plantes, y compris les cultures alimentaires. Ils contribuent également à la décomposition de la matière organique, favorisant la fertilité des sols. Cependant, certains insectes peuvent devenir des nuisibles, affectant l’agriculture et la santé publique. Leur capacité à se reproduire rapidement et à évoluer rapidement les rend à la fois indispensables et parfois problématiques pour les humains.
 
 ## Voir aussi
 
-[[Insect flight]]  
-[[Spiracle (arthropods)]]  
-[[Anti-predator adaptation]]  
-[[Alderfly]]  
-[[Windhover]]
+- [[Insect flight]]
+- [[Spiracle (arthropods)]]
+- [[Alderfly]]
+- [[Anti-predator adaptation]]
