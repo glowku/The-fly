@@ -10918,3 +10918,4 @@
 {"ts": "2026-12-24T01:42:45.242428+00:00", "type": "plan", "title": "Larvacean", "action": "branch", "priority": 146.0, "reason": "leaf_no_children", "skill": "entomologie", "relevance": 1.0}
 {"ts": "2026-12-24T01:42:45.693978+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Larvacean"}
 {"ts": "2026-12-24T01:42:45.694026+00:00", "type": "branch", "title": "Larvacean", "children_discovered": 0, "skill": "entomologie"}
+{"ts": "2026-12-24T04:13:19.175838+00:00", "type": "parallel_learn", "skill": "entomologie", "learned": 0, "workers": 4, "parent": "Aer Lingus Flight 164"}
