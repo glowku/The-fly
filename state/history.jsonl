@@ -11080,3 +11080,4 @@
 {"ts": "2026-12-25T16:18:24.519752+00:00", "type": "plan", "title": "Larvacean", "action": "branch", "priority": 146.0, "reason": "leaf_no_children", "skill": "entomologie", "relevance": 1.0}
 {"ts": "2026-12-25T16:18:24.824575+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Larvacean"}
 {"ts": "2026-12-25T16:18:24.824623+00:00", "type": "branch", "title": "Larvacean", "children_discovered": 0, "skill": "entomologie"}
+{"ts": "2026-12-25T18:06:44.538764+00:00", "type": "parallel_learn", "skill": "entomologie", "learned": 0, "workers": 4, "parent": "Larvacean"}
