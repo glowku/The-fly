@@ -660,22 +660,21 @@
     "updated_at": "2026-09-16T22:48:30.446843+00:00"
   },
   "Insect": {
-    "score": 10.0,
+    "score": 8.2,
     "metrics": {
-      "words": 321,
-      "sections": 4,
-      "links": 4,
+      "words": 130,
+      "sections": 3,
+      "links": 3,
       "link_list": [
-        "Insect flight",
-        "Anti-predator adaptation",
-        "Spiracle (arthropods)",
-        "Alderfly"
+        "Diptera",
+        "Fly",
+        "Insect"
       ],
-      "diversity": 0.8,
+      "diversity": 0.852,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-24T21:06:00.226624+00:00"
+    "updated_at": "2026-12-25T08:42:08.058781+00:00"
   },
   "Aerodynamic (disambiguation)": {
     "score": 10.0,

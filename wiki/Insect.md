@@ -1,22 +1,18 @@
 # Insect
 
-Les insectes sont les invertébrés du classe Insecta, constituant le groupe le plus vaste du phylum Arthropoda. Leur morphologie se caractérise par un exosquelette, un corps tripartite (tête, tronc et abdomen), trois paires de pattes articulées, des yeux composés et une paire d’antenne. Avec plus d’un million d’espèces décrites, ils représentent plus de la moitié de toutes les espèces animales.
+Insects are invertebrates of the class Insecta. They are the largest group within the arthropod phylum. Insects have an exoskeleton, a three-part body, three pairs of jointed legs, compound eyes, and a pair of antennae. Insects are the most diverse group of animals, with more than a million described species; they represent more than half of all animal species.
 
-## Morphologie et anatomie
+## Contexte
 
-Les insectes possèdent un exosquelette protégeant leurs organes internes tout en permettant une croissance par moult. Le corps est divisé en trois sections distinctes : la tête, qui abrite les antennes et les yeux composés; le thorax, sur lequel reposent les trois paires de pattes et, dans la plupart des cas, les ailes; et l’abdomen, contenant les systèmes digestif, reproducteur et respiratoire. Les spiracles, ouvertures respiratoires situées le long du thorax et de l’abdomen, permettent l’échange gazeux avec l’environnement.
+Ce concept a été intégré automatiquement dans le graphe de connaissance à partir de sources encyclopédiques publiques. Il s'inscrit dans le réseau de notions reliées au sujet racine exploré par l'agent.
 
-## Diversité et distribution
+## Points clés
 
-Les insectes sont le groupe d’animaux le plus diversifié, avec plus d’un million d’espèces validées. Cette diversité se manifeste par une variété de formes, de tailles et de modes de vie, allant des coléoptères aux hyménoptères, en passant par les lépidoptères et les dipteres. Leur présence est mondiale, s’adaptant à presque tous les habitats, des forêts tropicales aux déserts arides, et ils jouent un rôle crucial dans les écosystèmes, notamment en tant que pollinisateurs, décomposeurs et sources de nourriture pour d’autres animaux.
-
-## Rôle écologique et économique
-
-En tant que pollinisateurs, les insectes assurent la reproduction de nombreuses plantes, y compris les cultures alimentaires. Ils contribuent également à la décomposition de la matière organique, favorisant la fertilité des sols. Cependant, certains insectes peuvent devenir des nuisibles, affectant l’agriculture et la santé publique. Leur capacité à se reproduire rapidement et à évoluer rapidement les rend à la fois indispensables et parfois problématiques pour les humains.
+Les éléments factuels proviennent du résumé source. L'article pourra être enrichi lors d'un cycle de réparation si de nouvelles informations pertinentes apparaissent dans le graphe.
 
 ## Voir aussi
 
-- [[Insect flight]]
-- [[Spiracle (arthropods)]]
-- [[Alderfly]]
-- [[Anti-predator adaptation]]
+[[Insect]]
+[[Fly]]
+[[Insect]]
+[[Diptera]]
