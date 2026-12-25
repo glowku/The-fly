@@ -1642,6 +1642,14 @@
       "kind": "skill",
       "skill": "recherche_image",
       "level": 10.0
+    },
+    "Geometric drawing": {
+      "depth": 4,
+      "created_at": "2026-12-25T11:16:02.946724+00:00",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geometric_drawing"
+      ],
+      "updated_at": "2026-12-25T11:16:02.946732+00:00"
     }
   },
   "edges": [
@@ -3360,6 +3368,14 @@
       "to": "Aer Lingus Flight 164",
       "kind": "skill_link",
       "skill": "entomologie"
+    },
+    {
+      "from": "Aer Lingus Flight 164",
+      "to": "Geometric drawing"
+    },
+    {
+      "from": "Geometric drawing",
+      "to": "Blind contour drawing"
     }
   ],
   "frontier": [
@@ -3381,7 +3397,6 @@
     "Ectoparasite",
     "Aurelian (entomology)",
     "Australian Entomological Society",
-    "Geometric drawing",
     "Drawing board",
     "Thorax (insect anatomy)",
     "Arthropod cuticle",

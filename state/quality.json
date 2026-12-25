@@ -8213,5 +8213,25 @@
       "has_h1": true
     },
     "updated_at": "2026-12-21T20:37:03.448685+00:00"
+  },
+  "Geometric drawing": {
+    "score": 10.0,
+    "metrics": {
+      "words": 350,
+      "sections": 4,
+      "links": 6,
+      "link_list": [
+        "Aeroflot Flight 7841",
+        "Template-Based Graph Clustering",
+        "Aeroflot Flight 3603",
+        "Blind contour drawing",
+        "Aer Lingus Flight 164",
+        "AIRES Flight 585"
+      ],
+      "diversity": 0.76,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-25T11:16:02.945075+00:00"
   }
 }
