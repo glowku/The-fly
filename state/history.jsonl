@@ -11054,3 +11054,6 @@
 {"ts": "2026-12-25T10:20:25.426088+00:00", "type": "auto_learn_cycle", "cycle": 1, "actions": [{"wiki_learn": false}]}
 {"ts": "2026-12-25T11:16:03.326784+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Geometric drawing"}
 {"ts": "2026-12-25T11:16:05.990303+00:00", "type": "parallel_learn", "skill": "entomologie", "learned": 1, "titles": ["Geometric drawing"], "workers": 4, "cpu": 4, "frontier_added": 0, "parent": "Aer Lingus Flight 164", "recent": ["Insect", "Aer Lingus Flight 164", "AIRES Flight 585", "Aeroflot Flight 498", "Aeroflot Flight 3603", "Aeroflot Flight 7841", "Air India Flight 182", "Aeroflot Flight 101/435"]}
+{"ts": "2026-12-25T13:25:14.014388+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-25T13:25:14.057791+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-25T13:25:14.104344+00:00", "type": "triage", "moved_to_quarantine": 0, "deduped": 0, "active_nodes": 208, "active_edges": 358, "archived_edges": 0, "frontier": 24, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
