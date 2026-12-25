@@ -11048,3 +11048,7 @@
 {"ts": "2026-12-25T08:42:06.092121+00:00", "type": "plan", "title": "Insects", "action": "expand", "priority": 119.6, "reason": "frontier_new", "skill": "entomologie", "relevance": 1.0}
 {"ts": "2026-12-25T08:42:08.143273+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Insect"}
 {"ts": "2026-12-25T08:42:10.024829+00:00", "type": "expand", "title": "Insect", "score": 8.2, "depth": 3, "discovered": 22, "objective": 38.978, "skill": "entomologie"}
+{"ts": "2026-12-25T10:20:16.313577+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-25T10:20:16.369664+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-25T10:20:16.432341+00:00", "type": "triage", "moved_to_quarantine": 5, "deduped": 0, "active_nodes": 207, "active_edges": 356, "archived_edges": 89, "frontier": 25, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [{"title": "skill:ecologie", "reason": "low_rel=0.0"}, {"title": "skill:comportement", "reason": "low_rel=0.0"}, {"title": "skill:representation", "reason": "low_rel=0.0"}, {"title": "skill:raisonnement", "reason": "low_rel=0.0"}, {"title": "skill:securite_defensive", "reason": "low_rel=0.0"}], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
+{"ts": "2026-12-25T10:20:25.426088+00:00", "type": "auto_learn_cycle", "cycle": 1, "actions": [{"wiki_learn": false}]}
