@@ -11047,3 +11047,4 @@
 {"ts": "2026-12-25T07:01:28.079177+00:00", "type": "inject_skill_nodes", "nodes": 5, "edges": 73}
 {"ts": "2026-12-25T08:42:06.092121+00:00", "type": "plan", "title": "Insects", "action": "expand", "priority": 119.6, "reason": "frontier_new", "skill": "entomologie", "relevance": 1.0}
 {"ts": "2026-12-25T08:42:08.143273+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Insect"}
+{"ts": "2026-12-25T08:42:10.024829+00:00", "type": "expand", "title": "Insect", "score": 8.2, "depth": 3, "discovered": 22, "objective": 38.978, "skill": "entomologie"}
