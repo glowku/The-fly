@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-24 23:56:17 UTC
+**Dernière mise à jour** : 2026-12-25 05:04:19 UTC
 
 ## Objectif de l'agent
 
@@ -24,7 +24,7 @@ Formule d'optimisation : `coverage_factor × average_quality`
 | Profondeur max | 10 |
 | Score qualité moyen | **9.75/10** |
 | Score objectif (coverage × quality) | **38.996** |
-| Actions dernières 24 h | 124 |
+| Actions dernières 24 h | 101 |
 
 ## Répartition de la qualité
 
@@ -55,14 +55,6 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-24T22:43:26  triage_restore  
-2026-12-24T22:43:26  triage          
-2026-12-24T23:10:46  triage_restore  
-2026-12-24T23:10:46  triage_restore  
-2026-12-24T23:10:46  triage          
-2026-12-24T23:11:56  auto_learn_cyc  
-2026-12-24T23:14:05  auto_learn_cyc  
-2026-12-24T23:14:07  triage_restore  
 2026-12-24T23:14:07  triage          
 2026-12-24T23:16:15  auto_learn_cyc  
 2026-12-24T23:18:24  auto_learn_cyc  
@@ -70,6 +62,14 @@ Formule d'optimisation : `coverage_factor × average_quality`
 2026-12-24T23:18:26  triage          
 2026-12-24T23:20:34  auto_learn_cyc  
 2026-12-24T23:50:59  parallel_learn  
+2026-12-25T01:16:23  triage_restore  
+2026-12-25T01:16:23  triage_restore  
+2026-12-25T01:16:23  triage          
+2026-12-25T01:16:40  auto_learn_cyc  
+2026-12-25T01:35:02  plan            Larvacean
+2026-12-25T01:35:03  skill_reinforc  
+2026-12-25T01:35:03  branch          Larvacean
+2026-12-25T03:55:52  parallel_learn  
 ```
 
 ## Architecture de l'agent
