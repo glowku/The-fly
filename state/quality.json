@@ -660,24 +660,17 @@
     "updated_at": "2026-09-16T22:48:30.446843+00:00"
   },
   "Insect": {
-    "score": 10.0,
+    "score": 5.37,
     "metrics": {
-      "words": 312,
-      "sections": 4,
-      "links": 6,
-      "link_list": [
-        "Windhover",
-        "Anti-predator adaptation",
-        "Insect flight",
-        "Hover (EP)",
-        "Spiracle (arthropods)",
-        "Bird flight"
-      ],
-      "diversity": 0.851,
+      "words": 164,
+      "sections": 1,
+      "links": 0,
+      "link_list": [],
+      "diversity": 0.818,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-26T15:06:07.158462+00:00"
+    "updated_at": "2026-12-26T23:26:22.988721+00:00"
   },
   "Aerodynamic (disambiguation)": {
     "score": 10.0,
