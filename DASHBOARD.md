@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-25 23:43:27 UTC
+**Dernière mise à jour** : 2026-12-26 04:50:46 UTC
 
 ## Objectif de l'agent
 
@@ -24,7 +24,7 @@ Formule d'optimisation : `coverage_factor × average_quality`
 | Profondeur max | 10 |
 | Score qualité moyen | **9.75/10** |
 | Score objectif (coverage × quality) | **38.981** |
-| Actions dernières 24 h | 100 |
+| Actions dernières 24 h | 122 |
 
 ## Répartition de la qualité
 
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-25T19:45:15  triage_restore  
-2026-12-25T19:45:15  triage          
-2026-12-25T21:27:22  triage_restore  
-2026-12-25T21:27:22  triage_restore  
-2026-12-25T21:27:23  triage          
-2026-12-25T21:28:30  auto_learn_cyc  
-2026-12-25T21:30:36  auto_learn_cyc  
-2026-12-25T21:30:37  triage_restore  
-2026-12-25T21:30:37  triage          
-2026-12-25T21:32:42  auto_learn_cyc  
-2026-12-25T21:34:47  auto_learn_cyc  
-2026-12-25T21:34:49  triage_restore  
-2026-12-25T21:34:49  triage          
-2026-12-25T21:36:54  auto_learn_cyc  
-2026-12-25T23:38:09  parallel_learn  
+2026-12-26T01:33:25  skill_reinforc  
+2026-12-26T01:33:25  branch          Larvacean
+2026-12-26T02:31:19  triage_restore  
+2026-12-26T02:31:19  triage_restore  
+2026-12-26T02:31:19  triage          
+2026-12-26T02:32:25  auto_learn_cyc  
+2026-12-26T02:34:31  auto_learn_cyc  
+2026-12-26T02:34:32  triage_restore  
+2026-12-26T02:34:32  triage          
+2026-12-26T02:36:37  auto_learn_cyc  
+2026-12-26T02:38:41  auto_learn_cyc  
+2026-12-26T02:38:43  triage_restore  
+2026-12-26T02:38:43  triage          
+2026-12-26T02:40:48  auto_learn_cyc  
+2026-12-26T03:54:27  parallel_learn  
 ```
 
 ## Architecture de l'agent
