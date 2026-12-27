@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-27 18:43:26 UTC
+**Dernière mise à jour** : 2026-12-27 23:31:17 UTC
 
 ## Objectif de l'agent
 
@@ -20,11 +20,11 @@ Formule d'optimisation : `coverage_factor × average_quality`
 |----------|--------|
 | Concepts traités (nœuds) | **209** |
 | Arêtes du graphe | 359 |
-| Frontière (à explorer) | 25 |
+| Frontière (à explorer) | 26 |
 | Profondeur max | 10 |
 | Score qualité moyen | **9.75/10** |
 | Score objectif (coverage × quality) | **39.0** |
-| Actions dernières 24 h | 127 |
+| Actions dernières 24 h | 122 |
 
 ## Répartition de la qualité
 
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-27T16:50:09  plan            Insects
-2026-12-27T16:50:11  skill_reinforc  
-2026-12-27T16:50:14  expand          Insect score=10.0
-2026-12-27T17:03:27  triage_restore  
-2026-12-27T17:03:27  triage_restore  
-2026-12-27T17:03:27  triage          
-2026-12-27T17:04:43  auto_learn_cyc  
-2026-12-27T17:06:57  auto_learn_cyc  
-2026-12-27T17:06:59  triage_restore  
-2026-12-27T17:06:59  triage          
-2026-12-27T17:09:09  auto_learn_cyc  
-2026-12-27T17:11:20  auto_learn_cyc  
-2026-12-27T17:11:23  triage_restore  
-2026-12-27T17:11:23  triage          
-2026-12-27T17:13:33  auto_learn_cyc  
+2026-12-27T21:16:40  plan            Diptera of Patagonia and South Chile
+2026-12-27T21:16:40  skill_reinforc  
+2026-12-27T21:16:40  branch          Diptera of Patagonia and South Chile
+2026-12-27T22:34:56  triage_restore  
+2026-12-27T22:34:56  triage_restore  
+2026-12-27T22:34:56  triage          
+2026-12-27T22:36:03  auto_learn_cyc  
+2026-12-27T22:38:08  auto_learn_cyc  
+2026-12-27T22:38:10  triage_restore  
+2026-12-27T22:38:10  triage          
+2026-12-27T22:40:15  auto_learn_cyc  
+2026-12-27T22:42:19  auto_learn_cyc  
+2026-12-27T22:42:21  triage_restore  
+2026-12-27T22:42:21  triage          
+2026-12-27T22:44:26  auto_learn_cyc  
 ```
 
 ## Architecture de l'agent
