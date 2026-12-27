@@ -6688,18 +6688,6 @@
   "edges": [
     {
       "from": "skill:comportement",
-      "to": "Wing",
-      "kind": "skill_link",
-      "skill": "comportement"
-    },
-    {
-      "from": "skill:comportement",
-      "to": "Insect behaviour",
-      "kind": "skill_link",
-      "skill": "comportement"
-    },
-    {
-      "from": "skill:comportement",
       "to": "Swarm behaviour",
       "kind": "skill_link",
       "skill": "comportement"
@@ -17991,8 +17979,16 @@
     {
       "from": "Insect",
       "to": "Abdomen (insect anatomy)"
+    },
+    {
+      "from": "Diptera of Patagonia and South Chile",
+      "to": "Crane flies"
+    },
+    {
+      "from": "Diptera of Patagonia and South Chile",
+      "to": "Horse-fly"
     }
   ],
   "dedup_map": {},
-  "updated_at": "2026-12-27T19:40:53.241949+00:00"
+  "updated_at": "2026-12-27T22:34:56.222720+00:00"
 }
