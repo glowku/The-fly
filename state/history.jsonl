@@ -11321,3 +11321,5 @@
 {"ts": "2026-12-27T13:04:02.207065+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Diptera of Patagonia and South Chile"}
 {"ts": "2026-12-27T13:04:04.532355+00:00", "type": "auto_learn_expand", "title": "Diptera of Patagonia and South Chile", "skill": "entomologie", "score": 10.0, "objective": 38.956}
 {"ts": "2026-12-27T13:04:04.533222+00:00", "type": "auto_learn_cycle", "cycle": 1, "actions": [{"wiki_learn": true}]}
+{"ts": "2026-12-27T14:00:30.870464+00:00", "type": "densify_edges", "added": 12, "orphans_before": 1, "edges_after": 372}
+{"ts": "2026-12-27T14:00:30.873211+00:00", "type": "inject_skill_nodes", "nodes": 5, "edges": 73}
