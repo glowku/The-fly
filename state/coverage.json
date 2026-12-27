@@ -1650,6 +1650,14 @@
       "kind": "skill",
       "skill": "recherche_image",
       "level": 10.0
+    },
+    "Diptera of Patagonia and South Chile": {
+      "depth": 7,
+      "created_at": "2026-12-27T13:04:02.071818+00:00",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Diptera_of_Patagonia_and_South_Chile"
+      ],
+      "updated_at": "2026-12-27T13:04:02.071823+00:00"
     }
   },
   "edges": [
@@ -3376,6 +3384,14 @@
     {
       "from": "Geometric drawing",
       "to": "Blind contour drawing"
+    },
+    {
+      "from": "Larvacean",
+      "to": "Diptera of Patagonia and South Chile"
+    },
+    {
+      "from": "Diptera of Patagonia and South Chile",
+      "to": "Crane flies"
     }
   ],
   "frontier": [
@@ -3402,7 +3418,8 @@
     "Arthropod cuticle",
     "Aerodynamic lift",
     "Human interactions with insects",
-    "Glossary of entomology terms"
+    "Glossary of entomology terms",
+    "Crane flies"
   ],
   "max_depth": 10
 }

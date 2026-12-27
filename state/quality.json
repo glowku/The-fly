@@ -8229,5 +8229,23 @@
       "has_h1": true
     },
     "updated_at": "2026-12-25T11:16:02.945075+00:00"
+  },
+  "Diptera of Patagonia and South Chile": {
+    "score": 10.0,
+    "metrics": {
+      "words": 322,
+      "sections": 4,
+      "links": 4,
+      "link_list": [
+        "Anti-predator adaptation",
+        "Insect flight",
+        "Bird flight",
+        "Windhover"
+      ],
+      "diversity": 0.81,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-27T13:04:02.070806+00:00"
   }
 }
