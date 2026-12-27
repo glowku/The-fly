@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-27 12:45:32 UTC
+**Dernière mise à jour** : 2026-12-27 18:43:26 UTC
 
 ## Objectif de l'agent
 
@@ -10,29 +10,29 @@ Formule d'optimisation : `coverage_factor × average_quality`
 
 | Objectif | Cible | Actuel |
 |----------|-------|--------|
-| Score global | maximiser | **38.954** |
-| Concepts traités | 200 | **208** |
-| Qualité moyenne | ≥ 7.5 | **9.74/10** |
+| Score global | maximiser | **39.0** |
+| Concepts traités | 200 | **209** |
+| Qualité moyenne | ≥ 7.5 | **9.75/10** |
 
 ## Métriques actuelles
 
 | Métrique | Valeur |
 |----------|--------|
-| Concepts traités (nœuds) | **208** |
-| Arêtes du graphe | 358 |
-| Frontière (à explorer) | 24 |
+| Concepts traités (nœuds) | **209** |
+| Arêtes du graphe | 359 |
+| Frontière (à explorer) | 25 |
 | Profondeur max | 10 |
-| Score qualité moyen | **9.74/10** |
-| Score objectif (coverage × quality) | **38.954** |
-| Actions dernières 24 h | 125 |
+| Score qualité moyen | **9.75/10** |
+| Score objectif (coverage × quality) | **39.0** |
+| Actions dernières 24 h | 127 |
 
 ## Répartition de la qualité
 
 | Niveau | Nombre d'articles |
 |--------|-------------------|
-| Excellent (≥ 8) | 405 |
+| Excellent (≥ 8) | 407 |
 | Bon (6 – 8) | 9 |
-| Moyen (4 – 6) | 5 |
+| Moyen (4 – 6) | 4 |
 | Faible (< 4) | 0 |
 
 ## Top articles par qualité
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-27T09:14:55  triage_restore  
-2026-12-27T09:14:55  triage_restore  
-2026-12-27T09:14:55  triage          
-2026-12-27T09:16:09  auto_learn_cyc  
-2026-12-27T09:18:18  auto_learn_cyc  
-2026-12-27T09:18:20  triage_restore  
-2026-12-27T09:18:21  triage          
-2026-12-27T09:20:29  auto_learn_cyc  
-2026-12-27T09:22:38  auto_learn_cyc  
-2026-12-27T09:22:40  triage_restore  
-2026-12-27T09:22:40  triage          
-2026-12-27T09:24:49  auto_learn_cyc  
-2026-12-27T09:54:29  plan            Larvacean
-2026-12-27T09:54:29  skill_reinforc  
-2026-12-27T09:54:29  branch          Larvacean
+2026-12-27T16:50:09  plan            Insects
+2026-12-27T16:50:11  skill_reinforc  
+2026-12-27T16:50:14  expand          Insect score=10.0
+2026-12-27T17:03:27  triage_restore  
+2026-12-27T17:03:27  triage_restore  
+2026-12-27T17:03:27  triage          
+2026-12-27T17:04:43  auto_learn_cyc  
+2026-12-27T17:06:57  auto_learn_cyc  
+2026-12-27T17:06:59  triage_restore  
+2026-12-27T17:06:59  triage          
+2026-12-27T17:09:09  auto_learn_cyc  
+2026-12-27T17:11:20  auto_learn_cyc  
+2026-12-27T17:11:23  triage_restore  
+2026-12-27T17:11:23  triage          
+2026-12-27T17:13:33  auto_learn_cyc  
 ```
 
 ## Architecture de l'agent
