@@ -660,17 +660,24 @@
     "updated_at": "2026-09-16T22:48:30.446843+00:00"
   },
   "Insect": {
-    "score": 5.37,
+    "score": 10.0,
     "metrics": {
-      "words": 164,
-      "sections": 1,
-      "links": 0,
-      "link_list": [],
-      "diversity": 0.818,
+      "words": 340,
+      "sections": 4,
+      "links": 6,
+      "link_list": [
+        "Windhover",
+        "Spiracle (arthropods)",
+        "Insect flight",
+        "Royal Entomological Society",
+        "Bird flight",
+        "Hover (EP)"
+      ],
+      "diversity": 0.825,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-26T23:26:22.988721+00:00"
+    "updated_at": "2026-12-27T16:50:11.656618+00:00"
   },
   "Aerodynamic (disambiguation)": {
     "score": 10.0,
