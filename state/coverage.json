@@ -3388,6 +3388,14 @@
     {
       "from": "Larvacean",
       "to": "Diptera of Patagonia and South Chile"
+    },
+    {
+      "from": "Diptera of Patagonia and South Chile",
+      "to": "Crane flies"
+    },
+    {
+      "from": "Diptera of Patagonia and South Chile",
+      "to": "Horse-fly"
     }
   ],
   "frontier": [
@@ -3415,7 +3423,8 @@
     "Aerodynamic lift",
     "Human interactions with insects",
     "Glossary of entomology terms",
-    "Crane flies"
+    "Crane flies",
+    "Horse-fly"
   ],
   "max_depth": 10
 }
