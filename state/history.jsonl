@@ -11381,3 +11381,7 @@
 {"ts": "2026-12-27T23:41:54.251861+00:00", "type": "auto_learn_cycle", "cycle": 4, "actions": [{"wiki_learn": false}]}
 {"ts": "2026-12-27T23:41:56.329075+00:00", "type": "triage_restore", "restored": 0, "sample": []}
 {"ts": "2026-12-27T23:41:56.373273+00:00", "type": "triage", "moved_to_quarantine": 0, "deduped": 0, "active_nodes": 209, "active_edges": 359, "archived_edges": 0, "frontier": 26, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
+{"ts": "2026-12-28T00:58:59.059964+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-28T00:58:59.098081+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-28T00:58:59.134403+00:00", "type": "triage", "moved_to_quarantine": 0, "deduped": 0, "active_nodes": 209, "active_edges": 359, "archived_edges": 0, "frontier": 26, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
+{"ts": "2026-12-28T00:59:06.175473+00:00", "type": "auto_learn_cycle", "cycle": 1, "actions": [{"wiki_learn": false}]}
