@@ -11388,3 +11388,4 @@
 {"ts": "2026-12-28T01:29:39.177552+00:00", "type": "plan", "title": "Diptera of Patagonia and South Chile", "action": "branch", "priority": 161.0, "reason": "leaf_no_children", "skill": "entomologie", "relevance": 1.0}
 {"ts": "2026-12-28T01:29:39.565030+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Diptera of Patagonia and South Chile"}
 {"ts": "2026-12-28T01:29:39.565084+00:00", "type": "branch", "title": "Diptera of Patagonia and South Chile", "children_discovered": 0, "skill": "entomologie"}
+{"ts": "2026-12-28T01:50:52.362054+00:00", "type": "parallel_learn", "skill": "entomologie", "learned": 0, "workers": 4, "parent": "Air India Flight 182"}
