@@ -6688,12 +6688,6 @@
   "edges": [
     {
       "from": "skill:comportement",
-      "to": "Fly",
-      "kind": "skill_link",
-      "skill": "comportement"
-    },
-    {
-      "from": "skill:comportement",
       "to": "Wing",
       "kind": "skill_link",
       "skill": "comportement"
@@ -17993,8 +17987,12 @@
       "to": "Data validation",
       "kind": "skill_link",
       "skill": "securite_defensive"
+    },
+    {
+      "from": "Diptera of Patagonia and South Chile",
+      "to": "Crane flies"
     }
   ],
   "dedup_map": {},
-  "updated_at": "2026-12-28T00:58:59.127091+00:00"
+  "updated_at": "2026-12-28T05:40:05.774721+00:00"
 }
