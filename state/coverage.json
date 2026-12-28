@@ -1371,11 +1371,11 @@
     },
     "Insect": {
       "depth": 3,
-      "created_at": "2026-12-27T16:50:11.872261+00:00",
+      "created_at": "2026-12-28T08:46:22.087111+00:00",
       "sources": [
         "https://en.wikipedia.org/wiki/Insect"
       ],
-      "updated_at": "2026-12-27T16:50:11.872269+00:00"
+      "updated_at": "2026-12-28T08:46:22.087121+00:00"
     },
     "Diptera of Patagonia and South Chile": {
       "depth": 7,
@@ -3908,6 +3908,10 @@
       "to": "Data validation",
       "kind": "skill_link",
       "skill": "securite_defensive"
+    },
+    {
+      "from": "Insect",
+      "to": "Aerodynamic lift"
     }
   ],
   "frontier": [

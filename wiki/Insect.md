@@ -1,24 +1,23 @@
 # Insect
 
-Les insectes sont des invertébrés appartenant à la classe **Insecta**. Ils constituent le groupe le plus diversifié du phylum Arthropoda, avec plus d’un million d’espèces décrites, représentant ainsi plus de la moitié de toutes les espèces animales. Leur morphologie se caractérise par un exosquelette, un corps segmenté en trois parties (tête, thorax, abdomen), trois paires de pattes articulées, des yeux composés et une paire d’antenne.
+Les insectes sont les invertébrés du classe Insecta, représentant le groupe le plus étendu du phylum Arthropoda. Ils se caractérisent par un exosquelette, un corps segmenté en tête, tronc et abdomen, trois paires de pattes articulées, des yeux composés et une paire d’antenne. Cette diversité leur a permis d’occuper presque tous les habitats terrestres et aquatiques, et plus d’un million d’espèces ont déjà été décrites, constituant ainsi plus de la moitié de l’ensemble des espèces animales.
 
 ## Morphologie et anatomie
 
-L’exosquelette des insectes, composé de chitine, offre protection et soutien tout en limitant la croissance, nécessitant une mouche. Le corps tripartite permet une spécialisation fonctionnelle : la tête abrite les organes sensoriels et la bouche, le thorax porte les pattes et, chez les volants, les ailes, et l’abdomen contient les organes digestifs, reproducteurs et respiratoires. Les yeux composés, formés de milliers de facettes, confèrent une vision panoramique, tandis que les antennes servent de récepteurs sensoriels. Les spiracles, petites ouvertures situées sur l’abdomen, servent de points d’entrée pour l’air dans le système trachéal, assurant la respiration.
+Le corps d’un insecte est divisé en trois parties distinctes : la tête, qui abrite les organes sensoriels et la bouche; le thorax, sur lequel reposent les trois paires de pattes et, chez la plupart des espèces, les ailes; et l’abdomen, contenant les organes digestifs, reproducteurs et respiratoires. L’exosquelette, composé de chitine, protège l’insecte tout en lui permettant de se mouvoir grâce aux articulations de ses pattes. Les yeux composés, constitués de milliers de facettes, offrent une vision panoramique, tandis que les antennes servent de récepteurs sensoriels essentiels à la navigation et à la communication.
 
-## Diversité et écologie
+## Diversité et distribution
 
-Les insectes occupent pratiquement tous les biomes terrestres et aquatiques, jouant des rôles essentiels tels que pollinisateurs, décomposeurs, prédateurs et proies. Leur capacité à se reproduire rapidement et à évoluer rapidement favorise une adaptation à des niches variées. Le vol, présent chez une grande majorité d’espèces, est rendu possible grâce à des ailes légères et à un système musculaire spécialisé. Les adaptations anti-predatrices, comme les couleurs aposemiques ou les mimétiques, illustrent la complexité de leurs interactions écologiques.
+Les insectes représentent la classe la plus diversifiée d’arthropodes, avec plus d’un million d’espèces décrites. Cette diversité se manifeste par une variété de formes, de tailles et de modes de vie, allant des coléoptères aux lépidoptères, en passant par les hyménoptères et les orthoptères. Leur présence est quasi universelle : ils se trouvent dans les forêts tropicales, les déserts, les zones humides et même dans les environnements extrêmes comme les glaciers. Cette capacité d’adaptation est étroitement liée à leurs mécanismes d’anti-predation, à leur métabolisme efficace et à leur capacité de reproduction rapide.
 
-## Adaptations et comportements
+## Adaptations écologiques
 
-Les stratégies de survie des insectes incluent la cryptose, la fuite, la défense chimique et la capacité de se regrouper en colonies. Le vol, l’un des traits les plus remarquables, permet non seulement la dispersion mais aussi l’accès à des ressources alimentaires variées. Les insectes ont également développé des systèmes de communication sophistiqués, utilisant des phéromones, des vibrations et des signaux visuels pour la reproduction et la défense.
+Les insectes ont développé de nombreuses stratégies pour survivre et se reproduire. Leurs spiracles, des ouvertures respiratoires situées sur l’abdomen, permettent un échange gazeux efficace même dans des environnements pauvres en oxygène. La capacité de vol, illustrée par des phénomènes tels que le [[Insect flight]] et le [[Windhover]], offre un avantage majeur pour l’évasion, la recherche de nourriture et la dispersion. De plus, certains groupes, comme les [[Alderfly]], ont évolué des adaptations spécifiques à des niches particulières, renforçant ainsi leur succès évolutif.
 
 ## Voir aussi
 
 - [[Insect flight]]
 - [[Windhover]]
-- [[Hover (EP)]]
 - [[Bird flight]]
+- [[Anti-predator adaptation]]
 - [[Spiracle (arthropods)]]
-- [[Royal Entomological Society]]

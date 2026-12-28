@@ -662,22 +662,22 @@
   "Insect": {
     "score": 10.0,
     "metrics": {
-      "words": 340,
+      "words": 381,
       "sections": 4,
       "links": 6,
       "link_list": [
-        "Windhover",
-        "Spiracle (arthropods)",
         "Insect flight",
-        "Royal Entomological Society",
+        "Windhover",
+        "Alderfly",
+        "Anti-predator adaptation",
         "Bird flight",
-        "Hover (EP)"
+        "Spiracle (arthropods)"
       ],
-      "diversity": 0.825,
+      "diversity": 0.757,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-27T16:50:11.656618+00:00"
+    "updated_at": "2026-12-28T08:46:22.002702+00:00"
   },
   "Aerodynamic (disambiguation)": {
     "score": 10.0,
