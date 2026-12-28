@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2026-12-28 05:01:02 UTC
+**Dernière mise à jour** : 2026-12-28 15:43:47 UTC
 
 ## Objectif de l'agent
 
@@ -19,12 +19,12 @@ Formule d'optimisation : `coverage_factor × average_quality`
 | Métrique | Valeur |
 |----------|--------|
 | Concepts traités (nœuds) | **209** |
-| Arêtes du graphe | 361 |
+| Arêtes du graphe | 360 |
 | Frontière (à explorer) | 26 |
 | Profondeur max | 10 |
 | Score qualité moyen | **9.75/10** |
 | Score objectif (coverage × quality) | **39.0** |
-| Actions dernières 24 h | 118 |
+| Actions dernières 24 h | 98 |
 
 ## Répartition de la qualité
 
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2026-12-27T23:38:58  auto_learn_cyc  
-2026-12-27T23:39:00  triage_restore  
-2026-12-27T23:39:00  triage          
-2026-12-27T23:40:27  auto_learn_cyc  
-2026-12-27T23:41:54  auto_learn_cyc  
-2026-12-27T23:41:56  triage_restore  
-2026-12-27T23:41:56  triage          
-2026-12-28T00:58:59  triage_restore  
-2026-12-28T00:58:59  triage_restore  
-2026-12-28T00:58:59  triage          
-2026-12-28T00:59:06  auto_learn_cyc  
-2026-12-28T01:29:39  plan            Diptera of Patagonia and South Chile
-2026-12-28T01:29:39  skill_reinforc  
-2026-12-28T01:29:39  branch          Diptera of Patagonia and South Chile
-2026-12-28T01:50:52  parallel_learn  
+2026-12-28T07:19:12  auto_learn_cyc  
+2026-12-28T07:21:21  auto_learn_cyc  
+2026-12-28T07:21:23  triage_restore  
+2026-12-28T07:21:23  triage          
+2026-12-28T07:23:32  auto_learn_cyc  
+2026-12-28T07:27:37  densify_edges   
+2026-12-28T07:27:37  inject_skill_n  
+2026-12-28T08:46:20  plan            Insects
+2026-12-28T08:46:22  skill_reinforc  
+2026-12-28T08:46:24  expand          Insect score=10.0
+2026-12-28T09:03:24  parallel_learn  
+2026-12-28T11:15:15  triage_restore  
+2026-12-28T11:15:15  triage_restore  
+2026-12-28T11:15:15  triage          
+2026-12-28T11:15:22  auto_learn_cyc  
 ```
 
 ## Architecture de l'agent
