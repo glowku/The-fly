@@ -11533,3 +11533,5 @@
 {"ts": "2026-12-29T18:36:03.957317+00:00", "type": "plan", "title": "Chewing", "action": "branch", "priority": 146.0, "reason": "leaf_no_children", "skill": "entomologie", "relevance": 1.0}
 {"ts": "2026-12-29T18:36:04.385945+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Chewing"}
 {"ts": "2026-12-29T18:36:04.385993+00:00", "type": "branch", "title": "Chewing", "children_discovered": 0, "skill": "entomologie"}
+{"ts": "2026-12-29T20:29:28.363641+00:00", "type": "densify_edges", "added": 12, "orphans_before": 1, "edges_after": 372}
+{"ts": "2026-12-29T20:29:28.366984+00:00", "type": "inject_skill_nodes", "nodes": 5, "edges": 73}
