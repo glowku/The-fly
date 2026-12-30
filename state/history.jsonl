@@ -11611,3 +11611,4 @@
 {"ts": "2026-12-30T12:16:01.635101+00:00", "type": "auto_learn_cycle", "cycle": 4, "actions": [{"wiki_learn": false}]}
 {"ts": "2026-12-30T12:16:03.991698+00:00", "type": "triage_restore", "restored": 0, "sample": []}
 {"ts": "2026-12-30T12:16:04.035233+00:00", "type": "triage", "moved_to_quarantine": 0, "deduped": 0, "active_nodes": 209, "active_edges": 360, "archived_edges": 0, "frontier": 26, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
+{"ts": "2026-12-30T12:18:11.351003+00:00", "type": "auto_learn_cycle", "cycle": 5, "actions": [{"wiki_learn": false}]}
