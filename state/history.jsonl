@@ -11696,3 +11696,5 @@
 {"ts": "2026-12-31T07:25:50.377243+00:00", "type": "inject_skill_nodes", "nodes": 5, "edges": 73}
 {"ts": "2026-12-31T08:49:02.881537+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Crane fly"}
 {"ts": "2026-12-31T08:49:05.085045+00:00", "type": "parallel_learn", "skill": "entomologie", "learned": 1, "titles": ["Crane fly"], "workers": 4, "cpu": 4, "frontier_added": 0, "parent": "Miniature insect flight", "recent": ["Insect", "Diptera of Patagonia and South Chile", "Geometric drawing", "Aer Lingus Flight 164", "AIRES Flight 585", "Aeroflot Flight 498", "Aeroflot Flight 3603", "Aeroflot Flight 7841"]}
+{"ts": "2026-12-31T09:44:18.558791+00:00", "type": "plan", "title": "Insects", "action": "expand", "priority": 119.6, "reason": "frontier_new", "skill": "entomologie", "relevance": 1.0}
+{"ts": "2026-12-31T09:44:20.747082+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Insect"}
