@@ -3408,10 +3408,6 @@
     {
       "from": "Crane fly",
       "to": "Arthropod"
-    },
-    {
-      "from": "Insect",
-      "to": "Aerodynamic lift"
     }
   ],
   "frontier": [

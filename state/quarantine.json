@@ -6688,12 +6688,6 @@
   "edges": [
     {
       "from": "skill:ecologie",
-      "to": "Parasitoid",
-      "kind": "skill_link",
-      "skill": "ecologie"
-    },
-    {
-      "from": "skill:ecologie",
       "to": "Annual Review of Entomology",
       "kind": "skill_link",
       "skill": "ecologie"
@@ -18037,8 +18031,12 @@
     {
       "from": "Crane fly",
       "to": "Antenna (biology)"
+    },
+    {
+      "from": "Insect",
+      "to": "Aerodynamic lift"
     }
   ],
   "dedup_map": {},
-  "updated_at": "2026-12-31T09:44:13.975094+00:00"
+  "updated_at": "2026-12-31T09:47:36.066770+00:00"
 }
