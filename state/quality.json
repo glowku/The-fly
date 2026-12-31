@@ -8254,5 +8254,25 @@
       "has_h1": true
     },
     "updated_at": "2026-12-27T13:04:02.070806+00:00"
+  },
+  "Crane fly": {
+    "score": 10.0,
+    "metrics": {
+      "words": 317,
+      "sections": 3,
+      "links": 6,
+      "link_list": [
+        "Spiracle (arthropods)",
+        "Basal (phylogenetics)",
+        "Bird flight",
+        "Insect flight",
+        "Windhover",
+        "Apex Predator – Easy Meat"
+      ],
+      "diversity": 0.768,
+      "has_placeholder": false,
+      "has_h1": true
+    },
+    "updated_at": "2026-12-31T08:49:02.609405+00:00"
   }
 }

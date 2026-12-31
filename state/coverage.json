@@ -1688,6 +1688,14 @@
       "kind": "skill",
       "skill": "securite_defensive",
       "level": 10.0
+    },
+    "Crane fly": {
+      "depth": 3,
+      "created_at": "2026-12-31T08:49:02.610927+00:00",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Crane_fly"
+      ],
+      "updated_at": "2026-12-31T08:49:02.610933+00:00"
     }
   },
   "edges": [
@@ -3908,6 +3916,22 @@
       "to": "Data validation",
       "kind": "skill_link",
       "skill": "securite_defensive"
+    },
+    {
+      "from": "Miniature insect flight",
+      "to": "Crane fly"
+    },
+    {
+      "from": "Crane fly",
+      "to": "Annals of the Entomological Society of America"
+    },
+    {
+      "from": "Crane fly",
+      "to": "Antenna (biology)"
+    },
+    {
+      "from": "Crane fly",
+      "to": "Arthropod"
     }
   ],
   "frontier": [
@@ -3936,7 +3960,8 @@
     "Human interactions with insects",
     "Glossary of entomology terms",
     "Crane flies",
-    "Horse-fly"
+    "Horse-fly",
+    "Annals of the Entomological Society of America"
   ],
   "max_depth": 10
 }
