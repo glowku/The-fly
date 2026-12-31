@@ -11741,3 +11741,6 @@
 {"ts": "2026-12-31T18:10:59.265085+00:00", "type": "auto_learn_cycle", "cycle": 5, "actions": [{"wiki_learn": false}]}
 {"ts": "2026-12-31T20:15:18.830162+00:00", "type": "densify_edges", "added": 12, "orphans_before": 1, "edges_after": 374}
 {"ts": "2026-12-31T20:15:18.833483+00:00", "type": "inject_skill_nodes", "nodes": 5, "edges": 73}
+{"ts": "2026-12-31T20:49:47.829002+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-31T20:49:47.878634+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2026-12-31T20:49:47.935604+00:00", "type": "triage", "moved_to_quarantine": 5, "deduped": 0, "active_nodes": 210, "active_edges": 362, "archived_edges": 85, "frontier": 27, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [{"title": "skill:ecologie", "reason": "low_rel=0.0"}, {"title": "skill:comportement", "reason": "low_rel=0.0"}, {"title": "skill:representation", "reason": "low_rel=0.0"}, {"title": "skill:raisonnement", "reason": "low_rel=0.0"}, {"title": "skill:securite_defensive", "reason": "low_rel=0.0"}], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
