@@ -11787,3 +11787,7 @@
 {"ts": "2027-01-01T03:55:37.474635+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Chewing"}
 {"ts": "2027-01-01T03:55:37.474672+00:00", "type": "branch", "title": "Chewing", "children_discovered": 0, "skill": "entomologie"}
 {"ts": "2027-01-01T04:43:21.512748+00:00", "type": "parallel_learn", "skill": "entomologie", "learned": 0, "workers": 4, "parent": "Chewing"}
+{"ts": "2027-01-01T06:41:58.089736+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2027-01-01T06:41:58.122600+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2027-01-01T06:41:58.159791+00:00", "type": "triage", "moved_to_quarantine": 0, "deduped": 0, "active_nodes": 210, "active_edges": 362, "archived_edges": 0, "frontier": 27, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
+{"ts": "2027-01-01T06:42:04.231940+00:00", "type": "auto_learn_cycle", "cycle": 1, "actions": [{"wiki_learn": false}]}
