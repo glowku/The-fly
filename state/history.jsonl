@@ -11786,3 +11786,4 @@
 {"ts": "2027-01-01T03:55:37.163806+00:00", "type": "plan", "title": "Chewing", "action": "branch", "priority": 146.0, "reason": "leaf_no_children", "skill": "entomologie", "relevance": 1.0}
 {"ts": "2027-01-01T03:55:37.474635+00:00", "type": "skill_reinforce", "skill": "entomologie", "new_level": 10.0, "article": "Chewing"}
 {"ts": "2027-01-01T03:55:37.474672+00:00", "type": "branch", "title": "Chewing", "children_discovered": 0, "skill": "entomologie"}
+{"ts": "2027-01-01T04:43:21.512748+00:00", "type": "parallel_learn", "skill": "entomologie", "learned": 0, "workers": 4, "parent": "Chewing"}
