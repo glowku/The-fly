@@ -1,6 +1,6 @@
 # 🪰 The Fly — Agent Dashboard
 
-**Dernière mise à jour** : 2027-01-01 09:23:11 UTC
+**Dernière mise à jour** : 2027-01-01 17:57:24 UTC
 
 ## Objectif de l'agent
 
@@ -11,15 +11,15 @@ Formule d'optimisation : `coverage_factor × average_quality`
 | Objectif | Cible | Actuel |
 |----------|-------|--------|
 | Score global | maximiser | **39.003** |
-| Concepts traités | 200 | **215** |
+| Concepts traités | 200 | **210** |
 | Qualité moyenne | ≥ 7.5 | **9.75/10** |
 
 ## Métriques actuelles
 
 | Métrique | Valeur |
 |----------|--------|
-| Concepts traités (nœuds) | **215** |
-| Arêtes du graphe | 447 |
+| Concepts traités (nœuds) | **210** |
+| Arêtes du graphe | 362 |
 | Frontière (à explorer) | 27 |
 | Profondeur max | 10 |
 | Score qualité moyen | **9.75/10** |
@@ -55,21 +55,21 @@ Formule d'optimisation : `coverage_factor × average_quality`
 ## Derniers événements de l'agent
 
 ```
-2027-01-01T06:42:04  auto_learn_cyc  
-2027-01-01T07:28:16  triage_restore  
-2027-01-01T07:28:16  triage_restore  
-2027-01-01T07:28:16  triage          
-2027-01-01T07:29:24  auto_learn_cyc  
-2027-01-01T07:31:31  auto_learn_cyc  
-2027-01-01T07:31:33  triage_restore  
-2027-01-01T07:31:33  triage          
-2027-01-01T07:33:40  auto_learn_cyc  
-2027-01-01T07:35:47  auto_learn_cyc  
-2027-01-01T07:35:49  triage_restore  
-2027-01-01T07:35:49  triage          
-2027-01-01T07:37:56  auto_learn_cyc  
-2027-01-01T07:40:40  densify_edges   
-2027-01-01T07:40:40  inject_skill_n  
+2027-01-01T16:52:15  triage_restore  
+2027-01-01T16:52:15  triage          
+2027-01-01T16:53:22  auto_learn_cyc  
+2027-01-01T16:55:27  auto_learn_cyc  
+2027-01-01T16:55:29  triage_restore  
+2027-01-01T16:55:29  triage          
+2027-01-01T16:57:34  auto_learn_cyc  
+2027-01-01T16:59:38  auto_learn_cyc  
+2027-01-01T16:59:39  triage_restore  
+2027-01-01T16:59:40  triage          
+2027-01-01T17:01:44  auto_learn_cyc  
+2027-01-01T17:18:47  triage_restore  
+2027-01-01T17:18:47  triage_restore  
+2027-01-01T17:18:47  triage          
+2027-01-01T17:18:54  auto_learn_cyc  
 ```
 
 ## Architecture de l'agent
