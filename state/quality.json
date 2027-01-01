@@ -662,22 +662,20 @@
   "Insect": {
     "score": 10.0,
     "metrics": {
-      "words": 316,
-      "sections": 4,
-      "links": 6,
+      "words": 264,
+      "sections": 3,
+      "links": 4,
       "link_list": [
-        "Alderfly",
-        "Windhover",
+        "Apex Predator – Easy Meat",
+        "Basal (phylogenetics)",
         "Anti-predator adaptation",
-        "Insect flight",
-        "Saro Windhover",
-        "Bird flight"
+        "Insect flight"
       ],
-      "diversity": 0.778,
+      "diversity": 0.765,
       "has_placeholder": false,
       "has_h1": true
     },
-    "updated_at": "2026-12-31T09:44:20.573563+00:00"
+    "updated_at": "2027-01-01T12:17:44.210302+00:00"
   },
   "Aerodynamic (disambiguation)": {
     "score": 10.0,
