@@ -1371,11 +1371,11 @@
     },
     "Insect": {
       "depth": 3,
-      "created_at": "2027-01-01T12:17:44.314134+00:00",
+      "created_at": "2027-01-02T08:20:11.539726+00:00",
       "sources": [
         "https://en.wikipedia.org/wiki/Insect"
       ],
-      "updated_at": "2027-01-01T12:17:44.314144+00:00"
+      "updated_at": "2027-01-02T08:20:11.539741+00:00"
     },
     "Diptera of Patagonia and South Chile": {
       "depth": 7,
@@ -3924,6 +3924,14 @@
       "to": "Data validation",
       "kind": "skill_link",
       "skill": "securite_defensive"
+    },
+    {
+      "from": "Insect",
+      "to": "Abdomen (insect anatomy)"
+    },
+    {
+      "from": "Insect",
+      "to": "Aerodynamic lift"
     }
   ],
   "frontier": [
