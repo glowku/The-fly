@@ -11897,3 +11897,5 @@
 {"ts": "2027-01-02T06:59:46.285610+00:00", "type": "triage", "moved_to_quarantine": 0, "deduped": 0, "active_nodes": 210, "active_edges": 362, "archived_edges": 0, "frontier": 27, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
 {"ts": "2027-01-02T07:01:50.855285+00:00", "type": "auto_learn_cycle", "cycle": 3, "actions": [{"wiki_learn": false}]}
 {"ts": "2027-01-02T07:03:55.316675+00:00", "type": "auto_learn_cycle", "cycle": 4, "actions": [{"wiki_learn": false}]}
+{"ts": "2027-01-02T07:03:57.280613+00:00", "type": "triage_restore", "restored": 0, "sample": []}
+{"ts": "2027-01-02T07:03:57.343839+00:00", "type": "triage", "moved_to_quarantine": 0, "deduped": 0, "active_nodes": 210, "active_edges": 362, "archived_edges": 0, "frontier": 27, "skill_articles_removed": 0, "pending_out_of_domain": 0, "sample_moved": [], "note": "Aucun fichier wiki supprimé — triage seulement; protected nodes kept"}
